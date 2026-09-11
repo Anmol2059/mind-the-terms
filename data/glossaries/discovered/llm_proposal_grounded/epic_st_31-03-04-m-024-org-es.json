@@ -1,0 +1,50 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-024-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    "terrorista",
+    "seguridad",
+    "el terrorismo",
+    "y",
+    "batasuna",
+    "iraq"
+  ],
+  "detail": [
+    {
+      "original": "terrorist",
+      "grounded": "terrorista",
+      "how": "translated"
+    },
+    {
+      "original": "parliamentary",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "security",
+      "grounded": "seguridad",
+      "how": "translated"
+    },
+    {
+      "original": "terrorism",
+      "grounded": "el terrorismo",
+      "how": "translated"
+    },
+    {
+      "original": "et",
+      "grounded": "y",
+      "how": "translated"
+    },
+    {
+      "original": "batasuna",
+      "grounded": "batasuna",
+      "how": "as-is"
+    },
+    {
+      "original": "iraq",
+      "grounded": "iraq",
+      "how": "as-is"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_25-02-04-p-072-org-es",
+ "rows": [
+  {
+   "term": "Kyoto",
+   "D": 0.8461018297330986,
+   "R": 1.0,
+   "C": 0.1788867712020874,
+   "U": 0.1513564244291323,
+   "debug": {
+    "p_biased": 0.9710039496421814,
+    "p_unbiased": 0.792117178440094,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "reducciones",
+   "D": 0.8311770077821067,
+   "R": 1.0,
+   "C": 0.16160244446929584,
+   "U": 0.13432023624426337,
+   "debug": {
+    "p_biased": 0.8735602700063222,
+    "p_unbiased": 0.7119578255370264,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "abates",
+   "D": 0.6969817733025228,
+   "R": 1.0,
+   "C": 0.1377171001383123,
+   "U": 0.095986308668482,
+   "debug": {
+    "p_biased": 0.985608033962587,
+    "p_unbiased": 0.8478909338242747,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "misiones",
+   "D": 0.6569978740255307,
+   "R": 1.0,
+   "C": 0.08374461191725535,
+   "U": 0.055020031990729884,
+   "debug": {
+    "p_biased": 0.9861620306349365,
+    "p_unbiased": 0.9024174187176811,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "invertimos",
+   "D": 0.6167421305225264,
+   "R": 1.0,
+   "C": 0.0441684186640543,
+   "U": 0.027240524628679767,
+   "debug": {
+    "p_biased": 0.8934324262317167,
+    "p_unbiased": 0.8492640075676624,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "limpias",
+   "D": 0.5887914816593124,
+   "R": 1.0,
+   "C": 0.002310819385309304,
+   "U": 0.0013605907697233266,
+   "debug": {
+    "p_biased": 0.9859786261501298,
+    "p_unbiased": 0.9836678067648205,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Langue",
+   "D": 0.993595666630799,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "anterior",
+   "D": 0.7799224102737323,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "dinámica",
+   "D": 0.7246408246571341,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "desde",
+   "D": 0.7209002758458215,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "puedan",
+   "D": 0.671004610083726,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "estas",
+   "D": 0.5930964616564048,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "último",
+   "D": 0.5481248239137578,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "ligado",
+   "D": 0.491682162874395,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "soluciones",
+   "D": 0.4819200979805787,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9957515364625005,
+    "p_unbiased": 0.9959768558714758,
+    "chunk": 2
+   }
+  }
+ ]
+}

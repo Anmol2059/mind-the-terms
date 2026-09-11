@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-030-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    {
+      "word": "trad",
+      "score": 0.7145349807566164,
+      "entropy": 0.6975617408752441,
+      "disagreement": 1.0
+    },
+    {
+      "word": "tres",
+      "score": 0.6,
+      "entropy": 1.6257318258285522,
+      "disagreement": 0.2
+    },
+    {
+      "word": "figueiredo",
+      "score": 0.45801051758942335,
+      "entropy": 0.5137762952227831,
+      "disagreement": 0.6
+    },
+    {
+      "word": "figueiredo",
+      "score": 0.3585000297704492,
+      "entropy": 0.19022471549687908,
+      "disagreement": 0.6
+    },
+    {
+      "word": "continuación",
+      "score": 0.32298522455019235,
+      "entropy": 0.7250371335539967,
+      "disagreement": 0.2
+    },
+    {
+      "word": "grupo",
+      "score": 0.3216219313495599,
+      "entropy": 0.07031808793544769,
+      "disagreement": 0.6
+    },
+    {
+      "word": "ani",
+      "score": 0.3080472794550444,
+      "entropy": 0.02618103101849556,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tanto",
+      "score": 0.3048418392377571,
+      "entropy": 0.015758760273456573,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señora",
+      "score": 0.3010404222603879,
+      "entropy": 0.0033987116476055235,
+      "disagreement": 0.6
+    },
+    {
+      "word": "han",
+      "score": 0.300494590798182,
+      "entropy": 0.0016239777905866504,
+      "disagreement": 0.6
+    },
+    {
+      "word": "utilizarla",
+      "score": 0.26351632215030596,
+      "entropy": 0.20653484882495832,
+      "disagreement": 0.4
+    },
+    {
+      "word": "resto",
+      "score": 0.24840635426399932,
+      "entropy": 0.4825490117073059,
+      "disagreement": 0.2
+    },
+    {
+      "word": "cámara",
+      "score": 0.22542230651330827,
+      "entropy": 0.4078179444477428,
+      "disagreement": 0.2
+    },
+    {
+      "word": "preferido",
+      "score": 0.2146160703054802,
+      "entropy": 0.3726822027529124,
+      "disagreement": 0.2
+    },
+    {
+      "word": "marí",
+      "score": 0.20123645323257314,
+      "entropy": 0.004036093014292419,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ser",
+      "score": 0.1795834919478035,
+      "entropy": 0.25877615809440613,
+      "disagreement": 0.2
+    },
+    {
+      "word": "minutos",
+      "score": 0.16114577050310533,
+      "entropy": 0.1988271614536643,
+      "disagreement": 0.2
+    },
+    {
+      "word": "muchas",
+      "score": 0.13120334937389896,
+      "entropy": 0.1014714166522026,
+      "disagreement": 0.2
+    },
+    {
+      "word": "constarán",
+      "score": 0.11674554020403999,
+      "entropy": 0.054462833950916924,
+      "disagreement": 0.2
+    },
+    {
+      "word": "acta",
+      "score": 0.11032915311223347,
+      "entropy": 0.0336003879395624,
+      "disagreement": 0.2
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_10-02-04-m-074-org-es",
+ "rows": [
+  {
+   "term": "sevisia",
+   "D": 0.9869930583769816,
+   "R": 1.0,
+   "C": 0.46738864298571603,
+   "U": 0.461309346191139,
+   "debug": {
+    "p_biased": 0.8096290426241146,
+    "p_unbiased": 0.3422403996383986,
+    "chunk": 21
+   }
+  },
+  {
+   "term": "menos",
+   "D": 0.996144037652078,
+   "R": 1.0,
+   "C": 0.12438797950744629,
+   "U": 0.12390834414193148,
+   "debug": {
+    "p_biased": 0.45046505331993103,
+    "p_unbiased": 0.32607707381248474,
+    "chunk": 20
+   }
+  },
+  {
+   "term": "derechos",
+   "D": 0.9999973513581384,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "Oeste",
+   "D": 0.9999956302055031,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 27
+   }
+  },
+  {
+   "term": "deslizarse",
+   "D": 0.9999634994856587,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 33
+   }
+  },
+  {
+   "term": "humanos",
+   "D": 0.999922244812366,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "países",
+   "D": 0.9999105648087961,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 22
+   }
+  },
+  {
+   "term": "atrasó",
+   "D": 0.9994901639564086,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 21
+   }
+  },
+  {
+   "term": "Helmung",
+   "D": 0.9989282797245891,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 36
+   }
+  },
+  {
+   "term": "Cofianan",
+   "D": 0.9985682240552913,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 33
+   }
+  },
+  {
+   "term": "Adoris",
+   "D": 0.9984936610839664,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.18200547816386295,
+    "p_unbiased": 0.45177244328558436,
+    "chunk": 36
+   }
+  },
+  {
+   "term": "Bickenback",
+   "D": 0.9976048589268026,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.34349322449136777,
+    "p_unbiased": 0.5283965054379903,
+    "chunk": 36
+   }
+  },
+  {
+   "term": "militares",
+   "D": 0.9971247428347233,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 46
+   }
+  },
+  {
+   "term": "guerra",
+   "D": 0.9920808789699774,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 35
+   }
+  },
+  {
+   "term": "severidad",
+   "D": 0.9907396917336971,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.5863456543388389,
+    "p_unbiased": 0.6617480850145447,
+    "chunk": 10
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-012-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    "secretario general",
+    "intranet"
+  ],
+  "detail": [
+    {
+      "original": "vice-presidents",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "european parliament",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "secretary general",
+      "grounded": "secretario general",
+      "how": "translated"
+    },
+    {
+      "original": "disposition",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "intranet",
+      "grounded": "intranet",
+      "how": "as-is"
+    }
+  ]
+}

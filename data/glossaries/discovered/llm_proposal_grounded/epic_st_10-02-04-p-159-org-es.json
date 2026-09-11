@@ -1,0 +1,30 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-159-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Agricultural research, Recovery of the Northern hake stock",
+  "candidates": [
+    "Recuperación"
+  ],
+  "detail": [
+    {
+      "original": "agricultural",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "research",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "recovery",
+      "grounded": "Recuperación",
+      "how": "translated"
+    },
+    {
+      "original": "northern hake stock",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

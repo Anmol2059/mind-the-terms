@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_20-07-04-m-008-org-es",
+ "rows": [
+  {
+   "term": "PADCOGs",
+   "D": 0.998513424732291,
+   "R": 1.0,
+   "C": 0.5856117512284946,
+   "U": 0.5847411952826386,
+   "debug": {
+    "p_biased": 0.9817747100206933,
+    "p_unbiased": 0.3961629587921987,
+    "chunk": 15
+   }
+  },
+  {
+   "term": "Geremek",
+   "D": 0.9986994501613895,
+   "R": 1.0,
+   "C": 0.3650704963006117,
+   "U": 0.3645957039255665,
+   "debug": {
+    "p_biased": 0.9785821781299128,
+    "p_unbiased": 0.613511681829301,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Rumania",
+   "D": 0.9358648127787214,
+   "R": 1.0,
+   "C": 0.364346098232018,
+   "U": 0.34097869300856515,
+   "debug": {
+    "p_biased": 0.9497891339288393,
+    "p_unbiased": 0.5854430356968213,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "euro-parlamentarios",
+   "D": 0.9769524494217803,
+   "R": 1.0,
+   "C": 0.2777413467297204,
+   "U": 0.2713400889933043,
+   "debug": {
+    "p_biased": 0.904917300444309,
+    "p_unbiased": 0.6271759537145886,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Milan",
+   "D": 0.9723905113454798,
+   "R": 1.0,
+   "C": 0.20103144645690918,
+   "U": 0.19548107101675535,
+   "debug": {
+    "p_biased": 0.5287792682647705,
+    "p_unbiased": 0.32774782180786133,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "constituciónado",
+   "D": 0.7019775077428937,
+   "R": 1.0,
+   "C": 0.17167987174947819,
+   "U": 0.12051540850031832,
+   "debug": {
+    "p_biased": 0.7904536362136472,
+    "p_unbiased": 0.618773764464169,
+    "chunk": 13
+   }
+  },
+  {
+   "term": "referendo",
+   "D": 0.795335325256998,
+   "R": 1.0,
+   "C": 0.11693531825779357,
+   "U": 0.09300278938059284,
+   "debug": {
+    "p_biased": 0.8035047717092387,
+    "p_unbiased": 0.6865694534514452,
+    "chunk": 13
+   }
+  },
+  {
+   "term": "experiencia",
+   "D": 0.8574854711668739,
+   "R": 1.0,
+   "C": 0.005920886993408203,
+   "U": 0.005077074573268448,
+   "debug": {
+    "p_biased": 0.9892094731330872,
+    "p_unbiased": 0.983288586139679,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "expulsión",
+   "D": 0.999988644107848,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Inigo",
+   "D": 0.9998191860967875,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": null
+   }
+  },
+  {
+   "term": "Heinz",
+   "D": 0.9557560819696884,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Padcox",
+   "D": 0.9458441411999617,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "intergubernamental",
+   "D": 0.852038355826612,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Elmar",
+   "D": 0.79370784643879,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "marcha",
+   "D": 0.6744882977464781,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 15
+   }
+  }
+ ]
+}

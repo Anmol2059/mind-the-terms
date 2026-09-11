@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-013-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "word": "pes",
+      "score": 0.6335923556066998,
+      "entropy": 0.6623271107673645,
+      "disagreement": 1.0
+    },
+    {
+      "word": "pes",
+      "score": 0.6150485096448912,
+      "entropy": 0.5703915953636169,
+      "disagreement": 1.0
+    },
+    {
+      "word": "galleg",
+      "score": 0.5995952165113492,
+      "entropy": 0.4937782287597656,
+      "disagreement": 1.0
+    },
+    {
+      "word": "inform",
+      "score": 0.5676621929963295,
+      "entropy": 0.33546268939971924,
+      "disagreement": 1.0
+    },
+    {
+      "word": "pestige",
+      "score": 0.5127033346498056,
+      "entropy": 0.06299111157841253,
+      "disagreement": 1.0
+    },
+    {
+      "word": "informe",
+      "score": 0.5023272349137577,
+      "entropy": 1.003096580505371,
+      "disagreement": 0.6
+    },
+    {
+      "word": "accidente",
+      "score": 0.4738107838552845,
+      "entropy": 1.853266954421997,
+      "disagreement": 0.2
+    },
+    {
+      "word": "vascopasura",
+      "score": 0.43756840059649976,
+      "entropy": 0.1862655746032639,
+      "disagreement": 0.8
+    },
+    {
+      "word": "tanto",
+      "score": 0.4022143577598316,
+      "entropy": 0.010989520407747477,
+      "disagreement": 0.8
+    },
+    {
+      "word": "exija",
+      "score": 0.40078142758082735,
+      "entropy": 0.0038854291196912527,
+      "disagreement": 0.8
+    },
+    {
+      "word": "ciudad",
+      "score": 0.40002752859640167,
+      "entropy": 0.00014779606135562062,
+      "disagreement": 0.8
+    },
+    {
+      "word": "dudas",
+      "score": 0.4000182355745378,
+      "entropy": 0.00010172370093641803,
+      "disagreement": 0.8
+    },
+    {
+      "word": "sterx",
+      "score": 0.33527502485542693,
+      "entropy": 0.17489562032278627,
+      "disagreement": 0.6
+    },
+    {
+      "word": "final",
+      "score": 0.3327976049241334,
+      "entropy": 0.6583869457244873,
+      "disagreement": 0.4
+    },
+    {
+      "word": "especies",
+      "score": 0.3088114769255097,
+      "entropy": 0.04369630366757823,
+      "disagreement": 0.6
+    },
+    {
+      "word": "disminución",
+      "score": 0.30135227615895566,
+      "entropy": 0.5024892687797546,
+      "disagreement": 0.4
+    },
+    {
+      "word": "futuro",
+      "score": 0.3002544213988141,
+      "entropy": 0.0012726709537673742,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tan",
+      "score": 0.3001176851956792,
+      "entropy": 0.0005947687895968556,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.27929616895005127,
+      "entropy": 0.8889146074652672,
+      "disagreement": 0.2
+    },
+    {
+      "word": "junta",
+      "score": 0.2785010938459309,
+      "entropy": 0.389199111610651,
+      "disagreement": 0.4
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-062-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Charging HGVs for infrastructure",
+  "candidates": [
+    {
+      "word": "también",
+      "score": 0.7393770813941956
+    },
+    {
+      "word": "horas",
+      "score": 0.31208072509616613
+    },
+    {
+      "word": "Parlamento",
+      "score": 0.27282111067324877
+    },
+    {
+      "word": "Queda",
+      "score": 0.11408953554928303
+    },
+    {
+      "word": "diario",
+      "score": 0.05195403548714239
+    },
+    {
+      "word": "será",
+      "score": 0.02017727494239807
+    },
+    {
+      "word": "publicada",
+      "score": 0.0052178415935486555
+    },
+    {
+      "word": "debate",
+      "score": 0.004435281618498266
+    },
+    {
+      "word": "procederá",
+      "score": 0.0017455995451503743
+    },
+    {
+      "word": "votación",
+      "score": 0.0015163620773819275
+    },
+    {
+      "word": "cerrado",
+      "score": 0.0014465703279711306
+    },
+    {
+      "word": "partir",
+      "score": 0.0012831822969019413
+    }
+  ]
+}

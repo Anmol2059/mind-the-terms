@@ -1,0 +1,62 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-042-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    "candidato",
+    "etapa",
+    "intervención",
+    "creación",
+    "democracia",
+    "construcción",
+    "fase",
+    "parlamento"
+  ],
+  "detail": [
+    {
+      "original": "candidato",
+      "grounded": "candidato",
+      "how": "as-is"
+    },
+    {
+      "original": "etapa",
+      "grounded": "etapa",
+      "how": "as-is"
+    },
+    {
+      "original": "intervención",
+      "grounded": "intervención",
+      "how": "as-is"
+    },
+    {
+      "original": "creación",
+      "grounded": "creación",
+      "how": "as-is"
+    },
+    {
+      "original": "democracia",
+      "grounded": "democracia",
+      "how": "as-is"
+    },
+    {
+      "original": "construcción",
+      "grounded": "construcción",
+      "how": "as-is"
+    },
+    {
+      "original": "etapas",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "fase",
+      "grounded": "fase",
+      "how": "as-is"
+    },
+    {
+      "original": "parlamento",
+      "grounded": "parlamento",
+      "how": "as-is"
+    }
+  ]
+}

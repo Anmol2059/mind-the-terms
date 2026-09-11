@@ -1,0 +1,83 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-001-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "term": "señora",
+      "score": 0.029857397504456328
+    },
+    {
+      "term": "señor",
+      "score": 0.025478740668614087
+    },
+    {
+      "term": "ele",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "escrutadores",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "ses",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "sigu",
+      "score": 0.015873015873015872
+    },
+    {
+      "term": "rochberendt",
+      "score": 0.015625
+    },
+    {
+      "term": "jaque",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "tracatel",
+      "score": 0.014925373134328358
+    },
+    {
+      "term": "tied",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "hann",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "aparte",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "bers",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "regl",
+      "score": 0.0136986301369863
+    },
+    {
+      "term": "emil",
+      "score": 0.013513513513513514
+    },
+    {
+      "term": "saryuswolski",
+      "score": 0.013333333333333334
+    },
+    {
+      "term": "zingarett",
+      "score": 0.013157894736842105
+    },
+    {
+      "term": "hanna",
+      "score": 0.012987012987012988
+    },
+    {
+      "term": "bersani",
+      "score": 0.0125
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-194-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Broad political framework for the next financial perspective: Making Europe prosper - policy agenda and budgetary means for an enlarged Union 2007-2013",
+  "candidates": [
+    {
+      "word": "pago",
+      "score": 0.6515384924373794,
+      "entropy": 0.5382746011018753,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nacional",
+      "score": 0.6435836569397736,
+      "entropy": 0.865216076374054,
+      "disagreement": 0.8
+    },
+    {
+      "word": "bruta",
+      "score": 0.49147679982646897,
+      "entropy": 0.3249373932679494,
+      "disagreement": 0.8
+    },
+    {
+      "word": "renta",
+      "score": 0.4284056913872547,
+      "entropy": 0.1009108368307352,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comunitario",
+      "score": 0.2620117943748557,
+      "entropy": 0.22027863793482538,
+      "disagreement": 0.4
+    },
+    {
+      "word": "créditos",
+      "score": 0.2585840740939945,
+      "entropy": 0.2081034853181336,
+      "disagreement": 0.4
+    },
+    {
+      "word": "respecto",
+      "score": 0.25353483611599725,
+      "entropy": 0.9005623459815979,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gasto",
+      "score": 0.24990648327476644,
+      "entropy": 0.1772809607500676,
+      "disagreement": 0.4
+    },
+    {
+      "word": "seis",
+      "score": 0.2173233934364833,
+      "entropy": 0.061546869575977325,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comisión",
+      "score": 0.20159190390848977,
+      "entropy": 0.0056691227946430445,
+      "disagreement": 0.4
+    },
+    {
+      "word": "real",
+      "score": 0.2001079913986296,
+      "entropy": 0.0003983131027780473,
+      "disagreement": 0.4
+    },
+    {
+      "word": "meses",
+      "score": 0.20005210548495708,
+      "entropy": 0.00019980812794528902,
+      "disagreement": 0.4
+    },
+    {
+      "word": "últimos",
+      "score": 0.1843318265315646,
+      "entropy": 0.6547554731369019,
+      "disagreement": 0.0
+    },
+    {
+      "word": "descendiendo",
+      "score": 0.1828351463293765,
+      "entropy": 0.2942425169167109,
+      "disagreement": 0.2
+    },
+    {
+      "word": "dos",
+      "score": 0.17670662331829823,
+      "entropy": 0.2724741995334625,
+      "disagreement": 0.2
+    },
+    {
+      "word": "tal",
+      "score": 0.16708486898723712,
+      "entropy": 0.5934948325157166,
+      "disagreement": 0.0
+    },
+    {
+      "word": "presidente",
+      "score": 0.142445167514623,
+      "entropy": 0.15077860622356334,
+      "disagreement": 0.2
+    },
+    {
+      "word": "carta",
+      "score": 0.1372781130105367,
+      "entropy": 0.4876221902668476,
+      "disagreement": 0.0
+    },
+    {
+      "word": "todavía",
+      "score": 0.13409890460300947,
+      "entropy": 0.4763297438621521,
+      "disagreement": 0.0
+    },
+    {
+      "word": "incorporación",
+      "score": 0.13242085233104164,
+      "entropy": 0.11517255986109376,
+      "disagreement": 0.2
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+ "source_text_id": "epic_st_31-03-04-m-044-org-es",
+ "rows": [
+  {
+   "term": "Púricas",
+   "D": 0.9847476484116084,
+   "R": 1.0,
+   "C": 0.1514043575123134,
+   "U": 0.14909508501952107,
+   "debug": {
+    "p_biased": 0.8250224451464991,
+    "p_unbiased": 0.6736180876341857,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "desgraciadamente",
+   "D": 0.9454890313289529,
+   "R": 1.0,
+   "C": 0.12772265011893402,
+   "U": 0.1207603647397177,
+   "debug": {
+    "p_biased": 0.9702980132711452,
+    "p_unbiased": 0.8425753631522112,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Juncional",
+   "D": 0.9998157166733252,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Euro-Ordeg",
+   "D": 0.9905949777514378,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Cáusula",
+   "D": 0.9866684558636657,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Estado-Membros",
+   "D": 0.9853615033078297,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "estas",
+   "D": 0.9767297223896488,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "menos",
+   "D": 0.9641111467439651,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "adopción",
+   "D": 0.9343890717919355,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "vuelta",
+   "D": 0.9243255448292247,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "raídos",
+   "D": 0.9203495487256081,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "futura",
+   "D": 0.8777895760000349,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Proyecto",
+   "D": 0.8675967137871321,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "marco",
+   "D": 0.8073783370617358,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "labor",
+   "D": 0.7702850802903128,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  }
+ ]
+}

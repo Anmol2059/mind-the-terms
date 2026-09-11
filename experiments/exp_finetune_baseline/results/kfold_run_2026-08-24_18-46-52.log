@@ -1,0 +1,3 @@
+[18:46:52] K=5 folds (seed=42): sizes = [4, 4, 4, 4, 4]
+[18:46:52] === fold 0/5: train on 16 sessions, held out ['epic_st_22-07-04-m-045-org-es', 'epic_st_20-07-04-p-003-org-es', 'epic_st_21-07-04-p-003-org-es', 'epic_st_21-07-04-m-035-org-es'] ===
+[18:46:52] fold 0: training LoRA adapter...

@@ -1,0 +1,15 @@
+[18:13:35] exp12 ASR-side push check: glossary=sugd shard 0/1, 126/126 sessions
+[18:15:54]   [10/126] epic_st_09-02-04-p-060-org-es (13.8s/session)
+[18:23:58]   [20/126] epic_st_10-02-04-p-170-org-es (31.2s/session)
+[18:29:56]   [30/126] epic_st_11-02-04-m-035-org-es (32.7s/session)
+[18:32:27]   [40/126] epic_st_12-02-04-p-109-org-es (28.3s/session)
+[18:40:40]   [50/126] epic_st_20-04-04-m-046-org-es (32.5s/session)
+[18:43:15]   [60/126] epic_st_20-07-04-m-008-org-es (29.7s/session)
+[18:44:14]   [70/126] epic_st_20-07-04-p-012-org-es (26.3s/session)
+[18:45:38]   [80/126] epic_st_21-07-04-p-006-org-es (24.0s/session)
+[18:47:52]   [90/126] epic_st_22-07-04-m-006-org-es (22.9s/session)
+[18:50:10]   [100/126] epic_st_25-02-04-p-034-org-es (21.9s/session)
+[18:55:34]   [110/126] epic_st_30-03-04-m-011-org-es (22.9s/session)
+[18:59:03]   [120/126] epic_st_31-03-04-m-023-org-es (22.7s/session)
+[19:00:52]   [126/126] epic_st_31-03-04-m-054-org-es (22.5s/session)
+[19:00:52] Written: /mnt/thau08a/aguragain/TFM/experiments/exp12_asr_side_push_check/results/asr_side_push_check_sugd_2026-08-27_18-13-31.json

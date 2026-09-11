@@ -1,0 +1,27 @@
+{
+  "source_text_id": "epic_st_21-07-04-m-039-org-es",
+  "event_id": "epic_21-07-04-m",
+  "specific_topic": "Work programme of the Netherlands presidency",
+  "candidates": [
+    "consejo",
+    "presidencia",
+    "programa"
+  ],
+  "detail": [
+    {
+      "original": "consejo",
+      "grounded": "consejo",
+      "how": "as-is"
+    },
+    {
+      "original": "presidencia",
+      "grounded": "presidencia",
+      "how": "as-is"
+    },
+    {
+      "original": "programa",
+      "grounded": "programa",
+      "how": "as-is"
+    }
+  ]
+}

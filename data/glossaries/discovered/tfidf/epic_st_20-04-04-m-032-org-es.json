@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-032-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "term": "gustan",
+      "score": 0.07921760081021545
+    },
+    {
+      "term": "tiene sensación",
+      "score": 0.07921760081021545
+    },
+    {
+      "term": "galicia",
+      "score": 0.07298197195403018
+    },
+    {
+      "term": "pretender",
+      "score": 0.07298197195403018
+    },
+    {
+      "term": "sensación",
+      "score": 0.07298197195403018
+    },
+    {
+      "term": "actividad",
+      "score": 0.06750936515948909
+    },
+    {
+      "term": "marítima",
+      "score": 0.06569258005949755
+    },
+    {
+      "term": "terminar",
+      "score": 0.06512600867547277
+    },
+    {
+      "term": "salud",
+      "score": 0.06232209401570452
+    },
+    {
+      "term": "jóvenes",
+      "score": 0.05995141794984928
+    },
+    {
+      "term": "pesca",
+      "score": 0.05995141794984928
+    },
+    {
+      "term": "judicial",
+      "score": 0.05789784493356412
+    },
+    {
+      "term": "seguridad marítima",
+      "score": 0.056086465159519254
+    },
+    {
+      "term": "sector",
+      "score": 0.053000359957883145
+    },
+    {
+      "term": "partido",
+      "score": 0.049291540011523624
+    },
+    {
+      "term": "señora comisaria",
+      "score": 0.049291540011523624
+    },
+    {
+      "term": "comisaria",
+      "score": 0.048230501880961854
+    },
+    {
+      "term": "ponente",
+      "score": 0.04723796699523845
+    },
+    {
+      "term": "abrió",
+      "score": 0.04678719116669891
+    },
+    {
+      "term": "abrió momento",
+      "score": 0.04678719116669891
+    }
+  ]
+}

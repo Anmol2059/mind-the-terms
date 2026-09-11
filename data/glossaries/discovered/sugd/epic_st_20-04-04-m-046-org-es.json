@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-046-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Charging HGVs for infrastructure",
+  "candidates": [
+    {
+      "word": "equilib",
+      "score": 0.5557675467920068,
+      "entropy": 0.5024347305297852,
+      "disagreement": 1.0
+    },
+    {
+      "word": "iniciat",
+      "score": 0.525516139825934,
+      "entropy": 0.22988981707021594,
+      "disagreement": 1.0
+    },
+    {
+      "word": "tanto",
+      "score": 0.5028333864048542,
+      "entropy": 0.025533402338624,
+      "disagreement": 1.0
+    },
+    {
+      "word": "contraprestación",
+      "score": 0.5012412540426497,
+      "entropy": 0.01118935621343553,
+      "disagreement": 1.0
+    },
+    {
+      "word": "transport",
+      "score": 0.5002656999621383,
+      "entropy": 0.0024002674035727978,
+      "disagreement": 1.0
+    },
+    {
+      "word": "general",
+      "score": 0.5000447966653635,
+      "entropy": 0.0004100766673218459,
+      "disagreement": 1.0
+    },
+    {
+      "word": "conse",
+      "score": 0.5000101239001249,
+      "entropy": 9.769827738637105e-05,
+      "disagreement": 1.0
+    },
+    {
+      "word": "realice",
+      "score": 0.4897458631711889,
+      "entropy": 0.8085566014051437,
+      "disagreement": 0.8
+    },
+    {
+      "word": "costes",
+      "score": 0.4335397010021479,
+      "entropy": 0.30217672884464264,
+      "disagreement": 0.8
+    },
+    {
+      "word": "red",
+      "score": 0.41415034878772183,
+      "entropy": 0.12749165296554565,
+      "disagreement": 0.8
+    },
+    {
+      "word": "trílogo",
+      "score": 0.402494761388022,
+      "entropy": 0.022482617758214474,
+      "disagreement": 0.8
+    },
+    {
+      "word": "presidente",
+      "score": 0.4018092813889629,
+      "entropy": 0.016306902121868916,
+      "disagreement": 0.8
+    },
+    {
+      "word": "sentido",
+      "score": 0.40094447847076475,
+      "entropy": 0.008515607099980116,
+      "disagreement": 0.8
+    },
+    {
+      "word": "informal",
+      "score": 0.4001115051992194,
+      "entropy": 0.001011075873975642,
+      "disagreement": 0.8
+    },
+    {
+      "word": "suponen",
+      "score": 0.34318387313753657,
+      "entropy": 0.389064259827137,
+      "disagreement": 0.6
+    },
+    {
+      "word": "cochilobo",
+      "score": 0.32621226357407557,
+      "entropy": 0.23616142575629057,
+      "disagreement": 0.6
+    },
+    {
+      "word": "quisiera",
+      "score": 0.32413845944109965,
+      "entropy": 0.21747783961473033,
+      "disagreement": 0.6
+    },
+    {
+      "word": "infraestructura",
+      "score": 0.32382166477926855,
+      "entropy": 0.21462373191025108,
+      "disagreement": 0.6
+    },
+    {
+      "word": "imposible",
+      "score": 0.3143100126902605,
+      "entropy": 0.12893011777972183,
+      "disagreement": 0.6
+    },
+    {
+      "word": "todo",
+      "score": 0.3083934129073415,
+      "entropy": 0.07562551685259677,
+      "disagreement": 0.6
+    }
+  ]
+}

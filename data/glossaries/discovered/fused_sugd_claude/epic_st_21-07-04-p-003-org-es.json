@@ -1,0 +1,59 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-003-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Work programme of the Netherlands presidency (continuation), Resumption of the session",
+  "candidates": [
+    {
+      "term": "señor",
+      "score": 0.04762704813108039
+    },
+    {
+      "term": "acta",
+      "score": 0.031544957774465976
+    },
+    {
+      "term": "bradburn",
+      "score": 0.029877369007803793
+    },
+    {
+      "term": "brad",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "diputados",
+      "score": 0.014925373134328358
+    },
+    {
+      "term": "así",
+      "score": 0.014705882352941176
+    },
+    {
+      "term": "bien",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "favor",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "constará",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "permítase",
+      "score": 0.0136986301369863
+    },
+    {
+      "term": "expresar",
+      "score": 0.013513513513513514
+    },
+    {
+      "term": "señoras",
+      "score": 0.013333333333333334
+    },
+    {
+      "term": "señores",
+      "score": 0.013157894736842105
+    }
+  ]
+}

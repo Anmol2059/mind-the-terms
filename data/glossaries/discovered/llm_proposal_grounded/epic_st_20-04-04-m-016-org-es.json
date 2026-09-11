@@ -1,0 +1,86 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-016-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    "catástrofe",
+    "prestige",
+    "comisión mare",
+    "colega sterckx",
+    "puertos refugios",
+    "compensaciones económicas",
+    "directivas",
+    "seguridad marítima",
+    "costas europeas",
+    "acogida de buques",
+    "materias peligrosas",
+    "gue"
+  ],
+  "detail": [
+    {
+      "original": "catástrofe",
+      "grounded": "catástrofe",
+      "how": "as-is"
+    },
+    {
+      "original": "prestige",
+      "grounded": "prestige",
+      "how": "as-is"
+    },
+    {
+      "original": "comisión mare",
+      "grounded": "comisión mare",
+      "how": "as-is"
+    },
+    {
+      "original": "colega sterckx",
+      "grounded": "colega sterckx",
+      "how": "as-is"
+    },
+    {
+      "original": "puertos refugios",
+      "grounded": "puertos refugios",
+      "how": "as-is"
+    },
+    {
+      "original": "compensaciones económicas",
+      "grounded": "compensaciones económicas",
+      "how": "as-is"
+    },
+    {
+      "original": "directivas",
+      "grounded": "directivas",
+      "how": "as-is"
+    },
+    {
+      "original": "seguridad marítima",
+      "grounded": "seguridad marítima",
+      "how": "as-is"
+    },
+    {
+      "original": "costas europeas",
+      "grounded": "costas europeas",
+      "how": "as-is"
+    },
+    {
+      "original": "acogida de buques",
+      "grounded": "acogida de buques",
+      "how": "as-is"
+    },
+    {
+      "original": "materias peligrosas",
+      "grounded": "materias peligrosas",
+      "how": "as-is"
+    },
+    {
+      "original": "gue",
+      "grounded": "gue",
+      "how": "as-is"
+    },
+    {
+      "original": "gge",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

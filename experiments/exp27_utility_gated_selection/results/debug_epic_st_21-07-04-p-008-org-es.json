@@ -1,0 +1,171 @@
+{
+ "source_text_id": "epic_st_21-07-04-p-008-org-es",
+ "rows": [
+  {
+   "term": "quiénes",
+   "D": 0.4513810109614418,
+   "R": 1.0,
+   "C": 0.056076247639766486,
+   "U": 0.02531175335056196,
+   "debug": {
+    "p_biased": 0.9598218637161072,
+    "p_unbiased": 0.9037456160763407,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Stefan",
+   "D": 0.9995794461463904,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Marie",
+   "D": 0.9949991329876535,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Patrick",
+   "D": 0.994893893550728,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Joseph",
+   "D": 0.9710686886403689,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Muscat",
+   "D": 0.967630752816786,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Casiotu",
+   "D": 0.9387321752844977,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Lewis",
+   "D": 0.9151454804456932,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Panayotopoulos",
+   "D": 0.8092543827661721,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Palekis",
+   "D": 0.7958223405802285,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Palfi",
+   "D": 0.719945006163517,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Daniel",
+   "D": 0.625813912908892,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Justas",
+   "D": 0.5490818890817933,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Bersani",
+   "D": 0.37856534735439057,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Pierre",
+   "D": 0.31164213352604825,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  }
+ ]
+}

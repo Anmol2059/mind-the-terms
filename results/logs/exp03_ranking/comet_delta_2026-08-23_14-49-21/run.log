@@ -1,0 +1,10 @@
+[14:49:21] exp03 ranking: 60 sessions, conditions=['comet_delta']
+[14:49:25] === condition: comet_delta ===
+[14:56:47]   [10/60] epic_st_09-02-04-p-060-org-es termacc=0.667
+[15:21:34]   [20/60] epic_st_10-02-04-p-170-org-es termacc=0.938
+[15:40:27]   [30/60] epic_st_11-02-04-m-035-org-es termacc=0.765
+[15:49:57]   [40/60] epic_st_12-02-04-p-109-org-es termacc=0.955
+[16:52:00]   [50/60] epic_st_20-04-04-m-046-org-es termacc=0.800
+[17:30:38]   [60/60] epic_st_20-07-04-m-008-org-es termacc=1.000
+[17:30:52]   RESULT [comet_delta]: TermAcc=0.7912 (841/1063) COMET-Kiwi=0.5401 BLEU=17.11 chrF=60.16 vs-baseline-delta=-0.0079 p=0.3166 [9687s]
+[17:30:52]   Written: /mnt/thau08a/aguragain/TFM/experiments/exp03_ranking/results/comet_delta_2026-08-23_14-49-21.json

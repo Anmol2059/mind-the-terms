@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_31-03-04-m-024-org-es",
+ "rows": [
+  {
+   "term": "mazado",
+   "D": 0.920470242265023,
+   "R": 1.0,
+   "C": 0.2924472215943559,
+   "U": 0.2691889649106896,
+   "debug": {
+    "p_biased": 0.9824438615466812,
+    "p_unbiased": 0.6899966399523253,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Comunidad",
+   "D": 0.9998867459226822,
+   "R": 1.0,
+   "C": 0.25129025503639457,
+   "U": 0.2512617953904215,
+   "debug": {
+    "p_biased": 0.5809201031460091,
+    "p_unbiased": 0.3296298481096145,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "euro-diputados",
+   "D": 0.9243765610114938,
+   "R": 1.0,
+   "C": 0.26625885209092715,
+   "U": 0.24612344203467923,
+   "debug": {
+    "p_biased": 0.9038942011368227,
+    "p_unbiased": 0.6376353490458956,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "condolencia",
+   "D": 0.6767120749580343,
+   "R": 1.0,
+   "C": 0.18713843661720653,
+   "U": 0.1266388397476324,
+   "debug": {
+    "p_biased": 0.891128247728402,
+    "p_unbiased": 0.7039898111111955,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "media",
+   "D": 0.9357060620218259,
+   "R": 1.0,
+   "C": 0.015097260475158691,
+   "U": 0.0141265981465285,
+   "debug": {
+    "p_biased": 0.9248367547988892,
+    "p_unbiased": 0.9097394943237305,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Aeropuerto",
+   "D": 0.9978774737599067,
+   "R": 1.0,
+   "C": 0.010338433249826973,
+   "U": 0.010316489653972761,
+   "debug": {
+    "p_biased": 0.5755114818608051,
+    "p_unbiased": 0.5651730486109782,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "al-Atentado",
+   "D": 0.9947645580227414,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "mundo",
+   "D": 0.9878730687301684,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.4360453399440482,
+    "p_unbiased": 0.5135829212501042,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "portavoz",
+   "D": 0.9783600838718862,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "exteriores",
+   "D": 0.9755639569081916,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Azebes",
+   "D": 0.9592432999442686,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "temprana",
+   "D": 0.929940653700651,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "poder",
+   "D": 0.9192620649730621,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.39158546924591064,
+    "p_unbiased": 0.5215467810630798,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Aznar",
+   "D": 0.9322339328019261,
+   "R": 0.8571428571428572,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "inefables",
+   "D": 0.76487139086555,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  }
+ ]
+}

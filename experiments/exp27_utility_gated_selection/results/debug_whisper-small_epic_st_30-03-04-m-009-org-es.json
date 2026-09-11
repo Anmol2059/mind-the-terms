@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_30-03-04-m-009-org-es",
+ "rows": [
+  {
+   "term": "pacienterna",
+   "D": 0.9340101600129035,
+   "R": 1.0,
+   "C": 0.2972046939052111,
+   "U": 0.2775922037109922,
+   "debug": {
+    "p_biased": 0.9647455290034925,
+    "p_unbiased": 0.6675408350982814,
+    "chunk": 7
+   }
+  },
+  {
+   "term": "negociaciones",
+   "D": 0.9893911141982858,
+   "R": 1.0,
+   "C": 0.1737780161884136,
+   "U": 0.1719344250598223,
+   "debug": {
+    "p_biased": 0.8515204557840579,
+    "p_unbiased": 0.6777424395956443,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "exportaciones",
+   "D": 0.7539587804456815,
+   "R": 1.0,
+   "C": 0.1185255533988766,
+   "U": 0.08936338169226651,
+   "debug": {
+    "p_biased": 0.9481366210098557,
+    "p_unbiased": 0.8296110676109791,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "subcontinente",
+   "D": 0.6787584098154928,
+   "R": 1.0,
+   "C": 0.09028194356029562,
+   "U": 0.06127962844603833,
+   "debug": {
+    "p_biased": 0.9626241687742215,
+    "p_unbiased": 0.8723422252139259,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "andinos",
+   "D": 0.7782675340595903,
+   "R": 1.0,
+   "C": 0.023819400818860137,
+   "U": 0.018537866338071262,
+   "debug": {
+    "p_biased": 0.7846968146040418,
+    "p_unbiased": 0.7608774137851817,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "centros",
+   "D": 0.8236670963193644,
+   "R": 1.0,
+   "C": 0.015874601231515517,
+   "U": 0.013075386701590192,
+   "debug": {
+    "p_biased": 0.6952713630621491,
+    "p_unbiased": 0.6793967618306336,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "todavía",
+   "D": 0.9995856639279945,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.10809582471847534,
+    "p_unbiased": 0.3075992166996002,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "NITRE",
+   "D": 0.9949915759794019,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "Quinquenio",
+   "D": 0.9942616575558404,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Parlamentos",
+   "D": 0.9384588429026632,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "bioregional",
+   "D": 0.9204751146556953,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "firmados",
+   "D": 0.8949206035013183,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "generalizadas",
+   "D": 0.8404400114417989,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "cláusulas",
+   "D": 0.7179119225961575,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "extensión",
+   "D": 0.6840729756244067,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

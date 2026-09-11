@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-156-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Agricultural research",
+  "candidates": [
+    {
+      "word": "zibar",
+      "score": 0.8890180481635819,
+      "entropy": 1.052439292271932,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nos",
+      "score": 0.6885374107820891,
+      "entropy": 1.051138997077942,
+      "disagreement": 0.6
+    },
+    {
+      "word": "ópt",
+      "score": 0.6521778750851335,
+      "entropy": 0.41170232370495796,
+      "disagreement": 1.0
+    },
+    {
+      "word": "cambio",
+      "score": 0.6247617795611485,
+      "entropy": 1.1491388082504272,
+      "disagreement": 0.4
+    },
+    {
+      "word": "agrícola",
+      "score": 0.599219989000314,
+      "entropy": 0.5389679859159514,
+      "disagreement": 0.8
+    },
+    {
+      "word": "hasta",
+      "score": 0.5971637650248601,
+      "entropy": 1.3450119495391846,
+      "disagreement": 0.2
+    },
+    {
+      "word": "jefe",
+      "score": 0.5732097761269999,
+      "entropy": 0.7391366958618164,
+      "disagreement": 0.6
+    },
+    {
+      "word": "indof",
+      "score": 0.5037438106036397,
+      "entropy": 0.010135345975868404,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ello",
+      "score": 0.44442585193025236,
+      "entropy": 0.12019474804401398,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comerciantes",
+      "score": 0.4388285091583448,
+      "entropy": 0.6461231311162313,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ido",
+      "score": 0.41158530506149116,
+      "entropy": 0.03134937956929207,
+      "disagreement": 0.8
+    },
+    {
+      "word": "agradecería",
+      "score": 0.4108054967349658,
+      "entropy": 0.5703109080592791,
+      "disagreement": 0.4
+    },
+    {
+      "word": "teniendo",
+      "score": 0.40355548757293735,
+      "entropy": 0.009625865146517754,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comisario",
+      "score": 0.39875184805584585,
+      "entropy": 0.2671659042437871,
+      "disagreement": 0.6
+    },
+    {
+      "word": "agrícola",
+      "score": 0.3407302581589298,
+      "entropy": 0.11019685149076394,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tiempo",
+      "score": 0.33739388024972955,
+      "entropy": 0.9127775430679321,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.3349019187087128,
+      "entropy": 0.9060359001159668,
+      "disagreement": 0.0
+    },
+    {
+      "word": "totalmente",
+      "score": 0.30956133616007137,
+      "entropy": 0.8374806046485901,
+      "disagreement": 0.0
+    },
+    {
+      "word": "comisario",
+      "score": 0.3015421464816531,
+      "entropy": 0.004179060870228568,
+      "disagreement": 0.6
+    },
+    {
+      "word": "investigación",
+      "score": 0.30003939134841345,
+      "entropy": 0.00011357334733475,
+      "disagreement": 0.6
+    }
+  ]
+}

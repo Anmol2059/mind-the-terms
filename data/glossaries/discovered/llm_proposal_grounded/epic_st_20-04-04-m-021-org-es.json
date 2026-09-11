@@ -1,0 +1,36 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-021-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    "catástrofe",
+    "transporte marítimo"
+  ],
+  "detail": [
+    {
+      "original": "catástrofe",
+      "grounded": "catástrofe",
+      "how": "as-is"
+    },
+    {
+      "original": "pre petróleo prestige",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "transporte marítimo",
+      "grounded": "transporte marítimo",
+      "how": "as-is"
+    },
+    {
+      "original": "comunidades internacionales",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "decisiones políticas",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

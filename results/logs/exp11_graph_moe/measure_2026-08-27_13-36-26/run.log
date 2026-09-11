@@ -1,0 +1,5 @@
+[13:36:26] exp11 Stage A: glossary=fused_sugd_llm top_n=6 logit_w=1.5 shard 0/1, 3/3 sessions
+[13:37:50]   [1/3] epic_st_01-04-04-m-006-org-es n_terms=6 dp_mean=+0.0000 dl_mean=+0.0000 rt_ratio=0.740 (84s/session)
+[13:40:05]   [2/3] epic_st_01-04-04-m-028-org-es n_terms=6 dp_mean=-0.0137 dl_mean=-0.0023 rt_ratio=0.738 (109s/session)
+[13:42:19]   [3/3] epic_st_08-03-04-p-014-org-es n_terms=6 dp_mean=+0.0006 dl_mean=+0.0041 rt_ratio=0.665 (117s/session)
+[13:42:19] Written: /mnt/thau08a/aguragain/TFM/experiments/exp11_graph_moe/results/expert_deltas_fused_sugd_llm_shard0of1_2026-08-27_13-36-26.json

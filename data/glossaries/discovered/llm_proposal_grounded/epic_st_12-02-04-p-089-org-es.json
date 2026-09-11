@@ -1,0 +1,32 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-089-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Commission strategy on services of general interest (SGI)",
+  "candidates": [
+    "Servicios de interés general",
+    "acta",
+    "oral debate"
+  ],
+  "detail": [
+    {
+      "original": "commissions",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "services_of_general_interest",
+      "grounded": "Servicios de interés general",
+      "how": "translated"
+    },
+    {
+      "original": "acta",
+      "grounded": "acta",
+      "how": "as-is"
+    },
+    {
+      "original": "oral_debate",
+      "grounded": "oral debate",
+      "how": "despaced"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Core ASR
+openai-whisper
+transformers
+ctranslate2
+faster-whisper
+torch
+torchaudio
+numpy
+pyyaml
+soundfile
+librosa
+
+# MT (cascade: Whisper -> NLLB-200-3.3B)
+sentencepiece
+
+# Evaluation (thesis composite protocol: COMET-DA, COMET-Kiwi, TermAcc, BLEU, chrF)
+jiwer            # WER / CER (used by TermAcc / ASR-side ranking baseline)
+sacrebleu        # BLEU, chrF
+unbabel-comet    # COMET-DA, COMET-Kiwi

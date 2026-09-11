@@ -1,0 +1,6188 @@
+{
+  "model": "openai/whisper-large-v3",
+  "glossary": "exp27_utility_gated",
+  "budgets": [
+    0,
+    1,
+    3,
+    6,
+    12,
+    25
+  ],
+  "records": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "n_grounded": 3,
+      "baseline_words": 51,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 51,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "n_grounded": 1,
+      "baseline_words": 182,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 182,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 172,
+          "len_ratio": 0.945054945054945,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 172,
+          "len_ratio": 0.945054945054945,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 172,
+          "len_ratio": 0.945054945054945,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 172,
+          "len_ratio": 0.945054945054945,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 172,
+          "len_ratio": 0.945054945054945,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-014-org-es",
+      "n_grounded": 4,
+      "baseline_words": 189,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 189,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 176,
+          "len_ratio": 0.9312169312169312,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 184,
+          "len_ratio": 0.9735449735449735,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 182,
+          "len_ratio": 0.9629629629629629,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 182,
+          "len_ratio": 0.9629629629629629,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 182,
+          "len_ratio": 0.9629629629629629,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-020-org-es",
+      "n_grounded": 1,
+      "baseline_words": 115,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 115,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-031-org-es",
+      "n_grounded": 2,
+      "baseline_words": 98,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 98,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 86,
+          "len_ratio": 0.8775510204081632,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 98,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 98,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 98,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 98,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-054-org-es",
+      "n_grounded": 3,
+      "baseline_words": 154,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 154,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-057-org-es",
+      "n_grounded": 6,
+      "baseline_words": 152,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 6,
+          "n_words_out": 152,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 160,
+          "len_ratio": 1.0526315789473684,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 159,
+          "len_ratio": 1.0460526315789473,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 161,
+          "len_ratio": 1.0592105263157894,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 161,
+          "len_ratio": 1.0592105263157894,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 161,
+          "len_ratio": 1.0592105263157894,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-072-org-es",
+      "n_grounded": 1,
+      "baseline_words": 565,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 565,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 571,
+          "len_ratio": 1.0106194690265486,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 571,
+          "len_ratio": 1.0106194690265486,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 571,
+          "len_ratio": 1.0106194690265486,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 571,
+          "len_ratio": 1.0106194690265486,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 571,
+          "len_ratio": 1.0106194690265486,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-007-org-es",
+      "n_grounded": 1,
+      "baseline_words": 160,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 160,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 151,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 151,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 151,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 151,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 151,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-060-org-es",
+      "n_grounded": 3,
+      "baseline_words": 66,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-063-org-es",
+      "n_grounded": 3,
+      "baseline_words": 874,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 874,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 876,
+          "len_ratio": 1.002288329519451,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 3,
+          "n_words_out": 815,
+          "len_ratio": 0.9324942791762014,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 3,
+          "n_words_out": 815,
+          "len_ratio": 0.9324942791762014,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 3,
+          "n_words_out": 815,
+          "len_ratio": 0.9324942791762014,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 3,
+          "n_words_out": 815,
+          "len_ratio": 0.9324942791762014,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-029-org-es",
+      "n_grounded": 2,
+      "baseline_words": 390,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 390,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 351,
+          "len_ratio": 0.9,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 372,
+          "len_ratio": 0.9538461538461539,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 372,
+          "len_ratio": 0.9538461538461539,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 372,
+          "len_ratio": 0.9538461538461539,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 372,
+          "len_ratio": 0.9538461538461539,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-038-org-es",
+      "n_grounded": 6,
+      "baseline_words": 534,
+      "budgets": {
+        "0": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 534,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 533,
+          "len_ratio": 0.99812734082397,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 533,
+          "len_ratio": 0.99812734082397,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 533,
+          "len_ratio": 0.99812734082397,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 533,
+          "len_ratio": 0.99812734082397,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 533,
+          "len_ratio": 0.99812734082397,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-058-org-es",
+      "n_grounded": 4,
+      "baseline_words": 255,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 255,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 237,
+          "len_ratio": 0.9294117647058824,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 260,
+          "len_ratio": 1.0196078431372548,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 259,
+          "len_ratio": 1.0156862745098039,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 259,
+          "len_ratio": 1.0156862745098039,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 259,
+          "len_ratio": 1.0156862745098039,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-074-org-es",
+      "n_grounded": 6,
+      "baseline_words": 2843,
+      "budgets": {
+        "0": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 2843,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 11,
+          "total": 13,
+          "n_words_out": 2893,
+          "len_ratio": 1.0175870559268378,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 2881,
+          "len_ratio": 1.0133661625043968,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 11,
+          "total": 13,
+          "n_words_out": 2933,
+          "len_ratio": 1.0316567006683082,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 11,
+          "total": 13,
+          "n_words_out": 2933,
+          "len_ratio": 1.0316567006683082,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 11,
+          "total": 13,
+          "n_words_out": 2933,
+          "len_ratio": 1.0316567006683082,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-156-org-es",
+      "n_grounded": 6,
+      "baseline_words": 393,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 7,
+          "n_words_out": 393,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 380,
+          "len_ratio": 0.9669211195928753,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 397,
+          "len_ratio": 1.0101781170483461,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 397,
+          "len_ratio": 1.0101781170483461,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 397,
+          "len_ratio": 1.0101781170483461,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 397,
+          "len_ratio": 1.0101781170483461,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-159-org-es",
+      "n_grounded": 5,
+      "baseline_words": 47,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-164-org-es",
+      "n_grounded": 4,
+      "baseline_words": 495,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 495,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 487,
+          "len_ratio": 0.9838383838383838,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 515,
+          "len_ratio": 1.0404040404040404,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 412,
+          "len_ratio": 0.8323232323232324,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 412,
+          "len_ratio": 0.8323232323232324,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 412,
+          "len_ratio": 0.8323232323232324,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-165-org-es",
+      "n_grounded": 5,
+      "baseline_words": 514,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 514,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 439,
+          "len_ratio": 0.8540856031128404,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 513,
+          "len_ratio": 0.9980544747081712,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 504,
+          "len_ratio": 0.980544747081712,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 504,
+          "len_ratio": 0.980544747081712,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 504,
+          "len_ratio": 0.980544747081712,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-170-org-es",
+      "n_grounded": 4,
+      "baseline_words": 417,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 417,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 424,
+          "len_ratio": 1.0167865707434052,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 442,
+          "len_ratio": 1.0599520383693046,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 432,
+          "len_ratio": 1.0359712230215827,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 432,
+          "len_ratio": 1.0359712230215827,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 432,
+          "len_ratio": 1.0359712230215827,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-173-org-es",
+      "n_grounded": 2,
+      "baseline_words": 142,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 142,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 143,
+          "len_ratio": 1.0070422535211268,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 142,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 142,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 142,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 142,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-183-org-es",
+      "n_grounded": 4,
+      "baseline_words": 711,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 711,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 649,
+          "len_ratio": 0.9127988748241913,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 748,
+          "len_ratio": 1.0520393811533053,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 752,
+          "len_ratio": 1.0576652601969059,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 752,
+          "len_ratio": 1.0576652601969059,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 752,
+          "len_ratio": 1.0576652601969059,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-191-org-es",
+      "n_grounded": 6,
+      "baseline_words": 369,
+      "budgets": {
+        "0": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 369,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 370,
+          "len_ratio": 1.002710027100271,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 368,
+          "len_ratio": 0.997289972899729,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 340,
+          "len_ratio": 0.9214092140921409,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 340,
+          "len_ratio": 0.9214092140921409,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 340,
+          "len_ratio": 0.9214092140921409,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-194-org-es",
+      "n_grounded": 2,
+      "baseline_words": 232,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 232,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 215,
+          "len_ratio": 0.9267241379310345,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 215,
+          "len_ratio": 0.9267241379310345,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 215,
+          "len_ratio": 0.9267241379310345,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 215,
+          "len_ratio": 0.9267241379310345,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 215,
+          "len_ratio": 0.9267241379310345,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-202-org-es",
+      "n_grounded": 4,
+      "baseline_words": 317,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 317,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 308,
+          "len_ratio": 0.9716088328075709,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 288,
+          "len_ratio": 0.9085173501577287,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 292,
+          "len_ratio": 0.9211356466876972,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 292,
+          "len_ratio": 0.9211356466876972,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 292,
+          "len_ratio": 0.9211356466876972,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-03-04-m-008-org-es",
+      "n_grounded": 9,
+      "baseline_words": 688,
+      "budgets": {
+        "0": {
+          "hits": 14,
+          "total": 14,
+          "n_words_out": 688,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 14,
+          "total": 14,
+          "n_words_out": 684,
+          "len_ratio": 0.9941860465116279,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 13,
+          "total": 14,
+          "n_words_out": 712,
+          "len_ratio": 1.0348837209302326,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 14,
+          "total": 14,
+          "n_words_out": 723,
+          "len_ratio": 1.0508720930232558,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 13,
+          "total": 14,
+          "n_words_out": 724,
+          "len_ratio": 1.052325581395349,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 13,
+          "total": 14,
+          "n_words_out": 724,
+          "len_ratio": 1.052325581395349,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-017-org-es",
+      "n_grounded": 4,
+      "baseline_words": 488,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 488,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 505,
+          "len_ratio": 1.0348360655737705,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 511,
+          "len_ratio": 1.0471311475409837,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 508,
+          "len_ratio": 1.040983606557377,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 508,
+          "len_ratio": 1.040983606557377,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 508,
+          "len_ratio": 1.040983606557377,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-022-org-es",
+      "n_grounded": 5,
+      "baseline_words": 827,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 827,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 858,
+          "len_ratio": 1.037484885126965,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 6,
+          "n_words_out": 1019,
+          "len_ratio": 1.2321644498186215,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 867,
+          "len_ratio": 1.0483675937122128,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 867,
+          "len_ratio": 1.0483675937122128,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 867,
+          "len_ratio": 1.0483675937122128,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-032-org-es",
+      "n_grounded": 3,
+      "baseline_words": 664,
+      "budgets": {
+        "0": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 664,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 633,
+          "len_ratio": 0.9533132530120482,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 701,
+          "len_ratio": 1.055722891566265,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 701,
+          "len_ratio": 1.055722891566265,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 701,
+          "len_ratio": 1.055722891566265,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 701,
+          "len_ratio": 1.055722891566265,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-035-org-es",
+      "n_grounded": 3,
+      "baseline_words": 514,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 514,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 428,
+          "len_ratio": 0.8326848249027238,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 502,
+          "len_ratio": 0.9766536964980544,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 502,
+          "len_ratio": 0.9766536964980544,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 502,
+          "len_ratio": 0.9766536964980544,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 502,
+          "len_ratio": 0.9766536964980544,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-041-org-es",
+      "n_grounded": 2,
+      "baseline_words": 90,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 90,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-054-org-es",
+      "n_grounded": 5,
+      "baseline_words": 178,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 178,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 173,
+          "len_ratio": 0.9719101123595506,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 173,
+          "len_ratio": 0.9719101123595506,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 173,
+          "len_ratio": 0.9719101123595506,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 173,
+          "len_ratio": 0.9719101123595506,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 173,
+          "len_ratio": 0.9719101123595506,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-p-123-org-es",
+      "n_grounded": 9,
+      "baseline_words": 430,
+      "budgets": {
+        "0": {
+          "hits": 12,
+          "total": 12,
+          "n_words_out": 430,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 12,
+          "total": 12,
+          "n_words_out": 430,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 12,
+          "total": 12,
+          "n_words_out": 430,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 428,
+          "len_ratio": 0.9953488372093023,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 424,
+          "len_ratio": 0.986046511627907,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 424,
+          "len_ratio": 0.986046511627907,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-010-org-es",
+      "n_grounded": 9,
+      "baseline_words": 320,
+      "budgets": {
+        "0": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 320,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 311,
+          "len_ratio": 0.971875,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 310,
+          "len_ratio": 0.96875,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 302,
+          "len_ratio": 0.94375,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 304,
+          "len_ratio": 0.95,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 304,
+          "len_ratio": 0.95,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-028-org-es",
+      "n_grounded": 2,
+      "baseline_words": 78,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 75,
+          "len_ratio": 0.9615384615384616,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 75,
+          "len_ratio": 0.9615384615384616,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 75,
+          "len_ratio": 0.9615384615384616,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 75,
+          "len_ratio": 0.9615384615384616,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 75,
+          "len_ratio": 0.9615384615384616,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-038-org-es",
+      "n_grounded": 6,
+      "baseline_words": 268,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 268,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 267,
+          "len_ratio": 0.996268656716418,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 281,
+          "len_ratio": 1.0485074626865671,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 281,
+          "len_ratio": 1.0485074626865671,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 281,
+          "len_ratio": 1.0485074626865671,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 281,
+          "len_ratio": 1.0485074626865671,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-086-org-es",
+      "n_grounded": 0,
+      "baseline_words": 23,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-089-org-es",
+      "n_grounded": 4,
+      "baseline_words": 86,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 86,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-104-org-es",
+      "n_grounded": 0,
+      "baseline_words": 70,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 70,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-109-org-es",
+      "n_grounded": 3,
+      "baseline_words": 518,
+      "budgets": {
+        "0": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 518,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 515,
+          "len_ratio": 0.9942084942084942,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 518,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 518,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 518,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 8,
+          "total": 9,
+          "n_words_out": 518,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-112-org-es",
+      "n_grounded": 0,
+      "baseline_words": 47,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-012-org-es",
+      "n_grounded": 4,
+      "baseline_words": 1874,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 1874,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 1842,
+          "len_ratio": 0.9829242262540021,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 6,
+          "n_words_out": 1825,
+          "len_ratio": 0.9738527214514408,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 1911,
+          "len_ratio": 1.01974386339381,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 1911,
+          "len_ratio": 1.01974386339381,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 6,
+          "n_words_out": 1911,
+          "len_ratio": 1.01974386339381,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-013-org-es",
+      "n_grounded": 2,
+      "baseline_words": 738,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 738,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 706,
+          "len_ratio": 0.9566395663956639,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 726,
+          "len_ratio": 0.983739837398374,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 726,
+          "len_ratio": 0.983739837398374,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 726,
+          "len_ratio": 0.983739837398374,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 726,
+          "len_ratio": 0.983739837398374,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-016-org-es",
+      "n_grounded": 9,
+      "baseline_words": 413,
+      "budgets": {
+        "0": {
+          "hits": 12,
+          "total": 13,
+          "n_words_out": 413,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 11,
+          "total": 13,
+          "n_words_out": 404,
+          "len_ratio": 0.9782082324455206,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 413,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 414,
+          "len_ratio": 1.0024213075060533,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 409,
+          "len_ratio": 0.9903147699757869,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 13,
+          "total": 13,
+          "n_words_out": 409,
+          "len_ratio": 0.9903147699757869,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-021-org-es",
+      "n_grounded": 0,
+      "baseline_words": 416,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 416,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-024-org-es",
+      "n_grounded": 6,
+      "baseline_words": 295,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 295,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 298,
+          "len_ratio": 1.0101694915254238,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 273,
+          "len_ratio": 0.9254237288135593,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 299,
+          "len_ratio": 1.0135593220338983,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 299,
+          "len_ratio": 1.0135593220338983,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 299,
+          "len_ratio": 1.0135593220338983,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-032-org-es",
+      "n_grounded": 4,
+      "baseline_words": 426,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 426,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 385,
+          "len_ratio": 0.903755868544601,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 4,
+          "n_words_out": 438,
+          "len_ratio": 1.028169014084507,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 407,
+          "len_ratio": 0.9553990610328639,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 407,
+          "len_ratio": 0.9553990610328639,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 407,
+          "len_ratio": 0.9553990610328639,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-033-org-es",
+      "n_grounded": 2,
+      "baseline_words": 262,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 262,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-040-org-es",
+      "n_grounded": 2,
+      "baseline_words": 2012,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 2012,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1906,
+          "len_ratio": 0.9473161033797217,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 1942,
+          "len_ratio": 0.9652087475149106,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 1942,
+          "len_ratio": 0.9652087475149106,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 1942,
+          "len_ratio": 0.9652087475149106,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 1942,
+          "len_ratio": 0.9652087475149106,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-046-org-es",
+      "n_grounded": 2,
+      "baseline_words": 729,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 729,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 710,
+          "len_ratio": 0.9739368998628258,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 716,
+          "len_ratio": 0.9821673525377229,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 716,
+          "len_ratio": 0.9821673525377229,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 716,
+          "len_ratio": 0.9821673525377229,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 716,
+          "len_ratio": 0.9821673525377229,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-062-org-es",
+      "n_grounded": 0,
+      "baseline_words": 87,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 87,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-064-org-es",
+      "n_grounded": 1,
+      "baseline_words": 44,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 44,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-065-org-es",
+      "n_grounded": 7,
+      "baseline_words": 493,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 493,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 485,
+          "len_ratio": 0.9837728194726166,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 488,
+          "len_ratio": 0.9898580121703854,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 485,
+          "len_ratio": 0.9837728194726166,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 464,
+          "len_ratio": 0.9411764705882353,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 464,
+          "len_ratio": 0.9411764705882353,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-073-org-es",
+      "n_grounded": 0,
+      "baseline_words": 67,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 67,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-075-org-es",
+      "n_grounded": 1,
+      "baseline_words": 56,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 56,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-077-org-es",
+      "n_grounded": 5,
+      "baseline_words": 1010,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1010,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1020,
+          "len_ratio": 1.00990099009901,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1012,
+          "len_ratio": 1.001980198019802,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 902,
+          "len_ratio": 0.8930693069306931,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 902,
+          "len_ratio": 0.8930693069306931,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 902,
+          "len_ratio": 0.8930693069306931,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-078-org-es",
+      "n_grounded": 3,
+      "baseline_words": 66,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-081-org-es",
+      "n_grounded": 3,
+      "baseline_words": 82,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 82,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 82,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 316,
+          "len_ratio": 3.8536585365853657,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 316,
+          "len_ratio": 3.8536585365853657,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 316,
+          "len_ratio": 3.8536585365853657,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 316,
+          "len_ratio": 3.8536585365853657,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-002-org-es",
+      "n_grounded": 7,
+      "baseline_words": 647,
+      "budgets": {
+        "0": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 647,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 9,
+          "total": 11,
+          "n_words_out": 637,
+          "len_ratio": 0.9845440494590417,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 667,
+          "len_ratio": 1.0309119010819165,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 669,
+          "len_ratio": 1.0340030911901081,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 665,
+          "len_ratio": 1.027820710973725,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 11,
+          "total": 11,
+          "n_words_out": 665,
+          "len_ratio": 1.027820710973725,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-008-org-es",
+      "n_grounded": 5,
+      "baseline_words": 832,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 7,
+          "n_words_out": 832,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 815,
+          "len_ratio": 0.9795673076923077,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 7,
+          "n_words_out": 883,
+          "len_ratio": 1.0612980769230769,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 894,
+          "len_ratio": 1.0745192307692308,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 894,
+          "len_ratio": 1.0745192307692308,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 7,
+          "n_words_out": 894,
+          "len_ratio": 1.0745192307692308,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-013-org-es",
+      "n_grounded": 1,
+      "baseline_words": 30,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 30,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-018-org-es",
+      "n_grounded": 3,
+      "baseline_words": 75,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 75,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 75,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 72,
+          "len_ratio": 0.96,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 72,
+          "len_ratio": 0.96,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 72,
+          "len_ratio": 0.96,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 72,
+          "len_ratio": 0.96,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-001-org-es",
+      "n_grounded": 1,
+      "baseline_words": 483,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 483,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 482,
+          "len_ratio": 0.9979296066252588,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 482,
+          "len_ratio": 0.9979296066252588,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 482,
+          "len_ratio": 0.9979296066252588,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 482,
+          "len_ratio": 0.9979296066252588,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 482,
+          "len_ratio": 0.9979296066252588,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-003-org-es",
+      "n_grounded": 0,
+      "baseline_words": 25,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 25,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-005-org-es",
+      "n_grounded": 0,
+      "baseline_words": 66,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 66,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-007-org-es",
+      "n_grounded": 3,
+      "baseline_words": 23,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 23,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-008-org-es",
+      "n_grounded": 1,
+      "baseline_words": 31,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-009-org-es",
+      "n_grounded": 1,
+      "baseline_words": 33,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 33,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 0.9393939393939394,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 0.9393939393939394,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 0.9393939393939394,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 0.9393939393939394,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 31,
+          "len_ratio": 0.9393939393939394,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-010-org-es",
+      "n_grounded": 4,
+      "baseline_words": 170,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 170,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 190,
+          "len_ratio": 1.1176470588235294,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 189,
+          "len_ratio": 1.111764705882353,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 188,
+          "len_ratio": 1.1058823529411765,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 188,
+          "len_ratio": 1.1058823529411765,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 188,
+          "len_ratio": 1.1058823529411765,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-012-org-es",
+      "n_grounded": 2,
+      "baseline_words": 123,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 123,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 124,
+          "len_ratio": 1.008130081300813,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 124,
+          "len_ratio": 1.008130081300813,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 124,
+          "len_ratio": 1.008130081300813,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 124,
+          "len_ratio": 1.008130081300813,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 124,
+          "len_ratio": 1.008130081300813,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-04-04-m-055-org-es",
+      "n_grounded": 6,
+      "baseline_words": 412,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 412,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 413,
+          "len_ratio": 1.0024271844660195,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 412,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 435,
+          "len_ratio": 1.0558252427184467,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 435,
+          "len_ratio": 1.0558252427184467,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 435,
+          "len_ratio": 1.0558252427184467,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-002-org-es",
+      "n_grounded": 4,
+      "baseline_words": 207,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 207,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 171,
+          "len_ratio": 0.8260869565217391,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 208,
+          "len_ratio": 1.0048309178743962,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 208,
+          "len_ratio": 1.0048309178743962,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 208,
+          "len_ratio": 1.0048309178743962,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 208,
+          "len_ratio": 1.0048309178743962,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-004-org-es",
+      "n_grounded": 4,
+      "baseline_words": 94,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 94,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 44,
+          "len_ratio": 0.46808510638297873,
+          "collapsed": true
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 94,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 94,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 94,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 94,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-031-org-es",
+      "n_grounded": 2,
+      "baseline_words": 419,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 419,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 680,
+          "len_ratio": 1.6229116945107398,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 550,
+          "len_ratio": 1.3126491646778042,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 550,
+          "len_ratio": 1.3126491646778042,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 550,
+          "len_ratio": 1.3126491646778042,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 550,
+          "len_ratio": 1.3126491646778042,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-035-org-es",
+      "n_grounded": 0,
+      "baseline_words": 36,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 36,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-039-org-es",
+      "n_grounded": 1,
+      "baseline_words": 38,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 38,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-001-org-es",
+      "n_grounded": 8,
+      "baseline_words": 78,
+      "budgets": {
+        "0": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 78,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-003-org-es",
+      "n_grounded": 1,
+      "baseline_words": 22,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 22,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-005-org-es",
+      "n_grounded": 6,
+      "baseline_words": 274,
+      "budgets": {
+        "0": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 274,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 273,
+          "len_ratio": 0.9963503649635036,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 232,
+          "len_ratio": 0.8467153284671532,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 230,
+          "len_ratio": 0.8394160583941606,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 230,
+          "len_ratio": 0.8394160583941606,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 7,
+          "total": 7,
+          "n_words_out": 230,
+          "len_ratio": 0.8394160583941606,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-006-org-es",
+      "n_grounded": 1,
+      "baseline_words": 96,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 96,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 95,
+          "len_ratio": 0.9895833333333334,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 95,
+          "len_ratio": 0.9895833333333334,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 95,
+          "len_ratio": 0.9895833333333334,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 95,
+          "len_ratio": 0.9895833333333334,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 95,
+          "len_ratio": 0.9895833333333334,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-007-org-es",
+      "n_grounded": 2,
+      "baseline_words": 438,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 438,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 414,
+          "len_ratio": 0.9452054794520548,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 424,
+          "len_ratio": 0.9680365296803652,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 424,
+          "len_ratio": 0.9680365296803652,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 424,
+          "len_ratio": 0.9680365296803652,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 424,
+          "len_ratio": 0.9680365296803652,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-008-org-es",
+      "n_grounded": 1,
+      "baseline_words": 50,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 50,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-030-org-es",
+      "n_grounded": 1,
+      "baseline_words": 96,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 96,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 85,
+          "len_ratio": 0.8854166666666666,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 85,
+          "len_ratio": 0.8854166666666666,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 85,
+          "len_ratio": 0.8854166666666666,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 85,
+          "len_ratio": 0.8854166666666666,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 85,
+          "len_ratio": 0.8854166666666666,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-042-org-es",
+      "n_grounded": 8,
+      "baseline_words": 572,
+      "budgets": {
+        "0": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 572,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 480,
+          "len_ratio": 0.8391608391608392,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 800,
+          "len_ratio": 1.3986013986013985,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 568,
+          "len_ratio": 0.993006993006993,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 556,
+          "len_ratio": 0.972027972027972,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 556,
+          "len_ratio": 0.972027972027972,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-044-org-es",
+      "n_grounded": 4,
+      "baseline_words": 463,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 463,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 473,
+          "len_ratio": 1.0215982721382288,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 487,
+          "len_ratio": 1.0518358531317495,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 487,
+          "len_ratio": 1.0518358531317495,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 487,
+          "len_ratio": 1.0518358531317495,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 487,
+          "len_ratio": 1.0518358531317495,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-056-org-es",
+      "n_grounded": 3,
+      "baseline_words": 116,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 116,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-04-04-m-039-org-es",
+      "n_grounded": 1,
+      "baseline_words": 371,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 371,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 387,
+          "len_ratio": 1.0431266846361187,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 387,
+          "len_ratio": 1.0431266846361187,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 387,
+          "len_ratio": 1.0431266846361187,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 387,
+          "len_ratio": 1.0431266846361187,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 387,
+          "len_ratio": 1.0431266846361187,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-001-org-es",
+      "n_grounded": 6,
+      "baseline_words": 393,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 393,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 395,
+          "len_ratio": 1.005089058524173,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 392,
+          "len_ratio": 0.9974554707379135,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 396,
+          "len_ratio": 1.0076335877862594,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 396,
+          "len_ratio": 1.0076335877862594,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 396,
+          "len_ratio": 1.0076335877862594,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-004-org-es",
+      "n_grounded": 2,
+      "baseline_words": 458,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 458,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 451,
+          "len_ratio": 0.9847161572052402,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 2,
+          "n_words_out": 412,
+          "len_ratio": 0.8995633187772926,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 2,
+          "n_words_out": 412,
+          "len_ratio": 0.8995633187772926,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 2,
+          "n_words_out": 412,
+          "len_ratio": 0.8995633187772926,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 2,
+          "n_words_out": 412,
+          "len_ratio": 0.8995633187772926,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-006-org-es",
+      "n_grounded": 2,
+      "baseline_words": 37,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 37,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-023-org-es",
+      "n_grounded": 3,
+      "baseline_words": 367,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 367,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 368,
+          "len_ratio": 1.002724795640327,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 453,
+          "len_ratio": 1.2343324250681198,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 453,
+          "len_ratio": 1.2343324250681198,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 453,
+          "len_ratio": 1.2343324250681198,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 453,
+          "len_ratio": 1.2343324250681198,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-045-org-es",
+      "n_grounded": 0,
+      "baseline_words": 47,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 47,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-046-org-es",
+      "n_grounded": 3,
+      "baseline_words": 103,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 103,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 102,
+          "len_ratio": 0.9902912621359223,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 103,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 103,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 103,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 103,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-048-org-es",
+      "n_grounded": 2,
+      "baseline_words": 84,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 84,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-050-org-es",
+      "n_grounded": 2,
+      "baseline_words": 140,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 140,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 146,
+          "len_ratio": 1.042857142857143,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 139,
+          "len_ratio": 0.9928571428571429,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 139,
+          "len_ratio": 0.9928571428571429,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 139,
+          "len_ratio": 0.9928571428571429,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 139,
+          "len_ratio": 0.9928571428571429,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-061-org-es",
+      "n_grounded": 3,
+      "baseline_words": 241,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 241,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 255,
+          "len_ratio": 1.058091286307054,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 284,
+          "len_ratio": 1.1784232365145229,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 284,
+          "len_ratio": 1.1784232365145229,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 284,
+          "len_ratio": 1.1784232365145229,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 284,
+          "len_ratio": 1.1784232365145229,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-024-org-es",
+      "n_grounded": 3,
+      "baseline_words": 1004,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 12,
+          "n_words_out": 1004,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 10,
+          "total": 12,
+          "n_words_out": 961,
+          "len_ratio": 0.9571713147410359,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 1005,
+          "len_ratio": 1.000996015936255,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 1005,
+          "len_ratio": 1.000996015936255,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 1005,
+          "len_ratio": 1.000996015936255,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 11,
+          "total": 12,
+          "n_words_out": 1005,
+          "len_ratio": 1.000996015936255,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-027-org-es",
+      "n_grounded": 2,
+      "baseline_words": 319,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 280,
+          "len_ratio": 0.877742946708464,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 316,
+          "len_ratio": 0.9905956112852664,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 316,
+          "len_ratio": 0.9905956112852664,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 316,
+          "len_ratio": 0.9905956112852664,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 2,
+          "n_words_out": 316,
+          "len_ratio": 0.9905956112852664,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-030-org-es",
+      "n_grounded": 8,
+      "baseline_words": 480,
+      "budgets": {
+        "0": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 480,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 7,
+          "total": 8,
+          "n_words_out": 426,
+          "len_ratio": 0.8875,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 493,
+          "len_ratio": 1.0270833333333333,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 491,
+          "len_ratio": 1.0229166666666667,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 483,
+          "len_ratio": 1.00625,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 483,
+          "len_ratio": 1.00625,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-034-org-es",
+      "n_grounded": 4,
+      "baseline_words": 321,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 321,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 322,
+          "len_ratio": 1.0031152647975077,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 337,
+          "len_ratio": 1.0498442367601246,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 333,
+          "len_ratio": 1.0373831775700935,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 333,
+          "len_ratio": 1.0373831775700935,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 333,
+          "len_ratio": 1.0373831775700935,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-037-org-es",
+      "n_grounded": 3,
+      "baseline_words": 373,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 373,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 375,
+          "len_ratio": 1.0053619302949062,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 453,
+          "len_ratio": 1.2144772117962466,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 453,
+          "len_ratio": 1.2144772117962466,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 453,
+          "len_ratio": 1.2144772117962466,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 453,
+          "len_ratio": 1.2144772117962466,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-043-org-es",
+      "n_grounded": 2,
+      "baseline_words": 1771,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 2,
+          "n_words_out": 1771,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 2,
+          "n_words_out": 1338,
+          "len_ratio": 0.7555053642010163,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 2,
+          "n_words_out": 1494,
+          "len_ratio": 0.8435911914172783,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 2,
+          "n_words_out": 1494,
+          "len_ratio": 0.8435911914172783,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 2,
+          "n_words_out": 1494,
+          "len_ratio": 0.8435911914172783,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 2,
+          "n_words_out": 1494,
+          "len_ratio": 0.8435911914172783,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-047-org-es",
+      "n_grounded": 2,
+      "baseline_words": 876,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 876,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 870,
+          "len_ratio": 0.9931506849315068,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 832,
+          "len_ratio": 0.9497716894977168,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 832,
+          "len_ratio": 0.9497716894977168,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 832,
+          "len_ratio": 0.9497716894977168,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 832,
+          "len_ratio": 0.9497716894977168,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-072-org-es",
+      "n_grounded": 4,
+      "baseline_words": 232,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 232,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 236,
+          "len_ratio": 1.0172413793103448,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 236,
+          "len_ratio": 1.0172413793103448,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 240,
+          "len_ratio": 1.0344827586206897,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 240,
+          "len_ratio": 1.0344827586206897,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 240,
+          "len_ratio": 1.0344827586206897,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-081-org-es",
+      "n_grounded": 2,
+      "baseline_words": 1166,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 1166,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1192,
+          "len_ratio": 1.0222984562607205,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1210,
+          "len_ratio": 1.0377358490566038,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1210,
+          "len_ratio": 1.0377358490566038,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1210,
+          "len_ratio": 1.0377358490566038,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 1210,
+          "len_ratio": 1.0377358490566038,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-096-org-es",
+      "n_grounded": 5,
+      "baseline_words": 203,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 203,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 196,
+          "len_ratio": 0.9655172413793104,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 205,
+          "len_ratio": 1.0098522167487685,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 212,
+          "len_ratio": 1.0443349753694582,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 212,
+          "len_ratio": 1.0443349753694582,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 212,
+          "len_ratio": 1.0443349753694582,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-007-org-es",
+      "n_grounded": 4,
+      "baseline_words": 588,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 588,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 7,
+          "total": 9,
+          "n_words_out": 505,
+          "len_ratio": 0.858843537414966,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 830,
+          "len_ratio": 1.41156462585034,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 697,
+          "len_ratio": 1.185374149659864,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 697,
+          "len_ratio": 1.185374149659864,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 9,
+          "total": 9,
+          "n_words_out": 697,
+          "len_ratio": 1.185374149659864,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-008-org-es",
+      "n_grounded": 3,
+      "baseline_words": 1203,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1203,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1165,
+          "len_ratio": 0.9684123025768911,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1221,
+          "len_ratio": 1.0149625935162094,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1221,
+          "len_ratio": 1.0149625935162094,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1221,
+          "len_ratio": 1.0149625935162094,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 2,
+          "total": 3,
+          "n_words_out": 1221,
+          "len_ratio": 1.0149625935162094,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-009-org-es",
+      "n_grounded": 2,
+      "baseline_words": 671,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 671,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 549,
+          "len_ratio": 0.8181818181818182,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 670,
+          "len_ratio": 0.9985096870342772,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 670,
+          "len_ratio": 0.9985096870342772,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 670,
+          "len_ratio": 0.9985096870342772,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 670,
+          "len_ratio": 0.9985096870342772,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-011-org-es",
+      "n_grounded": 3,
+      "baseline_words": 304,
+      "budgets": {
+        "0": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 304,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 235,
+          "len_ratio": 0.7730263157894737,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 304,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 304,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 304,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 3,
+          "total": 3,
+          "n_words_out": 304,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-012-org-es",
+      "n_grounded": 5,
+      "baseline_words": 350,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 350,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 352,
+          "len_ratio": 1.0057142857142858,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 352,
+          "len_ratio": 1.0057142857142858,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 352,
+          "len_ratio": 1.0057142857142858,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 352,
+          "len_ratio": 1.0057142857142858,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 352,
+          "len_ratio": 1.0057142857142858,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-040-org-es",
+      "n_grounded": 6,
+      "baseline_words": 391,
+      "budgets": {
+        "0": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 391,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 389,
+          "len_ratio": 0.9948849104859335,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 368,
+          "len_ratio": 0.9411764705882353,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 8,
+          "n_words_out": 328,
+          "len_ratio": 0.8388746803069054,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 8,
+          "n_words_out": 328,
+          "len_ratio": 0.8388746803069054,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 8,
+          "n_words_out": 328,
+          "len_ratio": 0.8388746803069054,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-046-org-es",
+      "n_grounded": 0,
+      "baseline_words": 319,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 319,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-062-org-es",
+      "n_grounded": 6,
+      "baseline_words": 367,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 367,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 359,
+          "len_ratio": 0.9782016348773842,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 367,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 346,
+          "len_ratio": 0.9427792915531336,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 346,
+          "len_ratio": 0.9427792915531336,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 346,
+          "len_ratio": 0.9427792915531336,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-065-org-es",
+      "n_grounded": 5,
+      "baseline_words": 376,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 376,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 342,
+          "len_ratio": 0.9095744680851063,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 375,
+          "len_ratio": 0.9973404255319149,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 376,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 376,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 376,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-066-org-es",
+      "n_grounded": 0,
+      "baseline_words": 358,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 358,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-p-172-org-es",
+      "n_grounded": 4,
+      "baseline_words": 728,
+      "budgets": {
+        "0": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 728,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 568,
+          "len_ratio": 0.7802197802197802,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 735,
+          "len_ratio": 1.0096153846153846,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 813,
+          "len_ratio": 1.1167582417582418,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 813,
+          "len_ratio": 1.1167582417582418,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 5,
+          "total": 5,
+          "n_words_out": 813,
+          "len_ratio": 1.1167582417582418,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-p-187-org-es",
+      "n_grounded": 5,
+      "baseline_words": 402,
+      "budgets": {
+        "0": {
+          "hits": 7,
+          "total": 8,
+          "n_words_out": 402,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 8,
+          "n_words_out": 380,
+          "len_ratio": 0.945273631840796,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 7,
+          "total": 8,
+          "n_words_out": 403,
+          "len_ratio": 1.0024875621890548,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 415,
+          "len_ratio": 1.0323383084577114,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 415,
+          "len_ratio": 1.0323383084577114,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 8,
+          "total": 8,
+          "n_words_out": 415,
+          "len_ratio": 1.0323383084577114,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-012-org-es",
+      "n_grounded": 0,
+      "baseline_words": 793,
+      "budgets": {
+        "0": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 0,
+          "total": 0,
+          "n_words_out": 793,
+          "len_ratio": 1.0,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-023-org-es",
+      "n_grounded": 1,
+      "baseline_words": 453,
+      "budgets": {
+        "0": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 453,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 446,
+          "len_ratio": 0.9845474613686535,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 446,
+          "len_ratio": 0.9845474613686535,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 446,
+          "len_ratio": 0.9845474613686535,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 446,
+          "len_ratio": 0.9845474613686535,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 1,
+          "total": 1,
+          "n_words_out": 446,
+          "len_ratio": 0.9845474613686535,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-024-org-es",
+      "n_grounded": 8,
+      "baseline_words": 498,
+      "budgets": {
+        "0": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 498,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 9,
+          "total": 10,
+          "n_words_out": 505,
+          "len_ratio": 1.0140562248995983,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 505,
+          "len_ratio": 1.0140562248995983,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 497,
+          "len_ratio": 0.9979919678714859,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 505,
+          "len_ratio": 1.0140562248995983,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 10,
+          "total": 10,
+          "n_words_out": 505,
+          "len_ratio": 1.0140562248995983,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-027-org-es",
+      "n_grounded": 4,
+      "baseline_words": 432,
+      "budgets": {
+        "0": {
+          "hits": 2,
+          "total": 4,
+          "n_words_out": 432,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 446,
+          "len_ratio": 1.0324074074074074,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 446,
+          "len_ratio": 1.0324074074074074,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 446,
+          "len_ratio": 1.0324074074074074,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 446,
+          "len_ratio": 1.0324074074074074,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 446,
+          "len_ratio": 1.0324074074074074,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-028-org-es",
+      "n_grounded": 4,
+      "baseline_words": 440,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 440,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 453,
+          "len_ratio": 1.0295454545454545,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 455,
+          "len_ratio": 1.0340909090909092,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 455,
+          "len_ratio": 1.0340909090909092,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 455,
+          "len_ratio": 1.0340909090909092,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 455,
+          "len_ratio": 1.0340909090909092,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-041-org-es",
+      "n_grounded": 6,
+      "baseline_words": 421,
+      "budgets": {
+        "0": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 421,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 419,
+          "len_ratio": 0.995249406175772,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 440,
+          "len_ratio": 1.0451306413301662,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 398,
+          "len_ratio": 0.9453681710213777,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 398,
+          "len_ratio": 0.9453681710213777,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 6,
+          "total": 6,
+          "n_words_out": 398,
+          "len_ratio": 0.9453681710213777,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-044-org-es",
+      "n_grounded": 3,
+      "baseline_words": 454,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 454,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 3,
+          "total": 4,
+          "n_words_out": 452,
+          "len_ratio": 0.9955947136563876,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 474,
+          "len_ratio": 1.0440528634361232,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 474,
+          "len_ratio": 1.0440528634361232,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 474,
+          "len_ratio": 1.0440528634361232,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 4,
+          "n_words_out": 474,
+          "len_ratio": 1.0440528634361232,
+          "collapsed": false
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-054-org-es",
+      "n_grounded": 5,
+      "baseline_words": 225,
+      "budgets": {
+        "0": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 225,
+          "len_ratio": 1.0,
+          "collapsed": false
+        },
+        "1": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 227,
+          "len_ratio": 1.008888888888889,
+          "collapsed": false
+        },
+        "3": {
+          "hits": 3,
+          "total": 5,
+          "n_words_out": 221,
+          "len_ratio": 0.9822222222222222,
+          "collapsed": false
+        },
+        "6": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 226,
+          "len_ratio": 1.0044444444444445,
+          "collapsed": false
+        },
+        "12": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 226,
+          "len_ratio": 1.0044444444444445,
+          "collapsed": false
+        },
+        "25": {
+          "hits": 4,
+          "total": 5,
+          "n_words_out": 226,
+          "len_ratio": 1.0044444444444445,
+          "collapsed": false
+        }
+      }
+    }
+  ]
+}

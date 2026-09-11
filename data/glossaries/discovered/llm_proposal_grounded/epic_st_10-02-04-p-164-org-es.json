@@ -1,0 +1,32 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-164-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Recovery of the Northern hake stock",
+  "candidates": [
+    "norte",
+    "merluza",
+    "pesca"
+  ],
+  "detail": [
+    {
+      "original": "norte",
+      "grounded": "norte",
+      "how": "as-is"
+    },
+    {
+      "original": "merluza",
+      "grounded": "merluza",
+      "how": "as-is"
+    },
+    {
+      "original": "comunidad_espagnola",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "pesca",
+      "grounded": "pesca",
+      "how": "as-is"
+    }
+  ]
+}

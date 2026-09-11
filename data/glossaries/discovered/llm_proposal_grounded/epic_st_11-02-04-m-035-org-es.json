@@ -1,0 +1,67 @@
+{
+  "source_text_id": "epic_st_11-02-04-m-035-org-es",
+  "event_id": "epic_11-02-04-m",
+  "specific_topic": "Progress in implementing the area of freedom, security and justice (AFSJ) in 2003",
+  "candidates": [
+    "seguridad",
+    "la inmigración",
+    "la integración",
+    "la cooperación",
+    "desarrollo",
+    "la pobreza",
+    "las mafias",
+    "explotación"
+  ],
+  "detail": [
+    {
+      "original": "freedom",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "security",
+      "grounded": "seguridad",
+      "how": "translated"
+    },
+    {
+      "original": "justice",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "immigration",
+      "grounded": "la inmigración",
+      "how": "translated"
+    },
+    {
+      "original": "integration",
+      "grounded": "la integración",
+      "how": "translated"
+    },
+    {
+      "original": "cooperation",
+      "grounded": "la cooperación",
+      "how": "translated"
+    },
+    {
+      "original": "development",
+      "grounded": "desarrollo",
+      "how": "translated"
+    },
+    {
+      "original": "poverty",
+      "grounded": "la pobreza",
+      "how": "translated"
+    },
+    {
+      "original": "mafia",
+      "grounded": "las mafias",
+      "how": "translated"
+    },
+    {
+      "original": "exploitation",
+      "grounded": "explotación",
+      "how": "translated"
+    }
+  ]
+}

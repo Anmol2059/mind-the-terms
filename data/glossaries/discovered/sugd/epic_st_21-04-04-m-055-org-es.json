@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-04-04-m-055-org-es",
+  "event_id": "epic_21-04-04-m",
+  "specific_topic": "Situation in the Middle East",
+  "candidates": [
+    {
+      "word": "cin",
+      "score": 0.7611712552845331,
+      "entropy": 0.7101972103118896,
+      "disagreement": 1.0
+    },
+    {
+      "word": "seg",
+      "score": 0.6447161264923359,
+      "entropy": 0.3935300409793854,
+      "disagreement": 1.0
+    },
+    {
+      "word": "pide",
+      "score": 0.51260230575393,
+      "entropy": 0.3062054824549705,
+      "disagreement": 0.8
+    },
+    {
+      "word": "convers",
+      "score": 0.508618629047256,
+      "entropy": 0.02345094084739685,
+      "disagreement": 1.0
+    },
+    {
+      "word": "fuerza",
+      "score": 0.5020168877586552,
+      "entropy": 0.005499350838363171,
+      "disagreement": 1.0
+    },
+    {
+      "word": "mantenimiento",
+      "score": 0.5011255620769061,
+      "entropy": 0.003075639804592356,
+      "disagreement": 1.0
+    },
+    {
+      "word": "paz",
+      "score": 0.5003833179750486,
+      "entropy": 0.0010573144536465406,
+      "disagreement": 1.0
+    },
+    {
+      "word": "internacional",
+      "score": 0.5000550579649613,
+      "entropy": 0.00016470311675220728,
+      "disagreement": 1.0
+    },
+    {
+      "word": "dice",
+      "score": 0.44079787312439755,
+      "entropy": 0.1109533998533152,
+      "disagreement": 0.8
+    },
+    {
+      "word": "artículo",
+      "score": 0.35526288208969764,
+      "entropy": 0.4222089946269989,
+      "disagreement": 0.4
+    },
+    {
+      "word": "rantisi",
+      "score": 0.33398142668869507,
+      "entropy": 0.09241797921458783,
+      "disagreement": 0.6
+    },
+    {
+      "word": "asociación",
+      "score": 0.33338798462272135,
+      "entropy": 0.3627263257900874,
+      "disagreement": 0.4
+    },
+    {
+      "word": "continúan",
+      "score": 0.3111169652940016,
+      "entropy": 0.3021665142805432,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gobierno",
+      "score": 0.3089424865688549,
+      "entropy": 0.024331580847501755,
+      "disagreement": 0.6
+    },
+    {
+      "word": "última",
+      "score": 0.30768563175162267,
+      "entropy": 0.8366800546646118,
+      "disagreement": 0.0
+    },
+    {
+      "word": "parlamento",
+      "score": 0.30262766778376066,
+      "entropy": 0.007160196381543453,
+      "disagreement": 0.6
+    },
+    {
+      "word": "comisión",
+      "score": 0.3020866860631015,
+      "entropy": 0.005689147816156037,
+      "disagreement": 0.6
+    },
+    {
+      "word": "asimismo",
+      "score": 0.30100122780741634,
+      "entropy": 0.27465959390004474,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gobierno",
+      "score": 0.3009451133177396,
+      "entropy": 0.0025849598459899426,
+      "disagreement": 0.6
+    },
+    {
+      "word": "dispone",
+      "score": 0.30017081864973255,
+      "entropy": 0.0004794819396920502,
+      "disagreement": 0.6
+    }
+  ]
+}

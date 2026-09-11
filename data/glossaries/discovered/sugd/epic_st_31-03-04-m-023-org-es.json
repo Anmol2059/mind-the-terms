@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-023-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "word": "policí",
+      "score": 0.7021316043733982,
+      "entropy": 0.49560244381427765,
+      "disagreement": 1.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.7,
+      "entropy": 1.2259263452142477,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gracias",
+      "score": 0.6887371690493121,
+      "entropy": 0.9531283378601074,
+      "disagreement": 0.6
+    },
+    {
+      "word": "supong",
+      "score": 0.6884734578454352,
+      "entropy": 0.46211493387818336,
+      "disagreement": 1.0
+    },
+    {
+      "word": "mundial",
+      "score": 0.6136180324364566,
+      "entropy": 0.7689486742019653,
+      "disagreement": 0.6
+    },
+    {
+      "word": "contra",
+      "score": 0.6058817888613919,
+      "entropy": 0.7499806880950928,
+      "disagreement": 0.6
+    },
+    {
+      "word": "haría",
+      "score": 0.4810764925243495,
+      "entropy": 0.4439788017771207,
+      "disagreement": 0.6
+    },
+    {
+      "word": "onu",
+      "score": 0.468150774988473,
+      "entropy": 0.4122870862483978,
+      "disagreement": 0.6
+    },
+    {
+      "word": "conferencia",
+      "score": 0.4640310940095245,
+      "entropy": 0.4021863117814064,
+      "disagreement": 0.6
+    },
+    {
+      "word": "égida",
+      "score": 0.44403461973889585,
+      "entropy": 0.10797485957543056,
+      "disagreement": 0.8
+    },
+    {
+      "word": "central",
+      "score": 0.38736949998200365,
+      "entropy": 0.9497750401496887,
+      "disagreement": 0.0
+    },
+    {
+      "word": "falta",
+      "score": 0.379390550030144,
+      "entropy": 0.19466173648834229,
+      "disagreement": 0.6
+    },
+    {
+      "word": "bajo",
+      "score": 0.3703182528381348,
+      "entropy": 0.17241796851158142,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señor",
+      "score": 0.3441882684776768,
+      "entropy": 0.10835158079862595,
+      "disagreement": 0.6
+    },
+    {
+      "word": "celebrar",
+      "score": 0.3242761726763294,
+      "entropy": 0.05953042452892987,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europea",
+      "score": 0.30359194250609367,
+      "entropy": 0.008816122853507599,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europeo",
+      "score": 0.25693896132847144,
+      "entropy": 0.13961416482925415,
+      "disagreement": 0.4
+    },
+    {
+      "word": "señor",
+      "score": 0.2562262948654579,
+      "entropy": 0.1378668248653412,
+      "disagreement": 0.4
+    },
+    {
+      "word": "estabilidad",
+      "score": 0.2551500596185091,
+      "entropy": 0.3804114884696901,
+      "disagreement": 0.2
+    },
+    {
+      "word": "desigualdades",
+      "score": 0.2537144077729329,
+      "entropy": 0.1317080943379551,
+      "disagreement": 0.4
+    }
+  ]
+}

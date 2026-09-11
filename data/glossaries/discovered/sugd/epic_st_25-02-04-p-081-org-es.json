@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_25-02-04-p-081-org-es",
+  "event_id": "epic_25-02-04-p",
+  "specific_topic": "Economic and financial guidelines",
+  "candidates": [
+    {
+      "word": "sobre",
+      "score": 0.9591444049841666,
+      "entropy": 1.8015193939208984,
+      "disagreement": 1.0
+    },
+    {
+      "word": "impulsor",
+      "score": 0.7341793237871956,
+      "entropy": 1.311201791279018,
+      "disagreement": 0.8
+    },
+    {
+      "word": "efecto",
+      "score": 0.7056785265416543,
+      "entropy": 1.5917387008666992,
+      "disagreement": 0.6
+    },
+    {
+      "word": "económ",
+      "score": 0.5507429262632451,
+      "entropy": 0.1991002857685089,
+      "disagreement": 1.0
+    },
+    {
+      "word": "actividad",
+      "score": 0.5359874290097092,
+      "entropy": 0.1412050724029541,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europa",
+      "score": 0.5145985638734374,
+      "entropy": 0.057282932102680206,
+      "disagreement": 1.0
+    },
+    {
+      "word": "pact",
+      "score": 0.5117523761790276,
+      "entropy": 0.04611552506685257,
+      "disagreement": 1.0
+    },
+    {
+      "word": "presup",
+      "score": 0.5056295356563679,
+      "entropy": 0.02209172211587429,
+      "disagreement": 1.0
+    },
+    {
+      "word": "está",
+      "score": 0.5005368818996183,
+      "entropy": 0.0021099979639984667,
+      "disagreement": 1.0
+    },
+    {
+      "word": "reemplazar",
+      "score": 0.500536722832416,
+      "entropy": 0.0021093738420555988,
+      "disagreement": 1.0
+    },
+    {
+      "word": "mucho",
+      "score": 0.5004562388576684,
+      "entropy": 0.0017935839496203698,
+      "disagreement": 1.0
+    },
+    {
+      "word": "aspect",
+      "score": 0.5002228007293827,
+      "entropy": 0.000877657497767359,
+      "disagreement": 1.0
+    },
+    {
+      "word": "fut",
+      "score": 0.5000914097417544,
+      "entropy": 0.0003621269715949893,
+      "disagreement": 1.0
+    },
+    {
+      "word": "simpl",
+      "score": 0.500010884956184,
+      "entropy": 4.617695230990648e-05,
+      "disagreement": 1.0
+    },
+    {
+      "word": "adicionales",
+      "score": 0.46501093931004545,
+      "entropy": 0.2550827881168516,
+      "disagreement": 0.8
+    },
+    {
+      "word": "124",
+      "score": 0.45247833061434733,
+      "entropy": 0.20590938230088796,
+      "disagreement": 0.8
+    },
+    {
+      "word": "criterios",
+      "score": 0.4213423420297966,
+      "entropy": 0.08374306886010648,
+      "disagreement": 0.8
+    },
+    {
+      "word": "elementos",
+      "score": 0.3847743929997807,
+      "entropy": 0.33262740410282277,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europea",
+      "score": 0.3358365159041777,
+      "entropy": 0.14061294417479075,
+      "disagreement": 0.6
+    },
+    {
+      "word": "crecimiento",
+      "score": 0.32560612638331304,
+      "entropy": 0.10047261044383049,
+      "disagreement": 0.6
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_12-02-04-m-028-org-es",
+  "event_id": "epic_12-02-04-m",
+  "specific_topic": "Reinvigorating EU actions on human rights and democratisation with Mediterranean partners",
+  "candidates": [
+    {
+      "word": "gust",
+      "score": 0.570854685305256,
+      "entropy": 0.14969459176063538,
+      "disagreement": 1.0
+    },
+    {
+      "word": "conformidad",
+      "score": 0.5,
+      "entropy": 1.0562515258789062,
+      "disagreement": 0.0
+    },
+    {
+      "word": "derechos",
+      "score": 0.3211010327282103,
+      "entropy": 0.6783326864242554,
+      "disagreement": 0.0
+    },
+    {
+      "word": "debate",
+      "score": 0.2695771456896302,
+      "entropy": 0.3582429038360715,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisario",
+      "score": 0.25100733753185445,
+      "entropy": 0.5302618040392796,
+      "disagreement": 0.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.2005870292739442,
+      "entropy": 0.0012562221963889897,
+      "disagreement": 0.4
+    },
+    {
+      "word": "lugar",
+      "score": 0.19875061836656382,
+      "entropy": 0.2086239350028336,
+      "disagreement": 0.2
+    },
+    {
+      "word": "patten",
+      "score": 0.1970815484646708,
+      "entropy": 0.2050980736191074,
+      "disagreement": 0.2
+    },
+    {
+      "word": "votación",
+      "score": 0.15541912639297562,
+      "entropy": 0.32833450188627467,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.1370226878468788,
+      "entropy": 0.07822548598051071,
+      "disagreement": 0.2
+    },
+    {
+      "word": "nuevo",
+      "score": 0.12574848701745547,
+      "entropy": 0.26565614342689514,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tiene",
+      "score": 0.12270565930494605,
+      "entropy": 0.047981181647628546,
+      "disagreement": 0.2
+    },
+    {
+      "word": "patten",
+      "score": 0.11840259460988589,
+      "entropy": 0.03889108325044314,
+      "disagreement": 0.2
+    },
+    {
+      "word": "declaración",
+      "score": 0.11714234382033285,
+      "entropy": 0.24747591746563558,
+      "disagreement": 0.0
+    },
+    {
+      "word": "orden",
+      "score": 0.11528824468747915,
+      "entropy": 0.03231211006641388,
+      "disagreement": 0.2
+    },
+    {
+      "word": "señorías",
+      "score": 0.10973696532001855,
+      "entropy": 0.02058519465693583,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisión",
+      "score": 0.10626412716663015,
+      "entropy": 0.013248925562947989,
+      "disagreement": 0.2
+    },
+    {
+      "word": "mediterráneos",
+      "score": 0.10153542456755568,
+      "entropy": 0.003259679534191188,
+      "disagreement": 0.2
+    },
+    {
+      "word": "día",
+      "score": 0.10136882741873618,
+      "entropy": 0.0029077479266561568,
+      "disagreement": 0.2
+    },
+    {
+      "word": "queda",
+      "score": 0.10093667886504794,
+      "entropy": 0.0019948467379435897,
+      "disagreement": 0.2
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-062-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Charging HGVs for infrastructure",
+  "candidates": [
+    {
+      "word": "parlamento",
+      "score": 0.6385747883621046,
+      "entropy": 0.19767610618146136,
+      "disagreement": 0.2
+    },
+    {
+      "word": "horas",
+      "score": 0.511651498464456,
+      "entropy": 0.016759090241976082,
+      "disagreement": 0.2
+    },
+    {
+      "word": "queda",
+      "score": 0.5036884095814624,
+      "entropy": 0.005408468306995928,
+      "disagreement": 0.2
+    },
+    {
+      "word": "muchas",
+      "score": 0.4853028630317774,
+      "entropy": 0.691903829574585,
+      "disagreement": 0.0
+    },
+    {
+      "word": "partir",
+      "score": 0.34789091313518006,
+      "entropy": 0.49603623151779175,
+      "disagreement": 0.0
+    },
+    {
+      "word": "diario",
+      "score": 0.039122896017709546,
+      "entropy": 0.05591694120084867,
+      "disagreement": 0.0
+    },
+    {
+      "word": "publicada",
+      "score": 0.03596274624935564,
+      "entropy": 0.05141244981496129,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cerrado",
+      "score": 0.003006946985621768,
+      "entropy": 0.004437108524143696,
+      "disagreement": 0.0
+    },
+    {
+      "word": "será",
+      "score": 0.0016224151965138058,
+      "entropy": 0.002463590819388628,
+      "disagreement": 0.0
+    },
+    {
+      "word": "procederá",
+      "score": 0.0015990563037146571,
+      "entropy": 0.002430294950803121,
+      "disagreement": 0.0
+    },
+    {
+      "word": "votación",
+      "score": 0.0005512304212265266,
+      "entropy": 0.0009367193270009011,
+      "disagreement": 0.0
+    }
+  ]
+}

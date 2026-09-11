@@ -1,0 +1,59 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-009-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "medio",
+      "score": 0.1998438835144043
+    },
+    {
+      "word": "sala",
+      "score": 0.10064561665058136
+    },
+    {
+      "word": "haya",
+      "score": 0.08914124220609665
+    },
+    {
+      "word": "R01-101",
+      "score": 0.0790663514053449
+    },
+    {
+      "word": "reanudará",
+      "score": 0.018421991844661534
+    },
+    {
+      "word": "timbre",
+      "score": 0.007712271573836915
+    },
+    {
+      "word": "suspende",
+      "score": 0.004521443508565426
+    },
+    {
+      "word": "recuento",
+      "score": 0.0027755673218052834
+    },
+    {
+      "word": "votos",
+      "score": 0.0022446663736748937
+    },
+    {
+      "word": "sesión",
+      "score": 0.0004863213180215098
+    },
+    {
+      "word": "proceder",
+      "score": 0.00045679202366954996
+    },
+    {
+      "word": "monitores",
+      "score": 0.00043371169886086136
+    },
+    {
+      "word": "anunciada",
+      "score": 0.00032449625723529607
+    }
+  ]
+}

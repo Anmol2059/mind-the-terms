@@ -1,0 +1,24 @@
+{
+  "n_sessions": 34,
+  "n_words": 6578,
+  "n_errors": 125,
+  "error_rate": 0.01900273639404074,
+  "label_cleaning_applied": true,
+  "n_dropped_label_noise": 7206,
+  "individual_auc": {
+    "decoder_entropy": 0.91476,
+    "neg_log_prob": 0.90339,
+    "attention_entropy": 0.490285,
+    "sample_disagreement": 0.7698625
+  },
+  "combined_auc_cv": 0.886075,
+  "best_individual": "decoder_entropy",
+  "complementarity_gain": -0.02868500000000007,
+  "permutation_p_combined": 0.0,
+  "combination_coefficients": {
+    "decoder_entropy": 2.033013331708897,
+    "neg_log_prob": -0.40626411588536815,
+    "attention_entropy": -0.3609624728442191,
+    "sample_disagreement": 0.3578711995488026
+  }
+}

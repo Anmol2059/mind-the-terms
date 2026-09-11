@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_20-04-04-m-046-org-es",
+ "rows": [
+  {
+   "term": "Prisino",
+   "D": 0.9996816533796432,
+   "R": 1.0,
+   "C": 0.4462654707461454,
+   "U": 0.44612340364175146,
+   "debug": {
+    "p_biased": 0.969294848774368,
+    "p_unbiased": 0.5230293780282226,
+    "chunk": 10
+   }
+  },
+  {
+   "term": "retrotegernos",
+   "D": 0.9578717261554827,
+   "R": 1.0,
+   "C": 0.34695572580524836,
+   "U": 0.33233907997660156,
+   "debug": {
+    "p_biased": 0.9797934434196858,
+    "p_unbiased": 0.6328377176144374,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "arduos",
+   "D": 0.7858115009799238,
+   "R": 1.0,
+   "C": 0.2824446801270145,
+   "U": 0.22194827803440373,
+   "debug": {
+    "p_biased": 0.9937498131266831,
+    "p_unbiased": 0.7113051329996686,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "contrapestación",
+   "D": 0.8594856987390241,
+   "R": 1.0,
+   "C": 0.19020516127575815,
+   "U": 0.16347861594286378,
+   "debug": {
+    "p_biased": 0.987649905257205,
+    "p_unbiased": 0.7974447439814468,
+    "chunk": 7
+   }
+  },
+  {
+   "term": "euroviñeta",
+   "D": 0.8220155712256128,
+   "R": 1.0,
+   "C": 0.15399147385680667,
+   "U": 0.12658338934627694,
+   "debug": {
+    "p_biased": 0.9611334785448086,
+    "p_unbiased": 0.8071420046880019,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "empresas",
+   "D": 0.9999934957994127,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "género",
+   "D": 0.9998930310346059,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "infraestructura",
+   "D": 0.9995846349431374,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "dicho",
+   "D": 0.9965506474953949,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "retras",
+   "D": 0.9937370154581374,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "recaber",
+   "D": 0.923795566805301,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "facilita",
+   "D": 0.9180389686379309,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Cochilobo",
+   "D": 0.9706331693178973,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "infra",
+   "D": 0.8477038759175196,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "proyectos",
+   "D": 0.7667459057238226,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

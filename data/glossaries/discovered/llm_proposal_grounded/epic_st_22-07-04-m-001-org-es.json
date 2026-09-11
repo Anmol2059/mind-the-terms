@@ -1,0 +1,43 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-001-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    "abogado",
+    "señor bossi",
+    "señor koldo gorostiaga",
+    "primer juez de instrucción"
+  ],
+  "detail": [
+    {
+      "original": "abogado",
+      "grounded": "abogado",
+      "how": "as-is"
+    },
+    {
+      "original": "señor bossi",
+      "grounded": "señor bossi",
+      "how": "as-is"
+    },
+    {
+      "original": "señora bossi",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "señor koldo gorostiaga",
+      "grounded": "señor koldo gorostiaga",
+      "how": "as-is"
+    },
+    {
+      "original": "primer juez de instrucción",
+      "grounded": "primer juez de instrucción",
+      "how": "as-is"
+    },
+    {
+      "original": "título de tribunal",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

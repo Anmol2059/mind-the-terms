@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-007-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Election of Quaestors",
+  "candidates": [
+    {
+      "word": "piloto",
+      "score": 0.6,
+      "entropy": 5.988367557525635,
+      "disagreement": 0.2
+    },
+    {
+      "word": "sign",
+      "score": 0.5997569800529853,
+      "entropy": 1.1947658061981201,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ele",
+      "score": 0.5579481370598753,
+      "entropy": 0.6940326690673828,
+      "disagreement": 1.0
+    },
+    {
+      "word": "amapill",
+      "score": 0.5489032915476226,
+      "entropy": 0.5857050152990269,
+      "disagreement": 1.0
+    },
+    {
+      "word": "dalí",
+      "score": 0.5448775818324266,
+      "entropy": 1.7351629772456363,
+      "disagreement": 0.8
+    },
+    {
+      "word": "vot",
+      "score": 0.542833564690314,
+      "entropy": 0.5130095481872559,
+      "disagreement": 1.0
+    },
+    {
+      "word": "bangok",
+      "score": 0.5013279420061955,
+      "entropy": 0.01590799819678068,
+      "disagreement": 1.0
+    },
+    {
+      "word": "clint",
+      "score": 0.48618082181982714,
+      "entropy": 1.0321678528562188,
+      "disagreement": 0.8
+    },
+    {
+      "word": "332",
+      "score": 0.475963110857067,
+      "entropy": 0.9097931087017059,
+      "disagreement": 0.8
+    },
+    {
+      "word": "395",
+      "score": 0.44273320631839963,
+      "entropy": 0.5118075832724571,
+      "disagreement": 0.8
+    },
+    {
+      "word": "modigliani",
+      "score": 0.429213804550961,
+      "entropy": 0.34988938667811453,
+      "disagreement": 0.8
+    },
+    {
+      "word": "turner",
+      "score": 0.42397637715292613,
+      "entropy": 0.2871621437370777,
+      "disagreement": 0.8
+    },
+    {
+      "word": "pintores",
+      "score": 0.41801028376363053,
+      "entropy": 0.21570786647498608,
+      "disagreement": 0.8
+    },
+    {
+      "word": "359",
+      "score": 0.417218691669593,
+      "entropy": 0.20622718334197998,
+      "disagreement": 0.8
+    },
+    {
+      "word": "renoir",
+      "score": 0.4164887367570318,
+      "entropy": 0.19748471196119985,
+      "disagreement": 0.8
+    },
+    {
+      "word": "bien",
+      "score": 0.41431606316636094,
+      "entropy": 0.17146319150924683,
+      "disagreement": 0.8
+    },
+    {
+      "word": "votos",
+      "score": 0.4064884748562172,
+      "entropy": 0.07771429605782032,
+      "disagreement": 0.8
+    },
+    {
+      "word": "cuatro",
+      "score": 0.4046645487528572,
+      "entropy": 0.05586962937377393,
+      "disagreement": 0.8
+    },
+    {
+      "word": "359",
+      "score": 0.4034907407290304,
+      "entropy": 1.239484041929245,
+      "disagreement": 0.6
+    },
+    {
+      "word": "399",
+      "score": 0.40178014426386116,
+      "entropy": 0.02132390160113573,
+      "disagreement": 0.8
+    }
+  ]
+}

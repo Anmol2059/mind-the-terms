@@ -1,0 +1,38 @@
+{
+  "source_text_id": "epic_st_25-02-04-p-072-org-es",
+  "event_id": "epic_25-02-04-p",
+  "specific_topic": "Economic and financial guidelines",
+  "candidates": [
+    "investigación y desarrollo",
+    "Tecnologías limpias",
+    "el Protocolo de Kioto",
+    "reducción de las emisiones"
+  ],
+  "detail": [
+    {
+      "original": "investigation_and_development",
+      "grounded": "investigación y desarrollo",
+      "how": "translated"
+    },
+    {
+      "original": "clean_technologies",
+      "grounded": "Tecnologías limpias",
+      "how": "translated"
+    },
+    {
+      "original": "green_protocol",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "kioto_protocol",
+      "grounded": "el Protocolo de Kioto",
+      "how": "translated"
+    },
+    {
+      "original": "emission_reduction",
+      "grounded": "reducción de las emisiones",
+      "how": "translated"
+    }
+  ]
+}

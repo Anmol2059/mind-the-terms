@@ -1,0 +1,336 @@
+[18:36:05] Split: 40 calibration / 86 held-out (seed=42)
+[18:36:05] === calibration: w_tfidf=0.0 ===
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [15:36<31:12, 936.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [26:39<12:55, 775.53s/it]Loading checkpoint shards: 100%|██████████| 3/3 [32:18<00:00, 576.38s/it]Loading checkpoint shards: 100%|██████████| 3/3 [32:18<00:00, 646.22s/it]
+[19:37:07]     [10/40] epic_st_11-02-04-p-123-org-es termacc=0.895
+[19:40:26]     [20/40] epic_st_20-07-04-p-001-org-es termacc=0.909
+[19:41:42]     [30/40] epic_st_21-07-04-p-056-org-es termacc=0.727
+[19:46:24]     [40/40] epic_st_31-03-04-m-054-org-es termacc=0.900
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 319.26it/s]
+Lightning automatically upgraded your loaded checkpoint from v1.8.2 to v2.6.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../../../autofs/thau00a/home/aguragain/.cache/huggingface/hub/models--Unbabel--wmt22-cometkiwi-da/snapshots/1ad785194e391eebc6c53e2d0776cada8f83179a/checkpoints/model.ckpt`
+Encoder model frozen.
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/pytorch_lightning/core/saving.py:197: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+You are using a CUDA device ('NVIDIA RTX 6000 Ada Generation') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/5 [00:00<?, ?it/s]Predicting DataLoader 0:  20%|██        | 1/5 [00:00<00:03,  1.10it/s]Predicting DataLoader 0:  40%|████      | 2/5 [00:00<00:01,  2.15it/s]Predicting DataLoader 0:  60%|██████    | 3/5 [00:00<00:00,  3.04it/s]Predicting DataLoader 0:  80%|████████  | 4/5 [00:01<00:00,  3.63it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:01<00:00,  4.09it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:01<00:00,  3.74it/s]
+[19:50:43]   RESULT w_tfidf=0.0: TermAcc=0.8473 COMET-Kiwi=0.5338 p=0.1730 (4360s)
+[19:50:43] === calibration: w_tfidf=0.25 ===
+Processing audio with duration 01:08.499
+Processing audio with duration 01:12.864
+Processing audio with duration 04:13.585
+Processing audio with duration 00:23.870
+Processing audio with duration 00:25.496
+Processing audio with duration 03:22.432
+Processing audio with duration 05:58.957
+Processing audio with duration 03:28.329
+Processing audio with duration 00:47.369
+Processing audio with duration 03:16.719
+[19:52:51]     [10/40] epic_st_11-02-04-p-123-org-es termacc=0.895
+Processing audio with duration 00:27.841
+Processing audio with duration 00:09.288
+Processing audio with duration 02:57.470
+Processing audio with duration 01:46.835
+Processing audio with duration 05:02.695
+Processing audio with duration 00:39.660
+Processing audio with duration 00:19.133
+Processing audio with duration 08:34.415
+Processing audio with duration 00:12.725
+Processing audio with duration 06:53.454
+[19:54:52]     [20/40] epic_st_20-07-04-p-001-org-es termacc=0.909
+Processing audio with duration 00:11.215
+Processing audio with duration 00:17.508
+Processing audio with duration 00:44.397
+Processing audio with duration 02:20.759
+Processing audio with duration 00:19.853
+Processing audio with duration 00:48.483
+Processing audio with duration 02:32.880
+Processing audio with duration 00:40.960
+Processing audio with duration 03:05.365
+Processing audio with duration 00:47.856
+[19:56:04]     [30/40] epic_st_21-07-04-p-056-org-es termacc=0.727
+Processing audio with duration 02:44.769
+Processing audio with duration 00:38.870
+Processing audio with duration 02:14.629
+Processing audio with duration 02:56.379
+Processing audio with duration 12:16.096
+Processing audio with duration 05:49.902
+Processing audio with duration 02:14.954
+Processing audio with duration 02:08.894
+Processing audio with duration 03:10.729
+Processing audio with duration 01:43.607
+[19:58:55]     [40/40] epic_st_31-03-04-m-054-org-es termacc=0.900
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/5 [00:00<?, ?it/s]Predicting DataLoader 0:  20%|██        | 1/5 [00:00<00:00, 59.80it/s]Predicting DataLoader 0:  40%|████      | 2/5 [00:00<00:00, 46.23it/s]Predicting DataLoader 0:  60%|██████    | 3/5 [00:00<00:00, 28.96it/s]Predicting DataLoader 0:  80%|████████  | 4/5 [00:00<00:00, 17.02it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00, 13.53it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00, 10.07it/s]
+[19:59:01]   RESULT w_tfidf=0.25: TermAcc=0.8608 COMET-Kiwi=0.5413 p=0.2614 (495s)
+[19:59:01] === calibration: w_tfidf=0.5 ===
+Processing audio with duration 01:08.499
+Processing audio with duration 01:12.864
+Processing audio with duration 04:13.585
+Processing audio with duration 00:23.870
+Processing audio with duration 00:25.496
+Processing audio with duration 03:22.432
+Processing audio with duration 05:58.957
+Processing audio with duration 03:28.329
+Processing audio with duration 00:47.369
+Processing audio with duration 03:16.719
+[20:01:42]     [10/40] epic_st_11-02-04-p-123-org-es termacc=0.895
+Processing audio with duration 00:27.841
+Processing audio with duration 00:09.288
+Processing audio with duration 02:57.470
+Processing audio with duration 01:46.835
+Processing audio with duration 05:02.695
+Processing audio with duration 00:39.660
+Processing audio with duration 00:19.133
+Processing audio with duration 08:34.415
+Processing audio with duration 00:12.725
+Processing audio with duration 06:53.454
+[20:03:39]     [20/40] epic_st_20-07-04-p-001-org-es termacc=0.909
+Processing audio with duration 00:11.215
+Processing audio with duration 00:17.508
+Processing audio with duration 00:44.397
+Processing audio with duration 02:20.759
+Processing audio with duration 00:19.853
+Processing audio with duration 00:48.483
+Processing audio with duration 02:32.880
+Processing audio with duration 00:40.960
+Processing audio with duration 03:05.365
+Processing audio with duration 00:47.856
+[20:05:22]     [30/40] epic_st_21-07-04-p-056-org-es termacc=0.727
+Processing audio with duration 02:44.769
+Processing audio with duration 00:38.870
+Processing audio with duration 02:14.629
+Processing audio with duration 02:56.379
+Processing audio with duration 12:16.096
+Processing audio with duration 05:49.902
+Processing audio with duration 02:14.954
+Processing audio with duration 02:08.894
+Processing audio with duration 03:10.729
+Processing audio with duration 01:43.607
+[20:08:41]     [40/40] epic_st_31-03-04-m-054-org-es termacc=0.900
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/5 [00:00<?, ?it/s]Predicting DataLoader 0:  20%|██        | 1/5 [00:00<00:00, 57.92it/s]Predicting DataLoader 0:  40%|████      | 2/5 [00:00<00:00, 43.73it/s]Predicting DataLoader 0:  60%|██████    | 3/5 [00:00<00:00, 26.04it/s]Predicting DataLoader 0:  80%|████████  | 4/5 [00:00<00:00, 16.24it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00, 13.09it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00,  9.82it/s]
+[20:08:44]   RESULT w_tfidf=0.5: TermAcc=0.8593 COMET-Kiwi=0.5398 p=0.2236 (541s)
+[20:08:44] === calibration: w_tfidf=0.75 ===
+Processing audio with duration 01:08.499
+Processing audio with duration 01:12.864
+Processing audio with duration 04:13.585
+Processing audio with duration 00:23.870
+Processing audio with duration 00:25.496
+Processing audio with duration 03:22.432
+Processing audio with duration 05:58.957
+Processing audio with duration 03:28.329
+Processing audio with duration 00:47.369
+Processing audio with duration 03:16.719
+[20:10:46]     [10/40] epic_st_11-02-04-p-123-org-es termacc=0.895
+Processing audio with duration 00:27.841
+Processing audio with duration 00:09.288
+Processing audio with duration 02:57.470
+Processing audio with duration 01:46.835
+Processing audio with duration 05:02.695
+Processing audio with duration 00:39.660
+Processing audio with duration 00:19.133
+Processing audio with duration 08:34.415
+Processing audio with duration 00:12.725
+Processing audio with duration 06:53.454
+[20:12:41]     [20/40] epic_st_20-07-04-p-001-org-es termacc=0.909
+Processing audio with duration 00:11.215
+Processing audio with duration 00:17.508
+Processing audio with duration 00:44.397
+Processing audio with duration 02:20.759
+Processing audio with duration 00:19.853
+Processing audio with duration 00:48.483
+Processing audio with duration 02:32.880
+Processing audio with duration 00:40.960
+Processing audio with duration 03:05.365
+Processing audio with duration 00:47.856
+[20:13:47]     [30/40] epic_st_21-07-04-p-056-org-es termacc=0.727
+Processing audio with duration 02:44.769
+Processing audio with duration 00:38.870
+Processing audio with duration 02:14.629
+Processing audio with duration 02:56.379
+Processing audio with duration 12:16.096
+Processing audio with duration 05:49.902
+Processing audio with duration 02:14.954
+Processing audio with duration 02:08.894
+Processing audio with duration 03:10.729
+Processing audio with duration 01:43.607
+[20:16:49]     [40/40] epic_st_31-03-04-m-054-org-es termacc=0.900
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/5 [00:00<?, ?it/s]Predicting DataLoader 0:  20%|██        | 1/5 [00:00<00:00, 57.67it/s]Predicting DataLoader 0:  40%|████      | 2/5 [00:00<00:00, 44.78it/s]Predicting DataLoader 0:  60%|██████    | 3/5 [00:00<00:00, 24.13it/s]Predicting DataLoader 0:  80%|████████  | 4/5 [00:00<00:00, 15.94it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00, 12.95it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00,  9.72it/s]
+[20:16:52]   RESULT w_tfidf=0.75: TermAcc=0.8593 COMET-Kiwi=0.5397 p=0.2208 (487s)
+[20:16:52] === calibration: w_tfidf=1.0 ===
+Processing audio with duration 01:08.499
+Processing audio with duration 01:12.864
+Processing audio with duration 04:13.585
+Processing audio with duration 00:23.870
+Processing audio with duration 00:25.496
+Processing audio with duration 03:22.432
+Processing audio with duration 05:58.957
+Processing audio with duration 03:28.329
+Processing audio with duration 00:47.369
+Processing audio with duration 03:16.719
+[20:18:54]     [10/40] epic_st_11-02-04-p-123-org-es termacc=0.773
+Processing audio with duration 00:27.841
+Processing audio with duration 00:09.288
+Processing audio with duration 02:57.470
+Processing audio with duration 01:46.835
+Processing audio with duration 05:02.695
+Processing audio with duration 00:39.660
+Processing audio with duration 00:19.133
+Processing audio with duration 08:34.415
+Processing audio with duration 00:12.725
+Processing audio with duration 06:53.454
+[20:20:51]     [20/40] epic_st_20-07-04-p-001-org-es termacc=0.935
+Processing audio with duration 00:11.215
+Processing audio with duration 00:17.508
+Processing audio with duration 00:44.397
+Processing audio with duration 02:20.759
+Processing audio with duration 00:19.853
+Processing audio with duration 00:48.483
+Processing audio with duration 02:32.880
+Processing audio with duration 00:40.960
+Processing audio with duration 03:05.365
+Processing audio with duration 00:47.856
+[20:22:03]     [30/40] epic_st_21-07-04-p-056-org-es termacc=0.700
+Processing audio with duration 02:44.769
+Processing audio with duration 00:38.870
+Processing audio with duration 02:14.629
+Processing audio with duration 02:56.379
+Processing audio with duration 12:16.096
+Processing audio with duration 05:49.902
+Processing audio with duration 02:14.954
+Processing audio with duration 02:08.894
+Processing audio with duration 03:10.729
+Processing audio with duration 01:43.607
+[20:25:04]     [40/40] epic_st_31-03-04-m-054-org-es termacc=0.933
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/5 [00:00<?, ?it/s]Predicting DataLoader 0:  20%|██        | 1/5 [00:00<00:02,  1.60it/s]Predicting DataLoader 0:  40%|████      | 2/5 [00:00<00:01,  2.92it/s]Predicting DataLoader 0:  60%|██████    | 3/5 [00:00<00:00,  4.12it/s]Predicting DataLoader 0:  80%|████████  | 4/5 [00:00<00:00,  4.74it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:00<00:00,  5.11it/s]Predicting DataLoader 0: 100%|██████████| 5/5 [00:01<00:00,  4.53it/s]
+[20:25:15]   RESULT w_tfidf=1.0: TermAcc=0.8431 COMET-Kiwi=0.5366 p=0.1794 (501s)
+[20:25:16] 
+=== Best w_tfidf on calibration set: 0.25 (COMET-Kiwi=0.5413) ===
+[20:25:16] 
+=== held-out validation: w_tfidf=0.25 on 86 sessions ===
+Processing audio with duration 00:21.804
+Processing audio with duration 00:50.666
+Processing audio with duration 00:38.615
+Processing audio with duration 00:58.096
+Processing audio with duration 01:02.044
+Processing audio with duration 02:07.640
+Processing audio with duration 06:15.954
+Processing audio with duration 02:35.016
+Processing audio with duration 03:44.421
+Processing audio with duration 02:28.933
+[20:27:08]     [10/86] epic_st_10-02-04-m-058-org-es termacc=0.818
+Processing audio with duration 25:12.014
+Processing audio with duration 03:30.419
+Processing audio with duration 03:21.619
+Processing audio with duration 02:37.269
+Processing audio with duration 01:13.839
+Processing audio with duration 01:57.656
+Processing audio with duration 01:22.454
+Processing audio with duration 02:12.981
+Processing audio with duration 05:44.468
+Processing audio with duration 05:05.737
+[20:31:36]     [20/86] epic_st_11-02-04-m-022-org-es termacc=0.959
+Processing audio with duration 03:22.710
+Processing audio with duration 03:07.130
+Processing audio with duration 01:42.191
+Processing audio with duration 02:22.942
+Processing audio with duration 02:09.498
+Processing audio with duration 00:39.404
+Processing audio with duration 00:28.003
+Processing audio with duration 00:20.526
+Processing audio with duration 12:48.975
+Processing audio with duration 04:15.698
+[20:34:24]     [30/86] epic_st_20-04-04-m-013-org-es termacc=0.640
+Processing audio with duration 03:16.209
+Processing audio with duration 02:52.385
+Processing audio with duration 02:01.046
+Processing audio with duration 02:44.746
+Processing audio with duration 14:22.714
+Processing audio with duration 02:51.828
+Processing audio with duration 00:28.282
+Processing audio with duration 00:23.266
+Processing audio with duration 06:58.377
+Processing audio with duration 00:27.910
+[20:37:29]     [40/86] epic_st_20-04-04-m-078-org-es termacc=0.800
+Processing audio with duration 00:30.047
+Processing audio with duration 05:12.471
+Processing audio with duration 00:46.254
+Processing audio with duration 00:33.065
+Processing audio with duration 00:31.765
+Processing audio with duration 00:18.878
+Processing audio with duration 02:45.442
+Processing audio with duration 01:12.864
+Processing audio with duration 03:20.713
+Processing audio with duration 02:05.132
+[20:39:00]     [50/86] epic_st_21-07-04-m-002-org-es termacc=0.304
+Processing audio with duration 00:34.574
+Processing audio with duration 00:17.461
+Processing audio with duration 04:52.223
+Processing audio with duration 00:42.934
+Processing audio with duration 00:51.177
+Processing audio with duration 03:42.656
+Processing audio with duration 02:46.464
+Processing audio with duration 03:41.727
+Processing audio with duration 03:26.379
+Processing audio with duration 00:24.660
+[20:40:38]     [60/86] epic_st_22-07-04-m-006-org-es termacc=0.667
+Processing audio with duration 00:28.259
+Processing audio with duration 01:12.702
+Processing audio with duration 01:00.534
+Processing audio with duration 03:08.894
+Processing audio with duration 08:30.862
+Processing audio with duration 03:11.100
+Processing audio with duration 02:14.304
+Processing audio with duration 01:54.707
+Processing audio with duration 08:04.415
+Processing audio with duration 01:16.069
+[20:42:54]     [70/86] epic_st_25-02-04-p-096-org-es termacc=0.923
+Processing audio with duration 05:15.443
+Processing audio with duration 07:35.227
+Processing audio with duration 04:06.735
+Processing audio with duration 02:08.383
+Processing audio with duration 02:15.210
+Processing audio with duration 02:32.137
+Processing audio with duration 02:14.327
+Processing audio with duration 02:22.594
+Processing audio with duration 05:17.138
+Processing audio with duration 03:10.380
+[20:45:46]     [80/86] epic_st_30-03-04-p-187-org-es termacc=0.933
+Processing audio with duration 05:37.688
+Processing audio with duration 03:02.904
+Processing audio with duration 03:22.339
+Processing audio with duration 03:12.238
+Processing audio with duration 02:28.492
+Processing audio with duration 02:43.306
+[20:47:23]     [86/86] epic_st_31-03-04-m-044-org-es termacc=0.800
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/11 [00:00<?, ?it/s]Predicting DataLoader 0:   9%|▉         | 1/11 [00:00<00:00, 35.05it/s]Predicting DataLoader 0:  18%|█▊        | 2/11 [00:00<00:00, 18.84it/s]Predicting DataLoader 0:  27%|██▋       | 3/11 [00:00<00:00, 18.01it/s]Predicting DataLoader 0:  36%|███▋      | 4/11 [00:00<00:00, 13.85it/s]Predicting DataLoader 0:  45%|████▌     | 5/11 [00:00<00:00, 11.88it/s]Predicting DataLoader 0:  55%|█████▍    | 6/11 [00:00<00:00, 10.81it/s]Predicting DataLoader 0:  64%|██████▎   | 7/11 [00:00<00:00, 10.16it/s]Predicting DataLoader 0:  73%|███████▎  | 8/11 [00:00<00:00,  9.72it/s]Predicting DataLoader 0:  82%|████████▏ | 9/11 [00:00<00:00,  9.33it/s]Predicting DataLoader 0:  91%|█████████ | 10/11 [00:01<00:00,  9.02it/s]Predicting DataLoader 0: 100%|██████████| 11/11 [00:01<00:00,  8.82it/s]Predicting DataLoader 0: 100%|██████████| 11/11 [00:01<00:00,  8.23it/s]
+[20:47:33] 
+RESULT [held-out, w_tfidf=0.25]: TermAcc=0.8254 COMET-Kiwi=0.5109 BLEU=16.66 chrF=59.56 delta=-0.0095 p=0.1556
+[20:47:33] Written: /mnt/thau08a/aguragain/TFM/experiments/exp08_weighted_fusion/results/heldout_result_w0.25_2026-08-26_20-47-33.json

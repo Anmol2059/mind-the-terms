@@ -1,0 +1,103 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-056-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    {
+      "term": "mañana",
+      "score": 0.038834026334026335
+    },
+    {
+      "term": "gracias",
+      "score": 0.02632034632034632
+    },
+    {
+      "term": "web",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "comisiones parlamentarias",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "ses",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "conferencia de presidentes",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "direct",
+      "score": 0.015873015873015872
+    },
+    {
+      "term": "casillas de los diputados",
+      "score": 0.015873015873015872
+    },
+    {
+      "term": "página",
+      "score": 0.015625
+    },
+    {
+      "term": "séance en direct",
+      "score": 0.015625
+    },
+    {
+      "term": "seamos",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "acta",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "antes",
+      "score": 0.015151515151515152
+    },
+    {
+      "term": "enmiendas",
+      "score": 0.015151515151515152
+    },
+    {
+      "term": "jornada",
+      "score": 0.014925373134328358
+    },
+    {
+      "term": "se levanta la sesión",
+      "score": 0.014925373134328358
+    },
+    {
+      "term": "presidentes",
+      "score": 0.014705882352941176
+    },
+    {
+      "term": "julio",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "debate",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "parlamentarias",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "nueve",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "electrónico",
+      "score": 0.0136986301369863
+    },
+    {
+      "term": "jueves",
+      "score": 0.013157894736842105
+    },
+    {
+      "term": "conferencia",
+      "score": 0.012658227848101266
+    }
+  ]
+}

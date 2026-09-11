@@ -1,0 +1,11 @@
+{
+ "model_tag": "whisper-base",
+ "glossary": "fused_sugd_llm",
+ "mode": "scoped",
+ "n_sessions": 5,
+ "gated_term_acc": 0.8181818181818182,
+ "gated_hits": 9,
+ "gated_total": 11,
+ "avg_terms_gated_in": 1.6,
+ "avg_terms_available": 6.0
+}

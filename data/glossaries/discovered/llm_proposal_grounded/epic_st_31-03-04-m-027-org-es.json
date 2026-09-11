@@ -1,0 +1,56 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-027-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    "terrorismo",
+    "presidente",
+    "eurodiputados",
+    "partido popular europeo",
+    "libertades públicas",
+    "fondo europeo",
+    "victimas"
+  ],
+  "detail": [
+    {
+      "original": "terrorismo",
+      "grounded": "terrorismo",
+      "how": "as-is"
+    },
+    {
+      "original": "presidente",
+      "grounded": "presidente",
+      "how": "as-is"
+    },
+    {
+      "original": "eurodiputados",
+      "grounded": "eurodiputados",
+      "how": "as-is"
+    },
+    {
+      "original": "partido popular europeo",
+      "grounded": "partido popular europeo",
+      "how": "as-is"
+    },
+    {
+      "original": "libertades públicas",
+      "grounded": "libertades públicas",
+      "how": "as-is"
+    },
+    {
+      "original": "comunidad",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "fondo europeo",
+      "grounded": "fondo europeo",
+      "how": "as-is"
+    },
+    {
+      "original": "victimas",
+      "grounded": "victimas",
+      "how": "as-is"
+    }
+  ]
+}

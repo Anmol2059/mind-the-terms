@@ -1,0 +1,389 @@
+[14:47:30] exp16 acoustic confusability validation: shard 0/2, 63 sessions
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:48:50]   [10/63] epic_st_10-02-04-p-165-org-es n_words=75 (8.0s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:49:57]   [20/63] epic_st_12-02-04-p-104-org-es n_words=69 (7.4s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:51:00]   [30/63] epic_st_20-07-04-m-002-org-es n_words=58 (7.0s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:51:56]   [40/63] epic_st_21-07-04-p-005-org-es n_words=40 (6.6s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:52:59]   [50/63] epic_st_25-02-04-p-030-org-es n_words=77 (6.6s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:54:03]   [60/63] epic_st_31-03-04-m-012-org-es n_words=57 (6.5s/session)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/discovery/acoustic/acoustic_confusability.py:77: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[14:54:25]   [63/63] epic_st_31-03-04-m-044-org-es n_words=93 (6.6s/session)
+[14:54:25] Shard 0/2 complete: 63 sessions -> /mnt/thau08a/aguragain/TFM/experiments/exp16_acoustic_confusability/results/.checkpoint_acoustic_shard0of2.json

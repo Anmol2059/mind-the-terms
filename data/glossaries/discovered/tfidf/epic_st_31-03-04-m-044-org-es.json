@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-044-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "term": "enemigo",
+      "score": 0.0811113844613468
+    },
+    {
+      "term": "guerra",
+      "score": 0.07909329456368763
+    },
+    {
+      "term": "terrorismo",
+      "score": 0.0781766676253992
+    },
+    {
+      "term": "consejo europeo",
+      "score": 0.06912325059315158
+    },
+    {
+      "term": "peligro",
+      "score": 0.06668291735778097
+    },
+    {
+      "term": "podemos aceptar",
+      "score": 0.06668291735778097
+    },
+    {
+      "term": "aún",
+      "score": 0.06381197204210383
+    },
+    {
+      "term": "instrumentos",
+      "score": 0.06381197204210383
+    },
+    {
+      "term": "veinticinco",
+      "score": 0.06381197204210383
+    },
+    {
+      "term": "contra",
+      "score": 0.06275999250782298
+    },
+    {
+      "term": "considero",
+      "score": 0.06138462236420118
+    },
+    {
+      "term": "sociedades",
+      "score": 0.06138462236420118
+    },
+    {
+      "term": "señorías",
+      "score": 0.06110056556270068
+    },
+    {
+      "term": "decisiones",
+      "score": 0.05994995028894028
+    },
+    {
+      "term": "aceptar",
+      "score": 0.05742727363746484
+    },
+    {
+      "term": "ello",
+      "score": 0.05655556117524076
+    },
+    {
+      "term": "marcha",
+      "score": 0.05576820334317699
+    },
+    {
+      "term": "contra terrorismo",
+      "score": 0.05426739170544615
+    },
+    {
+      "term": "marzo",
+      "score": 0.05426739170544615
+    },
+    {
+      "term": "lucha",
+      "score": 0.05163685722415901
+    }
+  ]
+}

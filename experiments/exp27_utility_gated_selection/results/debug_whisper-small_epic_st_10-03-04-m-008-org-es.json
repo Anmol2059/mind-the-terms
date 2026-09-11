@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_10-03-04-m-008-org-es",
+ "rows": [
+  {
+   "term": "TISOC",
+   "D": 0.9742737932780762,
+   "R": 1.0,
+   "C": 0.37764679939570966,
+   "U": 0.36793137976658274,
+   "debug": {
+    "p_biased": 0.9877789778034092,
+    "p_unbiased": 0.6101321784076995,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Constitución",
+   "D": 0.9800345593879207,
+   "R": 1.0,
+   "C": 0.0046630847946623755,
+   "U": 0.004569984252125454,
+   "debug": {
+    "p_biased": 0.9336091531242918,
+    "p_unbiased": 0.9289460683296294,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "equilibrado",
+   "D": 0.735899414264903,
+   "R": 1.0,
+   "C": 0.001214547085616302,
+   "U": 0.0008937844889021818,
+   "debug": {
+    "p_biased": 0.9849905100464205,
+    "p_unbiased": 0.9837759629608042,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "poner",
+   "D": 0.9998549971266993,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Teniendo",
+   "D": 0.9893620793130138,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "Péterín",
+   "D": 0.9860235455942032,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.22962220335400427,
+    "p_unbiased": 0.5381639215650702,
+    "chunk": 10
+   }
+  },
+  {
+   "term": "ampliación",
+   "D": 0.9734405984529915,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "defendido",
+   "D": 0.8961253019883478,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "contencioso",
+   "D": 0.8819700953819546,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "italiana",
+   "D": 0.8411030406716008,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.6709421001934447,
+    "p_unbiased": 0.7156928578780392,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "coherentes",
+   "D": 0.8360033234900137,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "Víctor",
+   "D": 0.7969150672135665,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.5052744355197828,
+    "p_unbiased": 0.7681145330272661,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "perspectivas",
+   "D": 0.7653283520264207,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "últimos",
+   "D": 0.7629137808107628,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "hegemónica",
+   "D": 0.7573362305005337,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  }
+ ]
+}

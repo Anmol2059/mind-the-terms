@@ -1,0 +1,39 @@
+{
+  "exp22_source": "grounded_rescore_2026-08-29_16-56-07.json",
+  "conditions": [
+    {
+      "condition": "fused_sugd_llm (Ch.7 headline)",
+      "judge_result": null,
+      "semantic_termacc_reported": 0.889865563598759,
+      "semantic_termacc_grounded": 0.8764705882352941,
+      "delta": -0.0133949753634649,
+      "exact_termacc_grounded": 0.8260504201680672,
+      "semantic_lift_over_exact_grounded": 0.050420168067226934,
+      "hits_grounded_exact": 983,
+      "total_grounded": 1190,
+      "recovered_occurrences_grounded": 60,
+      "recovered_occurrences_ungrounded": 28,
+      "recovered_cases_grounded": 57,
+      "recovered_cases_ungrounded": 17,
+      "reported_numerator": 1721,
+      "reported_denominator": 1934
+    },
+    {
+      "condition": "fused_sugd_gemini (exp15 best)",
+      "judge_result": null,
+      "semantic_termacc_reported": 0.9028648164726947,
+      "semantic_termacc_grounded": 0.9001233045622689,
+      "delta": -0.00274151191042582,
+      "exact_termacc_grounded": 0.8514180024660912,
+      "semantic_lift_over_exact_grounded": 0.04870530209617763,
+      "hits_grounded_exact": 1381,
+      "total_grounded": 1622,
+      "recovered_occurrences_grounded": 79,
+      "recovered_occurrences_ungrounded": 9,
+      "recovered_cases_grounded": 76,
+      "recovered_cases_ungrounded": 8,
+      "reported_numerator": 2017,
+      "reported_denominator": 2234
+    }
+  ]
+}

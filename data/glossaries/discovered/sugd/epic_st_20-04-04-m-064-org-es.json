@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-064-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Social legislation relating to road transport",
+  "candidates": [
+    {
+      "word": "pal",
+      "score": 1.0,
+      "entropy": 1.0612637996673584,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nombre",
+      "score": 0.3019648797548147,
+      "entropy": 0.6409296989440918,
+      "disagreement": 0.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.29206657652255497,
+      "entropy": 0.19541571928615062,
+      "disagreement": 0.4
+    },
+    {
+      "word": "orden",
+      "score": 0.2512456541111293,
+      "entropy": 0.5332769751548767,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tiene",
+      "score": 0.24295236917590313,
+      "entropy": 0.30342198538710363,
+      "disagreement": 0.2
+    },
+    {
+      "word": "informe",
+      "score": 0.12720850225457425,
+      "entropy": 0.2700052654836327,
+      "disagreement": 0.0
+    },
+    {
+      "word": "carretera",
+      "score": 0.044432153456320414,
+      "entropy": 0.0943105599678044,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.024450174194420297,
+      "entropy": 0.051898349076509476,
+      "disagreement": 0.0
+    },
+    {
+      "word": "loyola",
+      "score": 0.0217653385433224,
+      "entropy": 0.04619972361251712,
+      "disagreement": 0.0
+    },
+    {
+      "word": "vicepresidenta",
+      "score": 0.020001136333720037,
+      "entropy": 0.04245516381752168,
+      "disagreement": 0.0
+    },
+    {
+      "word": "primer",
+      "score": 0.008248258522689846,
+      "entropy": 0.01750941015779972,
+      "disagreement": 0.0
+    },
+    {
+      "word": "transporte",
+      "score": 0.002093530952037056,
+      "entropy": 0.004445859231054783,
+      "disagreement": 0.0
+    },
+    {
+      "word": "markov",
+      "score": 0.0019213774158579524,
+      "entropy": 0.004080459388205782,
+      "disagreement": 0.0
+    },
+    {
+      "word": "legislación",
+      "score": 0.0008308223951794472,
+      "entropy": 0.001765731256455183,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sobre",
+      "score": 0.00032844658520439534,
+      "entropy": 0.0006994270370341837,
+      "disagreement": 0.0
+    },
+    {
+      "word": "lugar",
+      "score": 0.00031292254755871965,
+      "entropy": 0.0006664769098279066,
+      "disagreement": 0.0
+    },
+    {
+      "word": "conformidad",
+      "score": 0.000289061926346068,
+      "entropy": 0.0006158321921247989,
+      "disagreement": 0.0
+    },
+    {
+      "word": "día",
+      "score": 0.00027580920721483623,
+      "entropy": 0.0005877029907424003,
+      "disagreement": 0.0
+    },
+    {
+      "word": "procedemos",
+      "score": 0.0002713955374929128,
+      "entropy": 0.0005783348751720041,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señora",
+      "score": 0.00023938352225196321,
+      "entropy": 0.0005103886360302567,
+      "disagreement": 0.0
+    }
+  ]
+}

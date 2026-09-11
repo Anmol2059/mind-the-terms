@@ -1,0 +1,15 @@
+[06:11:03] exp04 dynamic policy (glossary=sugd, tau=0.01, beta=100.0, top_n=6): shard 0/2, 63/126 sessions
+[06:14:58]   [5/63] epic_st_09-02-04-p-007-org-es termacc=0.462 prompt_tier=19 logit_tier=0 (46.1s/session avg)
+[06:33:50]   [10/63] epic_st_10-02-04-p-165-org-es termacc=0.818 prompt_tier=12 logit_tier=6 (136.3s/session avg)
+[06:41:46]   [15/63] epic_st_11-02-04-m-032-org-es termacc=1.000 prompt_tier=20 logit_tier=0 (122.6s/session avg)
+[06:45:34]   [20/63] epic_st_12-02-04-p-104-org-es termacc=1.000 prompt_tier=20 logit_tier=0 (103.4s/session avg)
+[06:59:56]   [25/63] epic_st_20-04-04-m-040-org-es termacc=0.789 prompt_tier=18 logit_tier=2 (117.2s/session avg)
+[07:05:48]   [30/63] epic_st_20-07-04-m-002-org-es termacc=0.333 prompt_tier=17 logit_tier=3 (109.4s/session avg)
+[07:10:48]   [35/63] epic_st_20-07-04-p-010-org-es termacc=1.000 prompt_tier=20 logit_tier=0 (102.3s/session avg)
+[07:15:33]   [40/63] epic_st_21-07-04-p-005-org-es termacc=0.750 prompt_tier=20 logit_tier=0 (96.6s/session avg)
+[07:23:23]   [45/63] epic_st_22-07-04-m-004-org-es termacc=0.833 prompt_tier=20 logit_tier=0 (96.4s/session avg)
+[07:32:30]   [50/63] epic_st_25-02-04-p-030-org-es termacc=0.688 prompt_tier=19 logit_tier=0 (97.7s/session avg)
+[07:46:35]   [55/63] epic_st_30-03-04-m-009-org-es termacc=1.000 prompt_tier=14 logit_tier=6 (104.1s/session avg)
+[07:56:22]   [60/63] epic_st_31-03-04-m-012-org-es termacc=0.956 prompt_tier=20 logit_tier=0 (105.3s/session avg)
+[08:02:04]   [63/63] epic_st_31-03-04-m-044-org-es termacc=0.800 prompt_tier=20 logit_tier=0 (105.7s/session avg)
+[08:02:04] Shard 0/2 complete: 63 sessions written to /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/.checkpoint_dynamic_sugd_tau0.01_beta100.0_shard0of2.json. Run --num-shards 1 with a combined checkpoint (or the finalize step) to score the full corpus.

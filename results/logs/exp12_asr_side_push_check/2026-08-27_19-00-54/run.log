@@ -1,0 +1,15 @@
+[19:00:58] exp12 ASR-side push check: glossary=tfidf shard 0/1, 126/126 sessions
+[19:02:22]   [10/126] epic_st_09-02-04-p-060-org-es (8.4s/session)
+[19:07:44]   [20/126] epic_st_10-02-04-p-170-org-es (20.3s/session)
+[19:11:28]   [30/126] epic_st_11-02-04-m-035-org-es (21.0s/session)
+[19:13:04]   [40/126] epic_st_12-02-04-p-109-org-es (18.2s/session)
+[19:18:31]   [50/126] epic_st_20-04-04-m-046-org-es (21.1s/session)
+[19:21:03]   [60/126] epic_st_20-07-04-m-008-org-es (20.1s/session)
+[19:22:04]   [70/126] epic_st_20-07-04-p-012-org-es (18.1s/session)
+[19:23:25]   [80/126] epic_st_21-07-04-p-006-org-es (16.8s/session)
+[19:25:45]   [90/126] epic_st_22-07-04-m-006-org-es (16.5s/session)
+[19:28:14]   [100/126] epic_st_25-02-04-p-034-org-es (16.4s/session)
+[19:33:44]   [110/126] epic_st_30-03-04-m-011-org-es (17.9s/session)
+[19:37:07]   [120/126] epic_st_31-03-04-m-023-org-es (18.1s/session)
+[19:39:01]   [126/126] epic_st_31-03-04-m-054-org-es (18.1s/session)
+[19:39:01] Written: /mnt/thau08a/aguragain/TFM/experiments/exp12_asr_side_push_check/results/asr_side_push_check_tfidf_2026-08-27_19-00-54.json

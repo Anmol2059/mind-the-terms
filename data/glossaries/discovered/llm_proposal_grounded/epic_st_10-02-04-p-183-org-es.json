@@ -1,0 +1,27 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-183-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Broad political framework for the next financial perspective: Making Europe prosper - policy agenda and budgetary means for an enlarged Union 2007-2013",
+  "candidates": [
+    "presupuesto",
+    "unión europea",
+    "crecimiento económico"
+  ],
+  "detail": [
+    {
+      "original": "presupuesto",
+      "grounded": "presupuesto",
+      "how": "as-is"
+    },
+    {
+      "original": "unión europea",
+      "grounded": "unión europea",
+      "how": "as-is"
+    },
+    {
+      "original": "crecimiento económico",
+      "grounded": "crecimiento económico",
+      "how": "as-is"
+    }
+  ]
+}

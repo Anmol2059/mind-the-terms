@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_21-07-04-p-044-org-es",
+ "rows": [
+  {
+   "term": "saberlo",
+   "D": 0.9955773324100088,
+   "R": 1.0,
+   "C": 0.15254154156044653,
+   "U": 0.15186690102845984,
+   "debug": {
+    "p_biased": 0.667969121163719,
+    "p_unbiased": 0.5154275796032725,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "confirma",
+   "D": 0.9859452026778679,
+   "R": 1.0,
+   "C": 0.06778629416836884,
+   "U": 0.06683357154261399,
+   "debug": {
+    "p_biased": 0.5137909493990621,
+    "p_unbiased": 0.44600465523069327,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "dicho",
+   "D": 0.7872512229860849,
+   "R": 1.0,
+   "C": 0.011834025382995605,
+   "U": 0.009316350955611662,
+   "debug": {
+    "p_biased": 0.5648934841156006,
+    "p_unbiased": 0.553059458732605,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "sector",
+   "D": 0.9999999768911928,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "seguro",
+   "D": 0.9999996669845009,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "ciudad",
+   "D": 0.9999981878566133,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "designación",
+   "D": 0.9932321893400202,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": null
+   }
+  },
+  {
+   "term": "Durao",
+   "D": 0.9914269688676084,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9940684809957785,
+    "p_unbiased": 0.9962107063898148,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "primera",
+   "D": 0.9881398346364297,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.4204213321208954,
+    "p_unbiased": 0.4404006898403168,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "europeos",
+   "D": 0.9858166468302002,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "elecciones",
+   "D": 0.8976467384387296,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "terribles",
+   "D": 0.8741913310528113,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Madrid",
+   "D": 0.8000613711164167,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "posiblemente",
+   "D": 0.7947576627098287,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.42278260949348073,
+    "p_unbiased": 0.45187330654932917,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "abstención",
+   "D": 0.7838643639153783,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

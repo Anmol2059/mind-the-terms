@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-156-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Agricultural research",
+  "candidates": [
+    {
+      "term": "agrícola",
+      "score": 0.11727476636623314
+    },
+    {
+      "term": "investigación",
+      "score": 0.11406544538240743
+    },
+    {
+      "term": "agricultura",
+      "score": 0.11016543835601093
+    },
+    {
+      "term": "destine",
+      "score": 0.10237547069817232
+    },
+    {
+      "term": "investigación agrícola",
+      "score": 0.10237547069817232
+    },
+    {
+      "term": "óptica",
+      "score": 0.10237547069817232
+    },
+    {
+      "term": "mitad",
+      "score": 0.08859936525746799
+    },
+    {
+      "term": "agricultura familiar",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "comerciantes",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "medianos",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "medianos comerciantes",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "menos mitad",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "séptimo",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "séptimo programa",
+      "score": 0.0825958851509044
+    },
+    {
+      "term": "desarrollo rural",
+      "score": 0.07609433398574052
+    },
+    {
+      "term": "sexto",
+      "score": 0.07609433398574052
+    },
+    {
+      "term": "familiar",
+      "score": 0.07148141002275753
+    },
+    {
+      "term": "pequeños",
+      "score": 0.07148141002275753
+    },
+    {
+      "term": "quedado",
+      "score": 0.07148141002275753
+    },
+    {
+      "term": "rural",
+      "score": 0.07148141002275753
+    }
+  ]
+}

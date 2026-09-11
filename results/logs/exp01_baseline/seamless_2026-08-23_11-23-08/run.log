@@ -1,0 +1,9 @@
+[11:23:08] exp01_baseline [seamless]: 3 ES->EN pairs from /mnt/thau08a/aguragain/TFM/data/eval_subset/es_en_pairs.jsonl
+[11:23:45] [1/3] epic_st_01-04-04-m-006-org-es (21s audio, 36.7s to process)
+[11:23:47] [2/3] epic_st_01-04-04-m-028-org-es (68s audio, 1.8s to process)
+[11:23:49] [3/3] epic_st_08-03-04-p-014-org-es (72s audio, 2.3s to process)
+[11:23:49] seamless pass complete: 3 utterances in 40.8s (13.6s/utterance avg)
+[11:23:49] Scoring: BLEU / chrF ...
+[11:23:49] Results [seamless]: BLEU=4.10 chrF=24.42 COMET-DA=None COMET-Kiwi=None TermAcc=None
+[11:23:49] Per-utterance output written to /mnt/thau08a/aguragain/TFM/experiments/exp01_baseline/results/per_utterance_seamless_2026-08-23_11-23-08.jsonl
+[11:23:49] Summary written to /mnt/thau08a/aguragain/TFM/experiments/exp01_baseline/results/summary_seamless_2026-08-23_11-23-08.json

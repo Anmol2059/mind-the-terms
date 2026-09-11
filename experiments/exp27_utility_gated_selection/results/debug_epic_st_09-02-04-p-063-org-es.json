@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_09-02-04-p-063-org-es",
+ "rows": [
+  {
+   "term": "opt-in-out",
+   "D": 0.8426176974363453,
+   "R": 1.0,
+   "C": 0.07796067768546222,
+   "U": 0.06569104672190124,
+   "debug": {
+    "p_biased": 0.9801398323764141,
+    "p_unbiased": 0.9021791546909519,
+    "chunk": 11
+   }
+  },
+  {
+   "term": "estamos",
+   "D": 0.793933888404174,
+   "R": 1.0,
+   "C": 0.06171071529388428,
+   "U": 0.048994228149476474,
+   "debug": {
+    "p_biased": 0.9402061700820923,
+    "p_unbiased": 0.878495454788208,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "peleagudos",
+   "D": 0.6800250576120858,
+   "R": 1.0,
+   "C": 0.056255912391977025,
+   "U": 0.03825543006537463,
+   "debug": {
+    "p_biased": 0.8862590971902904,
+    "p_unbiased": 0.8300031847983134,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "obligados",
+   "D": 0.6888648838545285,
+   "R": 1.0,
+   "C": 0.03723637224240961,
+   "U": 0.025650829239931484,
+   "debug": {
+    "p_biased": 0.9683058845751512,
+    "p_unbiased": 0.9310695123327416,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "señalándola",
+   "D": 0.9055317193063221,
+   "R": 1.0,
+   "C": 0.00928277362031149,
+   "U": 0.008405845956332036,
+   "debug": {
+    "p_biased": 0.9140903831697275,
+    "p_unbiased": 0.904807609549416,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Deakin",
+   "D": 0.9999999086876546,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Optau",
+   "D": 0.9999995965859778,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "dialogaciones",
+   "D": 0.9999604051393453,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.5187196740904632,
+    "p_unbiased": 0.5355051625073255,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "opting",
+   "D": 0.9575845864548361,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Hobbes",
+   "D": 0.9503306119605179,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "vencida",
+   "D": 0.8150925624529639,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7737177031397079,
+    "p_unbiased": 0.8100679838323652,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "93-104",
+   "D": 0.7966885549772519,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.817473651248446,
+    "p_unbiased": 0.8371756463172004,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "hecho",
+   "D": 0.7139436294509249,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "mantendré",
+   "D": 0.6454947241918454,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 9
+   }
+  },
+  {
+   "term": "podría",
+   "D": 0.6442616629379402,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  }
+ ]
+}

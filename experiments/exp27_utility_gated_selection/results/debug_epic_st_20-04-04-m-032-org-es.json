@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_20-04-04-m-032-org-es",
+ "rows": [
+  {
+   "term": "posibles",
+   "D": 0.6018455199956146,
+   "R": 1.0,
+   "C": 0.13016381855796766,
+   "U": 0.07833851106463488,
+   "debug": {
+    "p_biased": 0.9995486043844565,
+    "p_unbiased": 0.8693847858264888,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "España",
+   "D": 0.6100171688544593,
+   "R": 0.9375,
+   "C": 0.010555922985076904,
+   "U": 0.006036838363127181,
+   "debug": {
+    "p_biased": 0.9000084400177002,
+    "p_unbiased": 0.8894525170326233,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Nación",
+   "D": 0.6100263908873935,
+   "R": 1.0,
+   "C": 0.0030541382501393377,
+   "U": 0.0018631049340036396,
+   "debug": {
+    "p_biased": 0.9487403613683428,
+    "p_unbiased": 0.9456862231182035,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "profesional",
+   "D": 0.5415186643590019,
+   "R": 1.0,
+   "C": 0.00031310319900512695,
+   "U": 0.0001695512261317871,
+   "debug": {
+    "p_biased": 0.9972080588340759,
+    "p_unbiased": 0.9968949556350708,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "trabajador",
+   "D": 0.9999920540108402,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Pudiera",
+   "D": 0.9997641416345932,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Sabarí",
+   "D": 0.9749784119336551,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "Santa",
+   "D": 0.9218995716715865,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "marítimo",
+   "D": 0.7727644290459356,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Semana",
+   "D": 0.7570399633277097,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Mangouras",
+   "D": 0.6748968176385783,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "pasada",
+   "D": 0.6175222626569907,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "ponente",
+   "D": 0.6996526741946999,
+   "R": 0.875,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9617329664046443,
+    "p_unbiased": 0.9644385552880562,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "medioambiente",
+   "D": 0.5889140581364816,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9608983383863035,
+    "p_unbiased": 0.9692281793969036,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "respeten",
+   "D": 0.5691716998022596,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  }
+ ]
+}

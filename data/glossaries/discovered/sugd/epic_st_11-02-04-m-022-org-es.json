@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_11-02-04-m-022-org-es",
+  "event_id": "epic_11-02-04-m",
+  "specific_topic": "Progress in implementing the area of freedom, security and justice (AFSJ) in 2003",
+  "candidates": [
+    {
+      "word": "miembros",
+      "score": 0.6366301205073912,
+      "entropy": 2.3155835469563804,
+      "disagreement": 0.8
+    },
+    {
+      "word": "deb",
+      "score": 0.5724834248938508,
+      "entropy": 0.7093032598495483,
+      "disagreement": 1.0
+    },
+    {
+      "word": "llam",
+      "score": 0.5346384875678724,
+      "entropy": 0.33896636962890625,
+      "disagreement": 1.0
+    },
+    {
+      "word": "unión",
+      "score": 0.5213417557955691,
+      "entropy": 0.20884935418143868,
+      "disagreement": 1.0
+    },
+    {
+      "word": "organiz",
+      "score": 0.5061788963990814,
+      "entropy": 0.06047108769416809,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5011956682204745,
+      "entropy": 0.01170701626688242,
+      "disagreement": 1.0
+    },
+    {
+      "word": "desaf",
+      "score": 0.5003425863275847,
+      "entropy": 0.0033590649254620075,
+      "disagreement": 1.0
+    },
+    {
+      "word": "prop",
+      "score": 0.5001731831613421,
+      "entropy": 0.0017013467149809003,
+      "disagreement": 1.0
+    },
+    {
+      "word": "sufriendo",
+      "score": 0.4327021313879399,
+      "entropy": 2.2771456638971963,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comisario",
+      "score": 0.421234960908772,
+      "entropy": 0.20780429798469413,
+      "disagreement": 0.8
+    },
+    {
+      "word": "presidente",
+      "score": 0.4005145079573306,
+      "entropy": 0.005041427910327911,
+      "disagreement": 0.8
+    },
+    {
+      "word": "trágicas",
+      "score": 0.4004391593212128,
+      "entropy": 0.004304093366954476,
+      "disagreement": 0.8
+    },
+    {
+      "word": "estados",
+      "score": 0.4000609681403979,
+      "entropy": 0.0006032510427758098,
+      "disagreement": 0.8
+    },
+    {
+      "word": "adoptadas",
+      "score": 0.3549975039195748,
+      "entropy": 0.538192351659139,
+      "disagreement": 0.6
+    },
+    {
+      "word": "intereses",
+      "score": 0.3276953943790788,
+      "entropy": 0.2710237669525668,
+      "disagreement": 0.6
+    },
+    {
+      "word": "medidas",
+      "score": 0.31109673379158354,
+      "entropy": 1.0871591567993164,
+      "disagreement": 0.4
+    },
+    {
+      "word": "nacionales",
+      "score": 0.3041825075711138,
+      "entropy": 0.04093514755368233,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tratado",
+      "score": 0.30343686368794004,
+      "entropy": 0.03363854577764869,
+      "disagreement": 0.6
+    },
+    {
+      "word": "defensa",
+      "score": 0.30258706876365227,
+      "entropy": 0.02532275952398777,
+      "disagreement": 0.6
+    },
+    {
+      "word": "bien",
+      "score": 0.3025011404739412,
+      "entropy": 0.024481896311044693,
+      "disagreement": 0.6
+    }
+  ]
+}

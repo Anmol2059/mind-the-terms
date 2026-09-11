@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_25-02-04-p-034-org-es",
+  "event_id": "epic_25-02-04-p",
+  "specific_topic": "Annual Policy Strategy of the European Commission for 2005 (APS)",
+  "candidates": [
+    {
+      "word": "cuantos",
+      "score": 0.9,
+      "entropy": 1.615958566525175,
+      "disagreement": 0.8
+    },
+    {
+      "word": "present",
+      "score": 0.5531694154615651,
+      "entropy": 0.17184418439865112,
+      "disagreement": 1.0
+    },
+    {
+      "word": "concentrar",
+      "score": 0.5055469874748767,
+      "entropy": 0.341123566031456,
+      "disagreement": 0.8
+    },
+    {
+      "word": "distintas",
+      "score": 0.48707663514128735,
+      "entropy": 0.604619711637497,
+      "disagreement": 0.6
+    },
+    {
+      "word": "capítulo",
+      "score": 0.45026178813800244,
+      "entropy": 0.16244700662900868,
+      "disagreement": 0.8
+    },
+    {
+      "word": "obligatoriamente",
+      "score": 0.44901783616923446,
+      "entropy": 0.15842667097846666,
+      "disagreement": 0.8
+    },
+    {
+      "word": "tipo",
+      "score": 0.44267932824990275,
+      "entropy": 0.7843223810195923,
+      "disagreement": 0.4
+    },
+    {
+      "word": "estén",
+      "score": 0.431205279980812,
+      "entropy": 0.1008581663500081,
+      "disagreement": 0.8
+    },
+    {
+      "word": "segunda",
+      "score": 0.410590838589948,
+      "entropy": 0.3574248179793358,
+      "disagreement": 0.6
+    },
+    {
+      "word": "prioridades",
+      "score": 0.4076300650615222,
+      "entropy": 0.0246652912319405,
+      "disagreement": 0.8
+    },
+    {
+      "word": "presentación",
+      "score": 0.4036367239530849,
+      "entropy": 0.011759188724681735,
+      "disagreement": 0.8
+    },
+    {
+      "word": "contrario",
+      "score": 0.4027927664125389,
+      "entropy": 0.009031597408466041,
+      "disagreement": 0.8
+    },
+    {
+      "word": "porque",
+      "score": 0.4027553407139784,
+      "entropy": 0.008910641074180603,
+      "disagreement": 0.8
+    },
+    {
+      "word": "específico",
+      "score": 0.4025385376843696,
+      "entropy": 0.00820995409352084,
+      "disagreement": 0.8
+    },
+    {
+      "word": "aparece",
+      "score": 0.4018293485760237,
+      "entropy": 0.0059179216623306274,
+      "disagreement": 0.8
+    },
+    {
+      "word": "hay",
+      "score": 0.40089553405149975,
+      "entropy": 0.0028999210335314274,
+      "disagreement": 0.8
+    },
+    {
+      "word": "contrario",
+      "score": 0.40060604193786975,
+      "entropy": 0.0019643097766675055,
+      "disagreement": 0.8
+    },
+    {
+      "word": "hacemos",
+      "score": 0.4000822425219179,
+      "entropy": 0.00027143937768414617,
+      "disagreement": 0.8
+    },
+    {
+      "word": "cuántos",
+      "score": 0.3513154898985415,
+      "entropy": 0.48904305696487427,
+      "disagreement": 0.4
+    },
+    {
+      "word": "unión",
+      "score": 0.3285903969139993,
+      "entropy": 0.09240711045761903,
+      "disagreement": 0.6
+    }
+  ]
+}

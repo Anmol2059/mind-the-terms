@@ -1,0 +1,10 @@
+# exp01_baseline — overrides configs/global_config.yaml (none needed yet).
+# No glossary adaptation: whisper_config.initial_prompt stays null,
+# no logits processor attached. This is deliberate — this experiment IS
+# the no-adaptation reference point every other experiment is measured
+# against.
+experiment: exp01_baseline
+manifest: data/eval_subset/es_en_pairs.jsonl
+device: cuda
+run_comet: true    # set false for a fast WER/BLEU/chrF-only smoke run
+limit: null        # set an int to run on the first N pairs only

@@ -1,0 +1,83 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-191-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Broad political framework for the next financial perspective: Making Europe prosper policy agenda and budgetary means for an enlarged Union 2007-2013",
+  "candidates": [
+    "muro de berlín",
+    "cedros del líbano",
+    "parlamento",
+    "comisión de presupuestos",
+    "elección",
+    "europa",
+    "paz",
+    "comprensión",
+    "solidaridad"
+  ],
+  "detail": [
+    {
+      "original": "dogma",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "impossible",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "muro de berlín",
+      "grounded": "muro de berlín",
+      "how": "as-is"
+    },
+    {
+      "original": "cedros del líbano",
+      "grounded": "cedros del líbano",
+      "how": "as-is"
+    },
+    {
+      "original": "presupuesto",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "parlamento",
+      "grounded": "parlamento",
+      "how": "as-is"
+    },
+    {
+      "original": "comisión de presupuestos",
+      "grounded": "comisión de presupuestos",
+      "how": "as-is"
+    },
+    {
+      "original": "elección",
+      "grounded": "elección",
+      "how": "as-is"
+    },
+    {
+      "original": "españa",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "europa",
+      "grounded": "europa",
+      "how": "as-is"
+    },
+    {
+      "original": "paz",
+      "grounded": "paz",
+      "how": "as-is"
+    },
+    {
+      "original": "comprensión",
+      "grounded": "comprensión",
+      "how": "as-is"
+    },
+    {
+      "original": "solidaridad",
+      "grounded": "solidaridad",
+      "how": "as-is"
+    }
+  ]
+}

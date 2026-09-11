@@ -1,0 +1,26 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-061-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Election of the President of the Commission",
+  "candidates": [
+    "escrutadores",
+    "urnas"
+  ],
+  "detail": [
+    {
+      "original": "escrutadores",
+      "grounded": "escrutadores",
+      "how": "as-is"
+    },
+    {
+      "original": "urnas",
+      "grounded": "urnas",
+      "how": "as-is"
+    },
+    {
+      "original": "votos",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

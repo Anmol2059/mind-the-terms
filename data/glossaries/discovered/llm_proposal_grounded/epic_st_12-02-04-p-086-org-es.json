@@ -1,0 +1,25 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-086-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Approval of the Minutes of the previous sitting",
+  "candidates": [
+    "acta"
+  ],
+  "detail": [
+    {
+      "original": "acta",
+      "grounded": "acta",
+      "how": "as-is"
+    },
+    {
+      "original": "sitting",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "session",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

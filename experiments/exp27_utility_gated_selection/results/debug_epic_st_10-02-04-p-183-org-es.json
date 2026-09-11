@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_10-02-04-p-183-org-es",
+ "rows": [
+  {
+   "term": "Bienvenido",
+   "D": 0.9446778033699706,
+   "R": 1.0,
+   "C": 0.8842186479209174,
+   "U": 0.8353017300166977,
+   "debug": {
+    "p_biased": 0.8842186479209174,
+    "p_unbiased": 0.0,
+    "reason": "not_found_unbiased_in_any_chunk",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "estas",
+   "D": 0.9092666642841529,
+   "R": 1.0,
+   "C": 0.07392239570617676,
+   "U": 0.06721517015964854,
+   "debug": {
+    "p_biased": 0.8823674917221069,
+    "p_unbiased": 0.8084450960159302,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "exante",
+   "D": 0.7937083959120187,
+   "R": 1.0,
+   "C": 0.060462586059449985,
+   "U": 0.04798966219393843,
+   "debug": {
+    "p_biased": 0.7428257916957532,
+    "p_unbiased": 0.6823632056363033,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "colegas",
+   "D": 0.8434262277539258,
+   "R": 1.0,
+   "C": 0.032676920171408885,
+   "U": 0.027560571514787562,
+   "debug": {
+    "p_biased": 0.8744891580569186,
+    "p_unbiased": 0.8418122378855097,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "apunto",
+   "D": 0.7869081430894441,
+   "R": 1.0,
+   "C": 0.028209699169358116,
+   "U": 0.02219844199047143,
+   "debug": {
+    "p_biased": 0.7989627316976279,
+    "p_unbiased": 0.7707530325282698,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "exterior",
+   "D": 0.8522443784277153,
+   "R": 1.0,
+   "C": 0.02009574149527682,
+   "U": 0.01712648271968624,
+   "debug": {
+    "p_biased": 0.8399188772625981,
+    "p_unbiased": 0.8198231357673212,
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Interior",
+   "D": 0.9963752860129548,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 11
+   }
+  },
+  {
+   "term": "propuesta",
+   "D": 0.9841226639168066,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.5511081347463969,
+    "p_unbiased": 0.8174648579416404,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "miras",
+   "D": 0.9033508419289066,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 11
+   }
+  },
+  {
+   "term": "Hacienda",
+   "D": 0.8675873129915382,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Producto",
+   "D": 0.8602265162978678,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 11
+   }
+  },
+  {
+   "term": "empiece",
+   "D": 0.8318750251423149,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "hecho",
+   "D": 0.7962692830040617,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "periodo",
+   "D": 0.7832294094142294,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "privilegio",
+   "D": 0.7321813397132622,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "source_text_id": "epic_st_20-07-04-m-013-org-es",
+  "event_id": "epic_20-07-04-m",
+  "specific_topic": "Results of the first ballot",
+  "candidates": [
+    {
+      "word": "Frassoni",
+      "score": 0.3094276252668351
+    },
+    {
+      "word": "Presidencia",
+      "score": 0.18325162230757996
+    },
+    {
+      "word": "velará",
+      "score": 0.11572036956204101
+    },
+    {
+      "word": "Tenga",
+      "score": 0.09722653776407242
+    },
+    {
+      "word": "señor",
+      "score": 0.05725518614053726
+    },
+    {
+      "word": "puedan",
+      "score": 0.017943065613508224
+    },
+    {
+      "word": "Watson",
+      "score": 0.017787025310099125
+    },
+    {
+      "word": "seguridad",
+      "score": 0.002165956189855933
+    },
+    {
+      "word": "derechos",
+      "score": 0.0015686777187511325
+    },
+    {
+      "word": "grupos",
+      "score": 0.0011475504143163562
+    },
+    {
+      "word": "señora",
+      "score": 0.0010666302405297756
+    },
+    {
+      "word": "palabra",
+      "score": 0.000991061795502901
+    },
+    {
+      "word": "ejercer",
+      "score": 0.0006533682159594415
+    },
+    {
+      "word": "plenitud",
+      "score": 0.0005196976902273794
+    }
+  ]
+}

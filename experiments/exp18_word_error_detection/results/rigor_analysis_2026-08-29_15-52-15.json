@@ -1,0 +1,98 @@
+{
+  "n_words": 21848,
+  "n_errors": 580,
+  "n_sessions": 126,
+  "auc_with_ci": {
+    "decoder_entropy": {
+      "auc": 0.91821,
+      "ci_low": 0.89361875,
+      "ci_high": 0.93792625
+    },
+    "neg_log_prob": {
+      "auc": 0.9064,
+      "ci_low": 0.880535,
+      "ci_high": 0.9255537500000001
+    },
+    "attention_entropy": {
+      "auc": 0.578355,
+      "ci_low": 0.53186125,
+      "ci_high": 0.6296525000000001
+    },
+    "sample_disagreement": {
+      "auc": 0.7976525,
+      "ci_low": 0.7609525,
+      "ci_high": 0.826329375
+    },
+    "word_length": {
+      "auc": 0.435255,
+      "ci_low": 0.4031225,
+      "ci_high": 0.4612275
+    },
+    "rarity": {
+      "auc": 0.571585,
+      "ci_low": 0.517254375,
+      "ci_high": 0.62412875
+    },
+    "is_capitalised": {
+      "auc": 0.6774074999999999,
+      "ci_low": 0.64714,
+      "ci_high": 0.7053468749999999
+    }
+  },
+  "operating_points": [
+    {
+      "budget": 0.01,
+      "n_flagged": 218,
+      "caught": 121,
+      "recall": 0.20862068965517241,
+      "precision": 0.555045871559633
+    },
+    {
+      "budget": 0.02,
+      "n_flagged": 436,
+      "caught": 235,
+      "recall": 0.4051724137931034,
+      "precision": 0.5389908256880734
+    },
+    {
+      "budget": 0.05,
+      "n_flagged": 1092,
+      "caught": 353,
+      "recall": 0.6086206896551725,
+      "precision": 0.3232600732600733
+    },
+    {
+      "budget": 0.1,
+      "n_flagged": 2184,
+      "caught": 436,
+      "recall": 0.7517241379310344,
+      "precision": 0.19963369963369965
+    },
+    {
+      "budget": 0.2,
+      "n_flagged": 4369,
+      "caught": 496,
+      "recall": 0.8551724137931035,
+      "precision": 0.11352712291142138
+    }
+  ],
+  "ece": 0.00498332877667372,
+  "per_session_auc": {
+    "n": 73,
+    "median": 0.9343,
+    "q25": 0.88475,
+    "q75": 0.9791,
+    "frac_above_chance": 1.0
+  },
+  "content_word_auc": {
+    "decoder_entropy": 0.912335,
+    "neg_log_prob": 0.899465,
+    "attention_entropy": 0.536775,
+    "sample_disagreement": 0.7853025,
+    "word_length": 0.42412,
+    "rarity": 0.6280225,
+    "is_capitalised": 0.6496775
+  },
+  "n_content_words": 20478,
+  "n_content_errors": 510
+}

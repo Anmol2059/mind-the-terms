@@ -1,0 +1,22 @@
+{
+  "session_mean": {
+    "baseline": 0.8254179838637657,
+    "injected": 0.814483477391296,
+    "significance": {
+      "delta": -0.01093450647246974,
+      "ci_low": -0.029177041585824126,
+      "ci_high": 0.005946025434174329,
+      "p_value": 0.2026,
+      "n": 126
+    }
+  },
+  "pooled": {
+    "baseline": 0.8562564632885212,
+    "baseline_hits": 1656,
+    "baseline_total": 1934,
+    "injected": 0.844364012409514,
+    "injected_hits": 1633,
+    "injected_total": 1934,
+    "delta": -0.011892450879007255
+  }
+}

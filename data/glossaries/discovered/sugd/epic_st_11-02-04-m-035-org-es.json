@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_11-02-04-m-035-org-es",
+  "event_id": "epic_11-02-04-m",
+  "specific_topic": "Progress in implementing the area of freedom, security and justice (AFSJ) in 2003",
+  "candidates": [
+    {
+      "word": "comisión",
+      "score": 0.720032962780017,
+      "entropy": 1.3740666508674622,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.6,
+      "entropy": 1.6356651056557894,
+      "disagreement": 0.2
+    },
+    {
+      "word": "eficaces",
+      "score": 0.5910099151910289,
+      "entropy": 0.6248570084571838,
+      "disagreement": 0.8
+    },
+    {
+      "word": "hemos",
+      "score": 0.45123942653787424,
+      "entropy": 0.4947546720504761,
+      "disagreement": 0.6
+    },
+    {
+      "word": "usura",
+      "score": 0.4384561961281762,
+      "entropy": 0.45293652499094605,
+      "disagreement": 0.6
+    },
+    {
+      "word": "inmigración",
+      "score": 0.4007667936499734,
+      "entropy": 0.0025092466870167605,
+      "disagreement": 0.8
+    },
+    {
+      "word": "causa",
+      "score": 0.34344850525778997,
+      "entropy": 1.1235337257385254,
+      "disagreement": 0.0
+    },
+    {
+      "word": "infiltración",
+      "score": 0.3059673073869782,
+      "entropy": 0.3466546945273876,
+      "disagreement": 0.4
+    },
+    {
+      "word": "casos",
+      "score": 0.2431198633513533,
+      "entropy": 0.14106005430221558,
+      "disagreement": 0.4
+    },
+    {
+      "word": "esclavitud",
+      "score": 0.2378402407094267,
+      "entropy": 0.1237886738308589,
+      "disagreement": 0.4
+    },
+    {
+      "word": "inmigrantes",
+      "score": 0.23434569919081166,
+      "entropy": 0.11235688026636126,
+      "disagreement": 0.4
+    },
+    {
+      "word": "niveles",
+      "score": 0.21448831830404128,
+      "entropy": 0.04739686253014952,
+      "disagreement": 0.4
+    },
+    {
+      "word": "parlamento",
+      "score": 0.20884005551477697,
+      "entropy": 0.02891953900689259,
+      "disagreement": 0.4
+    },
+    {
+      "word": "entonces",
+      "score": 0.2040819969883331,
+      "entropy": 0.013354366135899909,
+      "disagreement": 0.4
+    },
+    {
+      "word": "desde",
+      "score": 0.2027696252694649,
+      "entropy": 0.009061167016625404,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comisión",
+      "score": 0.20162126244216727,
+      "entropy": 0.005304494872689247,
+      "disagreement": 0.4
+    },
+    {
+      "word": "terceros",
+      "score": 0.19687651117043622,
+      "entropy": 0.6440485715866089,
+      "disagreement": 0.0
+    },
+    {
+      "word": "relación",
+      "score": 0.19179353459677748,
+      "entropy": 0.6274204850196838,
+      "disagreement": 0.0
+    },
+    {
+      "word": "corrupción",
+      "score": 0.16912280316408745,
+      "entropy": 0.22612421462933222,
+      "disagreement": 0.2
+    },
+    {
+      "word": "laboral",
+      "score": 0.1568812032880008,
+      "entropy": 0.1860779190174071,
+      "disagreement": 0.2
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_25-02-04-p-030-org-es",
+ "rows": [
+  {
+   "term": "Alicánen",
+   "D": 0.9996525369362312,
+   "R": 1.0,
+   "C": 0.536737781520652,
+   "U": 0.5365512849666444,
+   "debug": {
+    "p_biased": 0.9472667639936644,
+    "p_unbiased": 0.41052898247301245,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "transeuropeas",
+   "D": 0.9689809528283295,
+   "R": 1.0,
+   "C": 0.3355128598920585,
+   "U": 0.32510557066436463,
+   "debug": {
+    "p_biased": 0.9757044534493562,
+    "p_unbiased": 0.6401915935572977,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "creación",
+   "D": 0.9505210332525449,
+   "R": 1.0,
+   "C": 0.32552265271114444,
+   "U": 0.30941612820210634,
+   "debug": {
+    "p_biased": 0.9843227024828127,
+    "p_unbiased": 0.6588000497716683,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Rumania",
+   "D": 0.9747406961969133,
+   "R": 1.0,
+   "C": 0.303969157127857,
+   "U": 0.2962911078411963,
+   "debug": {
+    "p_biased": 0.8539876468094042,
+    "p_unbiased": 0.5500184896815472,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "dientemente",
+   "D": 0.9498016666027189,
+   "R": 1.0,
+   "C": 0.20921482111334766,
+   "U": 0.19871258577144732,
+   "debug": {
+    "p_biased": 0.8746258287203903,
+    "p_unbiased": 0.6654110076070426,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Esboda",
+   "D": 0.9842337157789091,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "comés",
+   "D": 0.9758710702845479,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "ubicuidad",
+   "D": 0.9611662800403078,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "política",
+   "D": 0.9575479308687211,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "asociadas",
+   "D": 0.9021992569696833,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "entro",
+   "D": 0.8433567771047096,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Prodi",
+   "D": 0.926161343640007,
+   "R": 0.8888888888888888,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.6142168520519751,
+    "p_unbiased": 0.794927494734397,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "estrategia",
+   "D": 0.9149072285989117,
+   "R": 0.8888888888888888,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "sectores",
+   "D": 0.8102966897046154,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "adelantar",
+   "D": 0.7877386789203327,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  }
+ ]
+}

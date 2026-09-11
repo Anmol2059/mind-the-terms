@@ -1,0 +1,741 @@
+{
+  "model": "openai/whisper-small",
+  "n_sessions": 20,
+  "records": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "terms_grounded": [
+        "informe",
+        "adhesión",
+        "orden del día",
+        "cámara",
+        "gracias"
+      ],
+      "terms_ungrounded": [
+        "osland"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "terms_grounded": [
+        "presidente",
+        "gracias",
+        "señor comisario",
+        "felicitar",
+        "el pleno",
+        "señor"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 11,
+          "score": 0.6363636363636364
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-014-org-es",
+      "terms_grounded": [
+        "minidebate",
+        "informes",
+        "esa",
+        "tenemos",
+        "orden del día",
+        "real"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-020-org-es",
+      "terms_grounded": [
+        "mundo",
+        "gracias",
+        "señor presidente",
+        "estado",
+        "día internacional de la mujer",
+        "especialmente"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 8,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-031-org-es",
+      "terms_grounded": [
+        "señor",
+        "acuerdos de diálogo político y cooperación",
+        "comunidad andina",
+        "espero",
+        "comisario responsable"
+      ],
+      "terms_ungrounded": [
+        "paten"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-054-org-es",
+      "terms_grounded": [
+        "señor",
+        "presidente",
+        "dirección general de medio ambiente",
+        "bien",
+        "comisión europea",
+        "escaso"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 11,
+          "score": 0.6363636363636364
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-057-org-es",
+      "terms_grounded": [
+        "señor",
+        "presidente",
+        "escucharlos",
+        "señor presidente",
+        "derechos humanos"
+      ],
+      "terms_ungrounded": [
+        "imper"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-072-org-es",
+      "terms_grounded": [
+        "prestaciones",
+        "programa daphne dos",
+        "programa daphne uno"
+      ],
+      "terms_ungrounded": [
+        "responsabil",
+        "discapacit",
+        "multidiscipl"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 1,
+          "total": 3,
+          "score": 0.3333333333333333
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 3,
+          "score": 0.6666666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-007-org-es",
+      "terms_grounded": [
+        "señor",
+        "gracias",
+        "presidente",
+        "rapporteur",
+        "informe de iniciativa"
+      ],
+      "terms_ungrounded": [
+        "miérc"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 13,
+          "total": 19,
+          "score": 0.6842105263157895
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 19,
+          "score": 0.42105263157894735
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-060-org-es",
+      "terms_grounded": [
+        "ponente",
+        "orden del día",
+        "debate",
+        "ordenación del tiempo de trabajo",
+        "partir"
+      ],
+      "terms_ungrounded": [
+        "cerc"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 6,
+          "score": 0.8333333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-063-org-es",
+      "terms_grounded": [
+        "ordenación del tiempo de trabajo",
+        "directiva noventa y tres ciento cuatro",
+        "trabajadores por cuenta ajena"
+      ],
+      "terms_ungrounded": [
+        "trabaj",
+        "lar",
+        "norm"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 3,
+          "score": 0.6666666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 3,
+          "score": 0.6666666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-029-org-es",
+      "terms_grounded": [
+        "directiva",
+        "procedimiento de codecisión",
+        "órgano colegislador"
+      ],
+      "terms_ungrounded": [
+        "inten",
+        "enmiend",
+        "fortuna"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 5,
+          "score": 0.8
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 5,
+          "score": 0.8
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-038-org-es",
+      "terms_grounded": [
+        "señor",
+        "conciliación avant la lettre",
+        "procedimiento legislativo"
+      ],
+      "terms_ungrounded": [
+        "van",
+        "juríd",
+        "enorm"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 9,
+          "score": 0.7777777777777778
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-058-org-es",
+      "terms_grounded": [
+        "comisión",
+        "negativo",
+        "reforma de la pac",
+        "veable",
+        "rentas agrícolas",
+        "agricultura multifuncional"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 8,
+          "score": 0.875
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-074-org-es",
+      "terms_grounded": [
+        "terror",
+        "conferencia de presidentes",
+        "corte constitucional"
+      ],
+      "terms_ungrounded": [
+        "humanitar",
+        "mur",
+        "inac"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 4,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 4,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-156-org-es",
+      "terms_grounded": [
+        "agrícola",
+        "comisario",
+        "política agrícola común",
+        "nos",
+        "investigación agrícola"
+      ],
+      "terms_ungrounded": [
+        "zibar"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 14,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-159-org-es",
+      "terms_grounded": [
+        "comisión",
+        "mañana",
+        "comisario",
+        "informe",
+        "señor"
+      ],
+      "terms_ungrounded": [
+        "fisch"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 8,
+          "score": 0.875
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-164-org-es",
+      "terms_grounded": [
+        "señor",
+        "merluza del norte",
+        "bacalao",
+        "plan de recuperación"
+      ],
+      "terms_ungrounded": [
+        "europe",
+        "inform"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 15,
+          "score": 0.9333333333333333
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 15,
+          "score": 0.6666666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-165-org-es",
+      "terms_grounded": [
+        "señor",
+        "técnicas",
+        "recuperación sostenible"
+      ],
+      "terms_ungrounded": [
+        "sousé",
+        "mer",
+        "exist"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-170-org-es",
+      "terms_grounded": [
+        "gracias",
+        "presidente",
+        "plan de recuperación",
+        "merluza del norte",
+        "ices"
+      ],
+      "terms_ungrounded": [
+        "pes"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 12,
+          "score": 0.6666666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 12,
+          "score": 0.5
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-005-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Work programme of the Netherlands presidency (continuation), Election of Quaestors",
+  "candidates": [
+    {
+      "word": "gracias",
+      "score": 0.8854358695527877,
+      "entropy": 1.4863068386912346,
+      "disagreement": 0.8
+    },
+    {
+      "word": "vot",
+      "score": 0.5174822561161209,
+      "entropy": 0.05353435128927231,
+      "disagreement": 1.0
+    },
+    {
+      "word": "vot",
+      "score": 0.5101237695810177,
+      "entropy": 0.03100426122546196,
+      "disagreement": 1.0
+    },
+    {
+      "word": "instrument",
+      "score": 0.5025645204523218,
+      "entropy": 0.007859479635953903,
+      "disagreement": 1.0
+    },
+    {
+      "word": "utilizarlo",
+      "score": 0.43959298341855113,
+      "entropy": 0.12123260352139671,
+      "disagreement": 0.8
+    },
+    {
+      "word": "señor",
+      "score": 0.3685337051931944,
+      "entropy": 0.5160211324691772,
+      "disagreement": 0.4
+    },
+    {
+      "word": "vicepresidentes",
+      "score": 0.3471501344828163,
+      "entropy": 0.1443709612925886,
+      "disagreement": 0.6
+    },
+    {
+      "word": "pues",
+      "score": 0.3102251430152748,
+      "entropy": 0.6436712741851807,
+      "disagreement": 0.2
+    },
+    {
+      "word": "perfectamente",
+      "score": 0.30315281068822025,
+      "entropy": 0.009660696766028801,
+      "disagreement": 0.6
+    },
+    {
+      "word": "bien",
+      "score": 0.3001107280536675,
+      "entropy": 0.00034649942244868726,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señora",
+      "score": 0.2600095648738207,
+      "entropy": 0.796100378036499,
+      "disagreement": 0.0
+    },
+    {
+      "word": "vamos",
+      "score": 0.24332677189002477,
+      "entropy": 0.7450212836265564,
+      "disagreement": 0.0
+    },
+    {
+      "word": "votación",
+      "score": 0.24146802241141002,
+      "entropy": 0.4331518810540729,
+      "disagreement": 0.2
+    },
+    {
+      "word": "hemos",
+      "score": 0.2288444843967872,
+      "entropy": 0.7006796598434448,
+      "disagreement": 0.0
+    },
+    {
+      "word": "conocer",
+      "score": 0.21978720722389336,
+      "entropy": 0.6729482412338257,
+      "disagreement": 0.0
+    },
+    {
+      "word": "instructor",
+      "score": 0.2126178441247042,
+      "entropy": 0.3448188913753256,
+      "disagreement": 0.2
+    },
+    {
+      "word": "conocido",
+      "score": 0.2089963702971067,
+      "entropy": 0.0275524090975523,
+      "disagreement": 0.4
+    },
+    {
+      "word": "convierta",
+      "score": 0.20771912757312816,
+      "entropy": 0.6359983983372027,
+      "disagreement": 0.0
+    },
+    {
+      "word": "además",
+      "score": 0.20645695679155734,
+      "entropy": 0.01977727562189102,
+      "disagreement": 0.4
+    },
+    {
+      "word": "explicación",
+      "score": 0.20155125693818554,
+      "entropy": 0.00475708648446016,
+      "disagreement": 0.4
+    }
+  ]
+}

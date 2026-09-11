@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-023-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    {
+      "word": "tab",
+      "score": 0.6450061044227404,
+      "entropy": 0.9563714265823364,
+      "disagreement": 1.0
+    },
+    {
+      "word": "rect",
+      "score": 0.584875245449511,
+      "entropy": 0.5597935914993286,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ahora",
+      "score": 0.5091855355426135,
+      "entropy": 1.379650592803955,
+      "disagreement": 0.6
+    },
+    {
+      "word": "president",
+      "score": 0.5025461264401356,
+      "entropy": 0.0168127603828907,
+      "disagreement": 1.0
+    },
+    {
+      "word": "hones",
+      "score": 0.45643314586529093,
+      "entropy": 0.37221093475818634,
+      "disagreement": 0.8
+    },
+    {
+      "word": "europea",
+      "score": 0.40111535286395733,
+      "entropy": 0.0073764560123284655,
+      "disagreement": 0.8
+    },
+    {
+      "word": "dijo",
+      "score": 0.4006943449399846,
+      "entropy": 0.004599804989993572,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comisión",
+      "score": 0.40053300708262357,
+      "entropy": 0.003535742056556046,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comisión",
+      "score": 0.40004921696896806,
+      "entropy": 0.0003450270196481142,
+      "disagreement": 0.8
+    },
+    {
+      "word": "financiero",
+      "score": 0.3671715780457448,
+      "entropy": 1.1025581881403923,
+      "disagreement": 0.4
+    },
+    {
+      "word": "económico",
+      "score": 0.25040584011451705,
+      "entropy": 0.33245936781167984,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comercial",
+      "score": 0.24223582163527668,
+      "entropy": 0.2785760823171586,
+      "disagreement": 0.4
+    },
+    {
+      "word": "peso",
+      "score": 0.20465453201689665,
+      "entropy": 0.030718214809894562,
+      "disagreement": 0.4
+    },
+    {
+      "word": "arreglo",
+      "score": 0.20444460850348992,
+      "entropy": 0.02933371750017007,
+      "disagreement": 0.4
+    },
+    {
+      "word": "broker",
+      "score": 0.20136098494418114,
+      "entropy": 0.008996460121124983,
+      "disagreement": 0.4
+    },
+    {
+      "word": "opinión",
+      "score": 0.19107891160464402,
+      "entropy": 1.260232945283254,
+      "disagreement": 0.0
+    },
+    {
+      "word": "escena",
+      "score": 0.1823866886282634,
+      "entropy": 0.5433809459209442,
+      "disagreement": 0.2
+    },
+    {
+      "word": "forma",
+      "score": 0.17642421010871143,
+      "entropy": 0.5040569305419922,
+      "disagreement": 0.2
+    },
+    {
+      "word": "mercado",
+      "score": 0.1525572106066993,
+      "entropy": 0.3466481864452362,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ayer",
+      "score": 0.13605550097913577,
+      "entropy": 0.23781534435693175,
+      "disagreement": 0.2
+    }
+  ]
+}

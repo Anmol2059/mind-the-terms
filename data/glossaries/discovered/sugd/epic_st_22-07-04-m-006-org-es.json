@@ -1,0 +1,109 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-006-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    {
+      "word": "utilizando",
+      "score": 0.6899575786431007,
+      "entropy": 0.9343213438987732,
+      "disagreement": 0.8
+    },
+    {
+      "word": "visto",
+      "score": 0.2472455693352568,
+      "entropy": 0.6012850850820541,
+      "disagreement": 0.2
+    },
+    {
+      "word": "diputados",
+      "score": 0.19514244273354014,
+      "entropy": 0.9598226952366531,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señores",
+      "score": 0.0878074498148213,
+      "entropy": 0.4319038689136505,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sienten",
+      "score": 0.02948792396183107,
+      "entropy": 0.14506381048704498,
+      "disagreement": 0.0
+    },
+    {
+      "word": "interrumpan",
+      "score": 0.025288585997252873,
+      "entropy": 0.12440969285671599,
+      "disagreement": 0.0
+    },
+    {
+      "word": "puedo",
+      "score": 0.011611136436929122,
+      "entropy": 0.057138219475746155,
+      "disagreement": 0.0
+    },
+    {
+      "word": "diputados",
+      "score": 0.00322258625527508,
+      "entropy": 0.015879786917745758,
+      "disagreement": 0.0
+    },
+    {
+      "word": "puedo",
+      "score": 0.002923370951456197,
+      "entropy": 0.014408119684958365,
+      "disagreement": 0.0
+    },
+    {
+      "word": "rogar",
+      "score": 0.0027619424179831614,
+      "entropy": 0.013614145980682224,
+      "disagreement": 0.0
+    },
+    {
+      "word": "favor",
+      "score": 0.00037322437153097164,
+      "entropy": 0.001865421792899724,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ruego",
+      "score": 0.00032524813215721067,
+      "entropy": 0.0016294543856929522,
+      "disagreement": 0.0
+    },
+    {
+      "word": "están",
+      "score": 0.0002660653120898391,
+      "entropy": 0.0013383682817220688,
+      "disagreement": 0.0
+    },
+    {
+      "word": "expresión",
+      "score": 0.0001946994834046572,
+      "entropy": 0.0009873609960777685,
+      "disagreement": 0.0
+    },
+    {
+      "word": "rogar",
+      "score": 0.00010325050817511923,
+      "entropy": 0.0005375763139454648,
+      "disagreement": 0.0
+    },
+    {
+      "word": "disturben",
+      "score": 2.0231815263870288e-05,
+      "entropy": 0.00012925532064400613,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señores",
+      "score": 1.4468038959324381e-05,
+      "entropy": 0.00010090663454320747,
+      "disagreement": 0.0
+    }
+  ]
+}

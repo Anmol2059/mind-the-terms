@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_22-07-04-m-001-org-es",
+ "rows": [
+  {
+   "term": "Nazahor",
+   "D": 0.9935233916953146,
+   "R": 1.0,
+   "C": 0.5016031398619272,
+   "U": 0.4983544528006411,
+   "debug": {
+    "p_biased": 0.9743974485250444,
+    "p_unbiased": 0.4727943086631173,
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Cóldo",
+   "D": 0.98017818478427,
+   "R": 1.0,
+   "C": 0.49154941391754015,
+   "U": 0.48180601226546627,
+   "debug": {
+    "p_biased": 0.9690153561163795,
+    "p_unbiased": 0.4774659421988393,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "lista",
+   "D": 0.9998612586051052,
+   "R": 1.0,
+   "C": 0.31388711929321284,
+   "U": 0.3138435701564426,
+   "debug": {
+    "p_biased": 0.6580451130867004,
+    "p_unbiased": 0.3441579937934876,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "reaunudaremos",
+   "D": 0.7472435285561669,
+   "R": 1.0,
+   "C": 0.19260893969283344,
+   "U": 0.1439257837275348,
+   "debug": {
+    "p_biased": 0.9675759894827126,
+    "p_unbiased": 0.7749670497898792,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Inmunidad",
+   "D": 0.6576207386519737,
+   "R": 1.0,
+   "C": 0.09458753394101371,
+   "U": 0.06220272393755807,
+   "debug": {
+    "p_biased": 0.8287224155758974,
+    "p_unbiased": 0.7341348816348837,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "general",
+   "D": 0.9981790635897534,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Nassauer",
+   "D": 0.984428842778855,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.310204599861532,
+    "p_unbiased": 0.6411666746761907,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Partido",
+   "D": 0.9648160994080107,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Apretura",
+   "D": 0.918872152046848,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Razón",
+   "D": 0.7824162550140822,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "estrictamente",
+   "D": 0.7397098237290334,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Tienen",
+   "D": 0.7339412805510706,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Partado",
+   "D": 0.7247705561863627,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "primero",
+   "D": 0.6779066808116841,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "larga",
+   "D": 0.637581940746743,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  }
+ ]
+}

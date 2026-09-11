@@ -1,0 +1,48 @@
+{
+ "model_tag": "whisper-large-v3",
+ "glossary": "fused_sugd_llm",
+ "n_sessions": 3,
+ "design": "2x2, ASR{none,logit-bias} x MT{none,logit-bias}; ASR reused from tonight's checkpoint, only NLLB re-decoded",
+ "combos": {
+  "asr0_mt0": {
+   "term_acc": 1.0,
+   "hits": 3,
+   "total": 3
+  },
+  "asr0_mt1": {
+   "term_acc": 1.0,
+   "delta_vs_baseline": 0.0,
+   "p": 1.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "asr1_mt0": {
+   "term_acc": 1.0,
+   "delta_vs_baseline": 0.0,
+   "p": 1.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "asr1_mt1": {
+   "term_acc": 1.0,
+   "delta_vs_baseline": 0.0,
+   "p": 1.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "dual_sided_gain_over_asr_only": {
+  "delta": 0.0,
+  "p": 1.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ }
+}

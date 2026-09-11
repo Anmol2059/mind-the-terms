@@ -1,0 +1,82 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-062-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    "Los animales",
+    "sacrificio",
+    "circulación",
+    "el transporte",
+    "bienestar",
+    "legislación",
+    "el europeo",
+    "mercado"
+  ],
+  "detail": [
+    {
+      "original": "protection",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "animals",
+      "grounded": "Los animales",
+      "how": "translated"
+    },
+    {
+      "original": "sacrifice",
+      "grounded": "sacrificio",
+      "how": "translated"
+    },
+    {
+      "original": "circulation",
+      "grounded": "circulación",
+      "how": "translated"
+    },
+    {
+      "original": "merchandise",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "freedom",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "transportation",
+      "grounded": "el transporte",
+      "how": "translated"
+    },
+    {
+      "original": "well-being",
+      "grounded": "bienestar",
+      "how": "translated"
+    },
+    {
+      "original": "legislation",
+      "grounded": "legislación",
+      "how": "translated"
+    },
+    {
+      "original": "united",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "european",
+      "grounded": "el europeo",
+      "how": "translated"
+    },
+    {
+      "original": "market",
+      "grounded": "mercado",
+      "how": "translated"
+    },
+    {
+      "original": "periphery",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

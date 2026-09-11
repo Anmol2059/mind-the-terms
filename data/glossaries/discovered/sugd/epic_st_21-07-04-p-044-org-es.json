@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-044-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    {
+      "word": "com",
+      "score": 0.522788890550547,
+      "entropy": 0.19010743498802185,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5006594048739896,
+      "entropy": 0.005513188429176807,
+      "disagreement": 1.0
+    },
+    {
+      "word": "personal",
+      "score": 0.5005859876003194,
+      "entropy": 0.004900774452835321,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5001375805072751,
+      "entropy": 0.001160363550297916,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5001344366501143,
+      "entropy": 0.001134138903580606,
+      "disagreement": 1.0
+    },
+    {
+      "word": "firman",
+      "score": 0.4002698527553622,
+      "entropy": 0.0022637193324044347,
+      "disagreement": 0.8
+    },
+    {
+      "word": "elecciones",
+      "score": 0.36522311846170036,
+      "entropy": 0.5440747365355492,
+      "disagreement": 0.6
+    },
+    {
+      "word": "consideraciones",
+      "score": 0.34556411854859487,
+      "entropy": 0.38008817443915177,
+      "disagreement": 0.6
+    },
+    {
+      "word": "lugar",
+      "score": 0.3326414366600168,
+      "entropy": 0.27229295670986176,
+      "disagreement": 0.6
+    },
+    {
+      "word": "candidato",
+      "score": 0.3280278392834699,
+      "entropy": 0.23380839615128934,
+      "disagreement": 0.6
+    },
+    {
+      "word": "abstención",
+      "score": 0.32175558445049746,
+      "entropy": 0.18148805884023508,
+      "disagreement": 0.6
+    },
+    {
+      "word": "ideológicas",
+      "score": 0.32152060008941136,
+      "entropy": 0.17952792466803658,
+      "disagreement": 0.6
+    },
+    {
+      "word": "encima",
+      "score": 0.31640380882269636,
+      "entropy": 0.13684594631195068,
+      "disagreement": 0.6
+    },
+    {
+      "word": "venido",
+      "score": 0.31242146266355986,
+      "entropy": 0.10362700035329908,
+      "disagreement": 0.6
+    },
+    {
+      "word": "aumento",
+      "score": 0.31074505126977015,
+      "entropy": 0.08964312821626663,
+      "disagreement": 0.6
+    },
+    {
+      "word": "pediría",
+      "score": 0.3096156846710173,
+      "entropy": 0.08022245846223086,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tercer",
+      "score": 0.30932701041380223,
+      "entropy": 0.07781446725130081,
+      "disagreement": 0.6
+    },
+    {
+      "word": "han",
+      "score": 0.303285703663559,
+      "entropy": 0.027420595288276672,
+      "disagreement": 0.6
+    },
+    {
+      "word": "votemos",
+      "score": 0.30140698179993114,
+      "entropy": 0.011749139928724617,
+      "disagreement": 0.6
+    },
+    {
+      "word": "designación",
+      "score": 0.3011236525171762,
+      "entropy": 0.009385734098032117,
+      "disagreement": 0.6
+    }
+  ]
+}

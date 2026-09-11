@@ -1,0 +1,171 @@
+{
+ "source_text_id": "epic_st_20-04-04-m-062-org-es",
+ "rows": [
+  {
+   "term": "horas",
+   "D": 0.5054369257018972,
+   "R": 0.8125,
+   "C": 0.3621024641355648,
+   "U": 0.14870371446268113,
+   "debug": {
+    "p_biased": 0.8993948101997375,
+    "p_unbiased": 0.5372923460641728,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Cochilobo",
+   "D": 0.9089611662253049,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "intervenir",
+   "D": 0.5688957449098075,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "información",
+   "D": 0.5303963344656103,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "entregado",
+   "D": 0.4794197791013555,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "horario",
+   "D": 0.3317767866573643,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "disponer",
+   "D": 0.325802285709377,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "enmiendas",
+   "D": 0.36115088617423,
+   "R": 0.875,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "renuncia",
+   "D": 0.3312757673616143,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "envío",
+   "D": 0.308680841212959,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "agradecemos",
+   "D": 0.3001128531340962,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "ustedes",
+   "D": 0.2918327909475313,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "comunica",
+   "D": 0.2612385523081856,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "traslada",
+   "D": 0.26755758842756,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "falta",
+   "D": 0.2172472581598714,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  }
+ ]
+}

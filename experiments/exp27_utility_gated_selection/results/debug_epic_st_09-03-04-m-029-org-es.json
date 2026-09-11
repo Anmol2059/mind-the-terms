@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_09-03-04-m-029-org-es",
+ "rows": [
+  {
+   "term": "diciembre",
+   "D": 0.7544391926078811,
+   "R": 1.0,
+   "C": 0.014546065426494392,
+   "U": 0.010974121855985843,
+   "debug": {
+    "p_biased": 0.8875456837267153,
+    "p_unbiased": 0.8729996183002209,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Fortuna",
+   "D": 0.998946977765395,
+   "R": 1.0,
+   "C": 0.004589062952233491,
+   "U": 0.004584230566908787,
+   "debug": {
+    "p_biased": 0.5739048466536412,
+    "p_unbiased": 0.5693157837014077,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "adoptarlo",
+   "D": 0.5192612319600927,
+   "R": 1.0,
+   "C": 0.007642852561213553,
+   "U": 0.003968637036625099,
+   "debug": {
+    "p_biased": 0.8459576883106577,
+    "p_unbiased": 0.8383148357494441,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "oponente",
+   "D": 0.9084187334067255,
+   "R": 1.0,
+   "C": 0.0008499268053900888,
+   "U": 0.000772089432040889,
+   "debug": {
+    "p_biased": 0.8521953290705249,
+    "p_unbiased": 0.8513454022651348,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "intentando",
+   "D": 0.999996382209486,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "difieren",
+   "D": 0.9955728721227805,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "admerreír",
+   "D": 0.9612863041172661,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "completo",
+   "D": 0.9338729501302404,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "primera",
+   "D": 0.8835563476956524,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "posiciones",
+   "D": 0.7056364055728698,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "necesaria",
+   "D": 0.6990786314907298,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "dicho",
+   "D": 0.6820154704089633,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "lejos",
+   "D": 0.5176813179538915,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "conciliar",
+   "D": 0.4861945791910938,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "escepticismo",
+   "D": 0.4802297002716567,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.989319648915658,
+    "p_unbiased": 0.9957999159811147,
+    "chunk": 4
+   }
+  }
+ ]
+}

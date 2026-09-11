@@ -1,0 +1,55 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-086-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Approval of the Minutes of the previous sitting",
+  "candidates": [
+    {
+      "word": "Rubic",
+      "score": 0.28996263444423676
+    },
+    {
+      "word": "observación",
+      "score": 0.017222785313303273
+    },
+    {
+      "word": "acta",
+      "score": 0.008449119806755334
+    },
+    {
+      "word": "preguntarle",
+      "score": 0.008133177121635526
+    },
+    {
+      "word": "distribuida",
+      "score": 0.0066454268793071
+    },
+    {
+      "word": "palabra",
+      "score": 0.0009137103843386285
+    },
+    {
+      "word": "señor",
+      "score": 0.0008195241680368781
+    },
+    {
+      "word": "debo",
+      "score": 0.0007705753814661875
+    },
+    {
+      "word": "alguna",
+      "score": 0.0007150555029511452
+    },
+    {
+      "word": "sesión",
+      "score": 0.00046305143496283563
+    },
+    {
+      "word": "ayer",
+      "score": 9.829381087911315e-05
+    },
+    {
+      "word": "sido",
+      "score": 6.511299579869956e-05
+    }
+  ]
+}

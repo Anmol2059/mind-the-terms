@@ -1,0 +1,179 @@
+{
+ "source_text_id": "epic_st_25-02-04-p-034-org-es",
+ "rows": [
+  {
+   "term": "contrario",
+   "D": 0.885407857081297,
+   "R": 1.0,
+   "C": 0.030935383116834525,
+   "U": 0.027390431273465392,
+   "debug": {
+    "p_biased": 0.8989379349020382,
+    "p_unbiased": 0.8680025517852037,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "movimiento",
+   "D": 0.5955455572820046,
+   "R": 1.0,
+   "C": 0.020630673309234182,
+   "U": 0.01228650583305085,
+   "debug": {
+    "p_biased": 0.8181677859525646,
+    "p_unbiased": 0.7975371126433304,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "cuantos",
+   "D": 0.695699269871558,
+   "R": 1.0,
+   "C": 0.0039944073682539605,
+   "U": 0.0027789062896638518,
+   "debug": {
+    "p_biased": 0.9931819849734761,
+    "p_unbiased": 0.9891875776052221,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "esfuerzo",
+   "D": 0.4475893410430627,
+   "R": 1.0,
+   "C": 0.00014237306153908058,
+   "U": 6.37246647965605e-05,
+   "debug": {
+    "p_biased": 0.9999948143879305,
+    "p_unbiased": 0.9998524413263914,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "pensar",
+   "D": 0.9999780016583616,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.3377244472503662,
+    "p_unbiased": 0.8157403469085693,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "estén",
+   "D": 0.9650985172224421,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Segunda",
+   "D": 0.6395874162839301,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7888827884237357,
+    "p_unbiased": 0.8316084518766487,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "claramente",
+   "D": 0.6328129862026184,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8589706243734343,
+    "p_unbiased": 0.9006657469981469,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "análisis",
+   "D": 0.5855568904218733,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "analizar",
+   "D": 0.4987977677457162,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "pensiones",
+   "D": 0.4947424847343607,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9986701197073351,
+    "p_unbiased": 0.9997197190195126,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "marginalizar",
+   "D": 0.4851907394275268,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8099470589465473,
+    "p_unbiased": 0.8576758743597702,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "deuda",
+   "D": 0.4649445628794383,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "transporte",
+   "D": 0.4432838741859754,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "facilitar",
+   "D": 0.42701956219462534,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_10-02-04-p-202-org-es",
+ "rows": [
+  {
+   "term": "Renta",
+   "D": 0.9811875259754109,
+   "R": 1.0,
+   "C": 0.21951508094299998,
+   "U": 0.21538545918475424,
+   "debug": {
+    "p_biased": 0.8371619394380636,
+    "p_unbiased": 0.6176468584950636,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "presentantes",
+   "D": 0.9077260043093607,
+   "R": 1.0,
+   "C": 0.14776912442257462,
+   "U": 0.13413387687239642,
+   "debug": {
+    "p_biased": 0.703505224270104,
+    "p_unbiased": 0.5557360998475294,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "colegio",
+   "D": 0.6578935025944399,
+   "R": 1.0,
+   "C": 0.09880907904844038,
+   "U": 0.06500585110330934,
+   "debug": {
+    "p_biased": 0.9364117701582941,
+    "p_unbiased": 0.8376026911098537,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "impuestas",
+   "D": 0.2549817733047646,
+   "R": 1.0,
+   "C": 0.005465627506782589,
+   "U": 0.0013936353939027239,
+   "debug": {
+    "p_biased": 0.9478985251471714,
+    "p_unbiased": 0.9424328976403888,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Isboe",
+   "D": 0.9967909087294565,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "estos",
+   "D": 0.9325833366859557,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.07410818338394165,
+    "p_unbiased": 0.3741568624973297,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Gotenburgo",
+   "D": 0.8147617066328607,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "creíbles",
+   "D": 0.5521313436891002,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "suficientes",
+   "D": 0.4943109137921707,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "estabilidad",
+   "D": 0.3513855086011949,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "negociar",
+   "D": 0.3325521889602678,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "pronunciado",
+   "D": 0.3068805012789106,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9949520454195145,
+    "p_unbiased": 0.9966540812999313,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "inspiradora",
+   "D": 0.3005123413602165,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "presupuestos",
+   "D": 0.26197253900585654,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9707444879551176,
+    "p_unbiased": 0.9810089480113857,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "restricciones",
+   "D": 0.25255089681034815,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

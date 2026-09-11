@@ -1,0 +1,39 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-040-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    "animal",
+    "bienestar",
+    "matadero",
+    "engorde",
+    "tratados"
+  ],
+  "detail": [
+    {
+      "original": "animal",
+      "grounded": "animal",
+      "how": "as-is"
+    },
+    {
+      "original": "well-being",
+      "grounded": "bienestar",
+      "how": "translated"
+    },
+    {
+      "original": "matadero",
+      "grounded": "matadero",
+      "how": "as-is"
+    },
+    {
+      "original": "engorde",
+      "grounded": "engorde",
+      "how": "as-is"
+    },
+    {
+      "original": "tratados",
+      "grounded": "tratados",
+      "how": "as-is"
+    }
+  ]
+}

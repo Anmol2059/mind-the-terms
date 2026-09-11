@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_25-02-04-p-024-org-es",
+ "rows": [
+  {
+   "term": "aprovejadas",
+   "D": 0.9940815518947206,
+   "R": 1.0,
+   "C": 0.5897781243935589,
+   "U": 0.5862875531707066,
+   "debug": {
+    "p_biased": 0.9441185317935273,
+    "p_unbiased": 0.3543404073999684,
+    "chunk": 16
+   }
+  },
+  {
+   "term": "Sopresubuestario",
+   "D": 0.9727798910811332,
+   "R": 1.0,
+   "C": 0.4388997998569424,
+   "U": 0.4269528995003676,
+   "debug": {
+    "p_biased": 0.986235403583707,
+    "p_unbiased": 0.5473356037267646,
+    "chunk": 16
+   }
+  },
+  {
+   "term": "Había",
+   "D": 0.9125584015896605,
+   "R": 1.0,
+   "C": 0.3846414772642718,
+   "U": 0.3510078116773696,
+   "debug": {
+    "p_biased": 0.9113510280956657,
+    "p_unbiased": 0.5267095508313939,
+    "chunk": 10
+   }
+  },
+  {
+   "term": "Parlamentarias",
+   "D": 0.9520429769767539,
+   "R": 1.0,
+   "C": 0.32990466745758407,
+   "U": 0.3140834217248444,
+   "debug": {
+    "p_biased": 0.7814648077696535,
+    "p_unbiased": 0.4515601403120695,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Procedes",
+   "D": 0.9951640448623157,
+   "R": 1.0,
+   "C": 0.13638039329851515,
+   "U": 0.1357208638348638,
+   "debug": {
+    "p_biased": 0.6513878388327541,
+    "p_unbiased": 0.5150074455342389,
+    "chunk": 16
+   }
+  },
+  {
+   "term": "interinstitucional",
+   "D": 0.8279539951465811,
+   "R": 1.0,
+   "C": 0.15073527416036037,
+   "U": 0.12480187245058558,
+   "debug": {
+    "p_biased": 0.9707239554378961,
+    "p_unbiased": 0.8199886812775358,
+    "chunk": 16
+   }
+  },
+  {
+   "term": "–bello",
+   "D": 0.9999906845104337,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 17
+   }
+  },
+  {
+   "term": "primera",
+   "D": 0.9999375488992579,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 9
+   }
+  },
+  {
+   "term": "espacio",
+   "D": 0.9940884698273018,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "preserve",
+   "D": 0.9747704473505059,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 11
+   }
+  },
+  {
+   "term": "agenda",
+   "D": 0.9216029755852306,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.949225127696991,
+    "p_unbiased": 0.9576156735420227,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "persoras",
+   "D": 0.9129003738742703,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 12
+   }
+  },
+  {
+   "term": "segunda",
+   "D": 0.9993778563594838,
+   "R": 0.8888888888888888,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 9
+   }
+  },
+  {
+   "term": "Becinda",
+   "D": 0.8826407611594261,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 9
+   }
+  },
+  {
+   "term": "presidentes",
+   "D": 0.8315019522840312,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  }
+ ]
+}

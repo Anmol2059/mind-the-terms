@@ -1,0 +1,174 @@
+{
+ "source_text_id": "epic_st_10-02-04-p-194-org-es",
+ "rows": [
+  {
+   "term": "efecto",
+   "D": 0.7152292284513456,
+   "R": 1.0,
+   "C": 0.06707078218460083,
+   "U": 0.04797098379352031,
+   "debug": {
+    "p_biased": 0.9810242652893066,
+    "p_unbiased": 0.9139534831047058,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Nacional",
+   "D": 0.8937583065038509,
+   "R": 1.0,
+   "C": 0.032614052295684814,
+   "U": 0.029149080148019292,
+   "debug": {
+    "p_biased": 0.9974873065948486,
+    "p_unbiased": 0.9648732542991638,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "millones",
+   "D": 0.9999999831124103,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "respecto",
+   "D": 0.9977713640535052,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Renta",
+   "D": 0.9895349813026869,
+   "R": 0.8888888888888888,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Bruta",
+   "D": 0.8971886930766595,
+   "R": 0.8888888888888888,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Carta",
+   "D": 0.7232398390289692,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "créditos",
+   "D": 0.5963899975935446,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "ciudadanos",
+   "D": 0.5836758393177169,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9999361201007031,
+    "p_unbiased": 0.9999927679505998,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "descendiendo",
+   "D": 0.5347273726427818,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "miembros",
+   "D": 0.46123035884529023,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9505473936771225,
+    "p_unbiased": 0.9900429679570412,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "contrario",
+   "D": 0.4322880993048609,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "gasto",
+   "D": 0.4226613798256735,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "inflación",
+   "D": 0.35843927102523954,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "europeos",
+   "D": 0.34941634009621464,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

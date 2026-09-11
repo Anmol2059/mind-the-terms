@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-045-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    {
+      "word": "muchas",
+      "score": 0.5,
+      "entropy": 1.9410980939865112,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ciertamente",
+      "score": 0.46574905390548105,
+      "entropy": 0.3523215012392029,
+      "disagreement": 0.6
+    },
+    {
+      "word": "decir",
+      "score": 0.3943470195143754,
+      "entropy": 0.07512756437063217,
+      "disagreement": 0.6
+    },
+    {
+      "word": "muchas",
+      "score": 0.37716929938352173,
+      "entropy": 0.008440950885415077,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.37585278028407965,
+      "entropy": 0.0033300165086984634,
+      "disagreement": 0.6
+    },
+    {
+      "word": "hora",
+      "score": 0.1451327870568499,
+      "entropy": 0.5634477138519287,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.14428173187932064,
+      "entropy": 0.5601437836885452,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.05122913524322893,
+      "entropy": 0.19889895617961884,
+      "disagreement": 0.0
+    },
+    {
+      "word": "media",
+      "score": 0.012239869330224666,
+      "entropy": 0.04753648862242699,
+      "disagreement": 0.0
+    },
+    {
+      "word": "estaba",
+      "score": 0.007161615598493521,
+      "entropy": 0.027821908270198037,
+      "disagreement": 0.0
+    },
+    {
+      "word": "grupos",
+      "score": 0.005994266511277742,
+      "entropy": 0.023290075361728668,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tiempo",
+      "score": 0.0036066935900089287,
+      "entropy": 0.014021141454577446,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sesión",
+      "score": 0.003049614604647581,
+      "entropy": 0.011858473143850764,
+      "disagreement": 0.0
+    },
+    {
+      "word": "barroso",
+      "score": 0.0014103344577964475,
+      "entropy": 0.005494529575419922,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cuánto",
+      "score": 0.0009263909626299258,
+      "entropy": 0.003615784749854356,
+      "disagreement": 0.0
+    },
+    {
+      "word": "menos",
+      "score": 0.0007066226056107686,
+      "entropy": 0.0027626093942672014,
+      "disagreement": 0.0
+    },
+    {
+      "word": "reúnan",
+      "score": 0.00068989575820293,
+      "entropy": 0.0026976731396644027,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cuarto",
+      "score": 0.00033841929147837823,
+      "entropy": 0.0013331861700862646,
+      "disagreement": 0.0
+    },
+    {
+      "word": "menos",
+      "score": 0.00010861353379724101,
+      "entropy": 0.0004410440451465547,
+      "disagreement": 0.0
+    },
+    {
+      "word": "continuamos",
+      "score": 0.0001050958427678814,
+      "entropy": 0.00042738781485240906,
+      "disagreement": 0.0
+    }
+  ]
+}

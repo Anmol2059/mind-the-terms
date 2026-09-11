@@ -1,0 +1,163 @@
+{
+ "source_text_id": "epic_st_22-07-04-m-004-org-es",
+ "rows": [
+  {
+   "term": "aprobar",
+   "D": 0.640810959481234,
+   "R": 1.0,
+   "C": 0.030181551744416946,
+   "U": 0.019340669131972334,
+   "debug": {
+    "p_biased": 0.9109391679246812,
+    "p_unbiased": 0.8807576161802643,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "adelante",
+   "D": 0.754003211493152,
+   "R": 0.875,
+   "C": 0.004760228976738223,
+   "U": 0.0031405744439154584,
+   "debug": {
+    "p_biased": 0.9186873296898952,
+    "p_unbiased": 0.913927100713157,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Junto",
+   "D": 0.9999993012604331,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "aspecto",
+   "D": 0.9999970527284721,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "quería",
+   "D": 0.9580739531468537,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "preguntar",
+   "D": 0.9549539547797357,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Dorado",
+   "D": 0.887969518802457,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8445308641855744,
+    "p_unbiased": 0.8798692358161369,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "interior",
+   "D": 0.8169496668638246,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "estatales",
+   "D": 0.7395061064727556,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "cambiar",
+   "D": 0.6902098934118752,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "habla",
+   "D": 0.6681129240677681,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "ejecutivo",
+   "D": 0.6041182775268465,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "institucional",
+   "D": 0.6012052963343625,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "compartidas",
+   "D": 0.596465834163149,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9993147067353493,
+    "p_unbiased": 0.9997841202186061,
+    "chunk": 1
+   }
+  }
+ ]
+}

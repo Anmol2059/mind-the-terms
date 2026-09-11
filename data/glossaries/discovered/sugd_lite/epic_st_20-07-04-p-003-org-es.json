@@ -1,0 +1,39 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-003-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "mínimo",
+      "score": 0.4602700541727245
+    },
+    {
+      "word": "número",
+      "score": 0.13829633593559265
+    },
+    {
+      "word": "señora",
+      "score": 0.07368601858615875
+    },
+    {
+      "word": "marcar",
+      "score": 0.06161621135349075
+    },
+    {
+      "word": "casillas",
+      "score": 0.0509673276101239
+    },
+    {
+      "word": "ningún",
+      "score": 0.009938022121787071
+    },
+    {
+      "word": "orden",
+      "score": 0.004965425934642553
+    },
+    {
+      "word": "cuestión",
+      "score": 0.0009575578733347356
+    }
+  ]
+}

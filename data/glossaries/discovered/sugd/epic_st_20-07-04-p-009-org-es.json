@@ -1,0 +1,97 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-009-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "monitores",
+      "score": 0.33537850765331034,
+      "entropy": 0.0026719622110249475,
+      "disagreement": 0.4
+    },
+    {
+      "word": "reanudará",
+      "score": 0.20160138586971882,
+      "entropy": 0.2619537128484808,
+      "disagreement": 0.0
+    },
+    {
+      "word": "recuento",
+      "score": 0.17533148773411278,
+      "entropy": 0.22782144943873087,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sala",
+      "score": 0.07019667379898172,
+      "entropy": 0.09122064709663391,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sesión",
+      "score": 0.026981577132110784,
+      "entropy": 0.035071626072749496,
+      "disagreement": 0.0
+    },
+    {
+      "word": "r01101",
+      "score": 0.019450439115975028,
+      "entropy": 0.02528648015345425,
+      "disagreement": 0.0
+    },
+    {
+      "word": "proceder",
+      "score": 0.0030910656797330347,
+      "entropy": 0.004030880285426974,
+      "disagreement": 0.0
+    },
+    {
+      "word": "votos",
+      "score": 0.0029247618240713187,
+      "entropy": 0.0038148030483474336,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cuando",
+      "score": 0.0013945776742873835,
+      "entropy": 0.001826647319830954,
+      "disagreement": 0.0
+    },
+    {
+      "word": "anunciada",
+      "score": 0.0004100352374769509,
+      "entropy": 0.0005474393983604386,
+      "disagreement": 0.0
+    },
+    {
+      "word": "suspende",
+      "score": 0.00036421300037570604,
+      "entropy": 0.00048790294113132404,
+      "disagreement": 0.0
+    },
+    {
+      "word": "timbre",
+      "score": 0.00030153100234672764,
+      "entropy": 0.00040646073466632515,
+      "disagreement": 0.0
+    },
+    {
+      "word": "recuento",
+      "score": 0.00019244380587939543,
+      "entropy": 0.00026472463408329833,
+      "disagreement": 0.0
+    },
+    {
+      "word": "medio",
+      "score": 8.912156212969514e-05,
+      "entropy": 0.0001304788893321529,
+      "disagreement": 0.0
+    },
+    {
+      "word": "medio",
+      "score": 4.162329415110778e-05,
+      "entropy": 6.876477891637478e-05,
+      "disagreement": 0.0
+    }
+  ]
+}

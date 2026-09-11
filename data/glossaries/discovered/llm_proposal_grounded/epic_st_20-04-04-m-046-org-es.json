@@ -1,0 +1,63 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-046-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Charging HGVs for infrastructure",
+  "candidates": [
+    "ingresos",
+    "transporte",
+    "competencia",
+    "impulsó"
+  ],
+  "detail": [
+    {
+      "original": "ingresos",
+      "grounded": "ingresos",
+      "how": "as-is"
+    },
+    {
+      "original": "tarifa",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "transporte",
+      "grounded": "transporte",
+      "how": "as-is"
+    },
+    {
+      "original": "moda",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "competencia",
+      "grounded": "competencia",
+      "how": "as-is"
+    },
+    {
+      "original": "equidad",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "fondo",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "inversión",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "impulsó",
+      "grounded": "impulsó",
+      "how": "as-is"
+    },
+    {
+      "original": "conexión",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

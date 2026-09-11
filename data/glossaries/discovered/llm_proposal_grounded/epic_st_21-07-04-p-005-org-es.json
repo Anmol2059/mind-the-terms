@@ -1,0 +1,32 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-005-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Work programme of the Netherlands presidency (continuation), Election of Quaestors",
+  "candidates": [
+    "cuestores",
+    "virus",
+    "parlamento europeo"
+  ],
+  "detail": [
+    {
+      "original": "cuestores",
+      "grounded": "cuestores",
+      "how": "as-is"
+    },
+    {
+      "original": "virus",
+      "grounded": "virus",
+      "how": "as-is"
+    },
+    {
+      "original": "elecciones",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "parlamento europeo",
+      "grounded": "parlamento europeo",
+      "how": "as-is"
+    }
+  ]
+}

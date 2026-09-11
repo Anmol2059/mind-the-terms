@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_30-03-04-p-187-org-es",
+ "rows": [
+  {
+   "term": "circunstancias",
+   "D": 0.833552111221096,
+   "R": 1.0,
+   "C": 0.06429020267156171,
+   "U": 0.05358923416771241,
+   "debug": {
+    "p_biased": 0.8969040990249236,
+    "p_unbiased": 0.8326138963533619,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "asesinatos",
+   "D": 0.8993246600196538,
+   "R": 1.0,
+   "C": 0.02037401026947072,
+   "U": 0.01832284985882869,
+   "debug": {
+    "p_biased": 0.8546929697717006,
+    "p_unbiased": 0.8343189595022299,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "anteayer",
+   "D": 0.8982478603153472,
+   "R": 1.0,
+   "C": 0.01942244811232907,
+   "U": 0.017446172458985443,
+   "debug": {
+    "p_biased": 0.9044780793405484,
+    "p_unbiased": 0.8850556312282193,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Abdalá",
+   "D": 0.7968227260397285,
+   "R": 1.0,
+   "C": 0.0015060167114662182,
+   "U": 0.0012000283414918991,
+   "debug": {
+    "p_biased": 0.925364325951681,
+    "p_unbiased": 0.9238583092402148,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "saudí",
+   "D": 0.6629638743544426,
+   "R": 1.0,
+   "C": 7.448703082357788e-05,
+   "U": 4.938221054395798e-05,
+   "debug": {
+    "p_biased": 0.9955001133589708,
+    "p_unbiased": 0.9954256263281472,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Referiéndose",
+   "D": 0.9999351347651982,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "radica",
+   "D": 0.991448661843659,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "Lachet",
+   "D": 0.9728622302872483,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7202810233785902,
+    "p_unbiased": 0.7573643454461363,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "problema",
+   "D": 0.8978833343292059,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "desde",
+   "D": 0.833665002359665,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "puede",
+   "D": 0.8297319294851603,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "sutil",
+   "D": 0.7840748150407071,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "diciendo",
+   "D": 0.7705531024318343,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9063979514294578,
+    "p_unbiased": 0.9164695788636584,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "alguno",
+   "D": 0.7043345568253353,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "jeque",
+   "D": 0.6721375297558447,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

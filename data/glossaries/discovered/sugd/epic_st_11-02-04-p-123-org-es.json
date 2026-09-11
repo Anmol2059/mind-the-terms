@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_11-02-04-p-123-org-es",
+  "event_id": "epic_11-02-04-p",
+  "specific_topic": "Position of the European Union on the hearing in the International Court of Justice on the Israeli wall",
+  "candidates": [
+    {
+      "word": "hum",
+      "score": 0.566522352783954,
+      "entropy": 0.25905880331993103,
+      "disagreement": 1.0
+    },
+    {
+      "word": "israelí",
+      "score": 0.536211711393889,
+      "entropy": 0.1410245472798124,
+      "disagreement": 1.0
+    },
+    {
+      "word": "presidenta",
+      "score": 0.5012427010544775,
+      "entropy": 0.004849892749916762,
+      "disagreement": 1.0
+    },
+    {
+      "word": "pres",
+      "score": 0.5011103585296691,
+      "entropy": 0.004334530793130398,
+      "disagreement": 1.0
+    },
+    {
+      "word": "israelopalest",
+      "score": 0.5010381390493202,
+      "entropy": 0.0040532971324864775,
+      "disagreement": 1.0
+    },
+    {
+      "word": "primer",
+      "score": 0.5,
+      "entropy": 1.9470868110656738,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sharón",
+      "score": 0.47472987808609873,
+      "entropy": 0.2910201574365298,
+      "disagreement": 0.8
+    },
+    {
+      "word": "cuarteto",
+      "score": 0.46633295637447325,
+      "entropy": 0.6477365019576004,
+      "disagreement": 0.6
+    },
+    {
+      "word": "sharón",
+      "score": 0.40040552659830864,
+      "entropy": 0.001589807856362313,
+      "disagreement": 0.8
+    },
+    {
+      "word": "proviciar",
+      "score": 0.31698135574273345,
+      "entropy": 0.06613861222285777,
+      "disagreement": 0.6
+    },
+    {
+      "word": "cortina",
+      "score": 0.3011636676803596,
+      "entropy": 0.004542124748695642,
+      "disagreement": 0.6
+    },
+    {
+      "word": "francamente",
+      "score": 0.30044642138077676,
+      "entropy": 0.0017490583704784513,
+      "disagreement": 0.6
+    },
+    {
+      "word": "árabe",
+      "score": 0.21156541255532596,
+      "entropy": 0.43446334133235115,
+      "disagreement": 0.2
+    },
+    {
+      "word": "asentamientos",
+      "score": 0.2074832722342663,
+      "entropy": 0.8079821020364761,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cisjordanas",
+      "score": 0.20233156223988102,
+      "entropy": 0.009090084116905928,
+      "disagreement": 0.4
+    },
+    {
+      "word": "presidenta",
+      "score": 0.20214804097508354,
+      "entropy": 0.008375424348438779,
+      "disagreement": 0.4
+    },
+    {
+      "word": "termino",
+      "score": 0.20084097033859236,
+      "entropy": 0.003285492130089551,
+      "disagreement": 0.4
+    },
+    {
+      "word": "dolorosas",
+      "score": 0.2006515753275081,
+      "entropy": 0.0025479590985924006,
+      "disagreement": 0.4
+    },
+    {
+      "word": "humo",
+      "score": 0.20062467230306696,
+      "entropy": 0.0024431946221739054,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gaza",
+      "score": 0.1965039141799856,
+      "entropy": 0.37581157172098756,
+      "disagreement": 0.2
+    }
+  ]
+}

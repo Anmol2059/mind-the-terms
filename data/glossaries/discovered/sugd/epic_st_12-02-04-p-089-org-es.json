@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-089-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Commission strategy on services of general interest (SGI)",
+  "candidates": [
+    {
+      "word": "erz",
+      "score": 0.6829648453477135,
+      "entropy": 0.5068827718496323,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nórd",
+      "score": 0.5142048159997894,
+      "entropy": 0.03936891775326027,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señor",
+      "score": 0.5,
+      "entropy": 1.3851613998413086,
+      "disagreement": 0.0
+    },
+    {
+      "word": "philippe",
+      "score": 0.40342288613003163,
+      "entropy": 0.8405862152576447,
+      "disagreement": 0.2
+    },
+    {
+      "word": "autor",
+      "score": 0.39906634219748305,
+      "entropy": 1.1055461168289185,
+      "disagreement": 0.0
+    },
+    {
+      "word": "erzog",
+      "score": 0.38911962348920165,
+      "entropy": 0.24690449660799155,
+      "disagreement": 0.6
+    },
+    {
+      "word": "aprobada",
+      "score": 0.34168096303069195,
+      "entropy": 0.3925145354332926,
+      "disagreement": 0.4
+    },
+    {
+      "word": "lugar",
+      "score": 0.20211223155501426,
+      "entropy": 0.0058689783327281475,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gracias",
+      "score": 0.20165728226359136,
+      "entropy": 0.5586662021960365,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señores",
+      "score": 0.19469074935541258,
+      "entropy": 0.5393669009208679,
+      "disagreement": 0.0
+    },
+    {
+      "word": "oral",
+      "score": 0.18649206785328795,
+      "entropy": 0.5166541934013367,
+      "disagreement": 0.0
+    },
+    {
+      "word": "unitaria",
+      "score": 0.1843674936612481,
+      "entropy": 0.5107685113907792,
+      "disagreement": 0.0
+    },
+    {
+      "word": "durante",
+      "score": 0.1718745469979624,
+      "entropy": 0.4761594533920288,
+      "disagreement": 0.0
+    },
+    {
+      "word": "interés",
+      "score": 0.15027939700599424,
+      "entropy": 0.13930589018855244,
+      "disagreement": 0.2
+    },
+    {
+      "word": "verde",
+      "score": 0.14491800995077078,
+      "entropy": 0.40148208709433675,
+      "disagreement": 0.0
+    },
+    {
+      "word": "izquierda",
+      "score": 0.13587319118023583,
+      "entropy": 0.3764253358046214,
+      "disagreement": 0.0
+    },
+    {
+      "word": "bóboda",
+      "score": 0.10130228989403581,
+      "entropy": 0.0036252068130124826,
+      "disagreement": 0.2
+    },
+    {
+      "word": "general",
+      "score": 0.10017527984488461,
+      "entropy": 0.0005030645988881588,
+      "disagreement": 0.2
+    },
+    {
+      "word": "estrategia",
+      "score": 0.10015204637015732,
+      "entropy": 0.00043870118679478765,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisión",
+      "score": 0.1000909725478746,
+      "entropy": 0.0002695091206987854,
+      "disagreement": 0.2
+    }
+  ]
+}

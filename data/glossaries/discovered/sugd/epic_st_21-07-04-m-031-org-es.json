@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-m-031-org-es",
+  "event_id": "epic_21-07-04-m",
+  "specific_topic": "European Council/Irish presidency",
+  "candidates": [
+    {
+      "word": "peque",
+      "score": 0.5274940353991376,
+      "entropy": 0.19449537992477417,
+      "disagreement": 1.0
+    },
+    {
+      "word": "candid",
+      "score": 0.5119550536637864,
+      "entropy": 0.08457271754741669,
+      "disagreement": 1.0
+    },
+    {
+      "word": "duá",
+      "score": 0.501187161135551,
+      "entropy": 0.008400711230933666,
+      "disagreement": 1.0
+    },
+    {
+      "word": "gereme",
+      "score": 0.4581819596537755,
+      "entropy": 0.41158156963501824,
+      "disagreement": 0.8
+    },
+    {
+      "word": "refería",
+      "score": 0.406551933690005,
+      "entropy": 0.04635107968351804,
+      "disagreement": 0.8
+    },
+    {
+      "word": "señor",
+      "score": 0.4057272176701914,
+      "entropy": 1.4553158283233643,
+      "disagreement": 0.4
+    },
+    {
+      "word": "tenemos",
+      "score": 0.40481884847214683,
+      "entropy": 0.034091245383024216,
+      "disagreement": 0.8
+    },
+    {
+      "word": "tampoco",
+      "score": 0.40272249103284863,
+      "entropy": 0.019261625595390797,
+      "disagreement": 0.8
+    },
+    {
+      "word": "europa",
+      "score": 0.40123446402596336,
+      "entropy": 0.008735331590287387,
+      "disagreement": 0.8
+    },
+    {
+      "word": "tomado",
+      "score": 0.3891492951820935,
+      "entropy": 2.0454430977503457,
+      "disagreement": 0.2
+    },
+    {
+      "word": "pocas",
+      "score": 0.3450611599419855,
+      "entropy": 0.31876511219888926,
+      "disagreement": 0.6
+    },
+    {
+      "word": "sobre",
+      "score": 0.3324929398289622,
+      "entropy": 0.9372569918632507,
+      "disagreement": 0.4
+    },
+    {
+      "word": "designar",
+      "score": 0.3320904125914153,
+      "entropy": 0.9344095166306943,
+      "disagreement": 0.4
+    },
+    {
+      "word": "moné",
+      "score": 0.33058722442488236,
+      "entropy": 0.21637658029794693,
+      "disagreement": 0.6
+    },
+    {
+      "word": "texto",
+      "score": 0.3173784366805965,
+      "entropy": 0.12293769605457783,
+      "disagreement": 0.6
+    },
+    {
+      "word": "cuando",
+      "score": 0.3144132028499888,
+      "entropy": 0.101961649954319,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gran",
+      "score": 0.3138716795330483,
+      "entropy": 0.805530309677124,
+      "disagreement": 0.4
+    },
+    {
+      "word": "sobre",
+      "score": 0.3056812747359485,
+      "entropy": 0.7475914359092712,
+      "disagreement": 0.4
+    },
+    {
+      "word": "tema",
+      "score": 0.3030973138932074,
+      "entropy": 0.021913120232056826,
+      "disagreement": 0.6
+    },
+    {
+      "word": "moné",
+      "score": 0.300953502210283,
+      "entropy": 0.006747809413354844,
+      "disagreement": 0.6
+    }
+  ]
+}

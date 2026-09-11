@@ -1,0 +1,16 @@
+[17:00:48] exp04 logit-only fixed (weight=1.5): 126 sessions
+[17:07:35] [10/126] epic_st_09-02-04-p-060-org-es termacc=0.833 (407s elapsed)
+[17:19:47] [20/126] epic_st_10-02-04-p-170-org-es termacc=1.000 (1139s elapsed)
+[17:28:41] [30/126] epic_st_11-02-04-m-035-org-es termacc=0.735 (1673s elapsed)
+[17:32:29] [40/126] epic_st_12-02-04-p-109-org-es termacc=0.818 (1901s elapsed)
+[17:48:06] [50/126] epic_st_20-04-04-m-046-org-es termacc=0.889 (2837s elapsed)
+[17:54:28] [60/126] epic_st_20-07-04-m-008-org-es termacc=0.720 (3220s elapsed)
+[17:57:01] [70/126] epic_st_20-07-04-p-012-org-es termacc=0.591 (3373s elapsed)
+[18:00:11] [80/126] epic_st_21-07-04-p-006-org-es termacc=0.750 (3562s elapsed)
+[18:05:54] [90/126] epic_st_22-07-04-m-006-org-es termacc=0.333 (3906s elapsed)
+[18:09:05] [100/126] epic_st_25-02-04-p-034-org-es termacc=0.750 (4097s elapsed)
+[18:16:18] [110/126] epic_st_30-03-04-m-011-org-es termacc=1.000 (4530s elapsed)
+[18:21:04] [120/126] epic_st_31-03-04-m-023-org-es termacc=0.903 (4816s elapsed)
+[18:23:25] [126/126] epic_st_31-03-04-m-054-org-es termacc=0.867 (4957s elapsed)
+[18:23:38] RESULT [logit_only_fixed]: TermAcc=0.7787 (1819/2336) COMET-Kiwi=0.5146 BLEU=13.71 chrF=54.98 vs-baseline-delta=-0.0169 p=0.0116
+[18:23:38] Written: /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/logit_only_fixed_2026-08-23_17-00-48.json

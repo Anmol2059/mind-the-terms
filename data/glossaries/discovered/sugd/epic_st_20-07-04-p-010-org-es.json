@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-010-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament, Results",
+  "candidates": [
+    {
+      "word": "rochberndt",
+      "score": 0.6195883539320655,
+      "entropy": 0.4722851028200239,
+      "disagreement": 1.0
+    },
+    {
+      "word": "regl",
+      "score": 0.613115919721608,
+      "entropy": 0.4467247575521469,
+      "disagreement": 1.0
+    },
+    {
+      "word": "guay",
+      "score": 0.5764077099166032,
+      "entropy": 0.6966709072391192,
+      "disagreement": 0.8
+    },
+    {
+      "word": "problema",
+      "score": 0.5,
+      "entropy": 1.9745719861239195,
+      "disagreement": 0.0
+    },
+    {
+      "word": "luis",
+      "score": 0.46088127876412033,
+      "entropy": 1.8200879096984863,
+      "disagreement": 0.0
+    },
+    {
+      "word": "edificio",
+      "score": 0.3413424308680829,
+      "entropy": 1.3480160236358643,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tracatellis",
+      "score": 0.3203861616148285,
+      "entropy": 0.08052487714448944,
+      "disagreement": 0.6
+    },
+    {
+      "word": "cuestores",
+      "score": 0.30162178286993885,
+      "entropy": 0.006422308642261972,
+      "disagreement": 0.6
+    },
+    {
+      "word": "edward",
+      "score": 0.3013232255687249,
+      "entropy": 0.005243273451924324,
+      "disagreement": 0.6
+    },
+    {
+      "word": "dagmar",
+      "score": 0.27753287697319473,
+      "entropy": 1.0960251688957214,
+      "disagreement": 0.0
+    },
+    {
+      "word": "macmillan",
+      "score": 0.25638712071395964,
+      "entropy": 0.22269657246458033,
+      "disagreement": 0.4
+    },
+    {
+      "word": "244",
+      "score": 0.24917377147056982,
+      "entropy": 0.5891211281220118,
+      "disagreement": 0.2
+    },
+    {
+      "word": "228",
+      "score": 0.20942970872410188,
+      "entropy": 0.43216751019159955,
+      "disagreement": 0.2
+    },
+    {
+      "word": "cosilobo",
+      "score": 0.2019527434386222,
+      "entropy": 0.007729307853151113,
+      "disagreement": 0.4
+    },
+    {
+      "word": "determinado",
+      "score": 0.20108546931553972,
+      "entropy": 0.004304348200093955,
+      "disagreement": 0.4
+    },
+    {
+      "word": "cuestión",
+      "score": 0.20091973371063337,
+      "entropy": 0.0036498403060249984,
+      "disagreement": 0.4
+    },
+    {
+      "word": "antonio",
+      "score": 0.19254929844191776,
+      "entropy": 0.76041579246521,
+      "disagreement": 0.0
+    },
+    {
+      "word": "elección",
+      "score": 0.1793817457927695,
+      "entropy": 0.31350484292488545,
+      "disagreement": 0.2
+    },
+    {
+      "word": "miércoles",
+      "score": 0.1754565155029205,
+      "entropy": 0.29800368243377306,
+      "disagreement": 0.2
+    },
+    {
+      "word": "artículo",
+      "score": 0.16227995764902436,
+      "entropy": 0.2459680251777172,
+      "disagreement": 0.2
+    }
+  ]
+}

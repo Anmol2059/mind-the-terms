@@ -1,0 +1,20 @@
+{
+  "source_text_id": "epic_st_25-02-04-p-096-org-es",
+  "event_id": "epic_25-02-04-p",
+  "specific_topic": "Failure to consult Parliament in connection with the TEN Quick Starts projects",
+  "candidates": [
+    "quick start list"
+  ],
+  "detail": [
+    {
+      "original": "quick_start_list",
+      "grounded": "quick start list",
+      "how": "despaced"
+    },
+    {
+      "original": "tens_quick_starts_projects",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

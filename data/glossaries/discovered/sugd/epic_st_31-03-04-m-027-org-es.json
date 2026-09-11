@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-027-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "word": "gracias",
+      "score": 0.5763011421576548,
+      "entropy": 1.2208133097738028,
+      "disagreement": 0.8
+    },
+    {
+      "word": "aprob",
+      "score": 0.540099547343523,
+      "entropy": 0.2776815891265869,
+      "disagreement": 1.0
+    },
+    {
+      "word": "dere",
+      "score": 0.5044597089527156,
+      "entropy": 0.030892539769411087,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.500061317268577,
+      "entropy": 0.00043575456948019564,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nombre",
+      "score": 0.5,
+      "entropy": 3.4622750282287598,
+      "disagreement": 0.0
+    },
+    {
+      "word": "fondo",
+      "score": 0.46994843560965327,
+      "entropy": 0.48437104374170303,
+      "disagreement": 0.8
+    },
+    {
+      "word": "solo",
+      "score": 0.46748495073220786,
+      "entropy": 0.4673125743865967,
+      "disagreement": 0.8
+    },
+    {
+      "word": "sino",
+      "score": 0.44894784058779524,
+      "entropy": 1.0314046144485474,
+      "disagreement": 0.6
+    },
+    {
+      "word": "popular",
+      "score": 0.40017156003950144,
+      "entropy": 0.0011991336941719055,
+      "disagreement": 0.8
+    },
+    {
+      "word": "moral",
+      "score": 0.37585899319313076,
+      "entropy": 0.5252988636493683,
+      "disagreement": 0.6
+    },
+    {
+      "word": "creación",
+      "score": 0.3561015897187217,
+      "entropy": 0.3884881753474474,
+      "disagreement": 0.6
+    },
+    {
+      "word": "ser",
+      "score": 0.34245122069913175,
+      "entropy": 0.29396581649780273,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señor",
+      "score": 0.3290972471129182,
+      "entropy": 0.20149585604667664,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.31530327960823934,
+      "entropy": 0.10597914550453424,
+      "disagreement": 0.6
+    },
+    {
+      "word": "familiares",
+      "score": 0.30940030241477445,
+      "entropy": 0.06510381621774286,
+      "disagreement": 0.6
+    },
+    {
+      "word": "colegas",
+      "score": 0.3028221708862716,
+      "entropy": 0.0195533620135393,
+      "disagreement": 0.6
+    },
+    {
+      "word": "prevé",
+      "score": 0.30036709203100026,
+      "entropy": 0.002553100392105989,
+      "disagreement": 0.6
+    },
+    {
+      "word": "personalmente",
+      "score": 0.30033885222184037,
+      "entropy": 0.0023575530503876507,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europeo",
+      "score": 0.3003034429960807,
+      "entropy": 0.002112360884590695,
+      "disagreement": 0.6
+    },
+    {
+      "word": "orzondo",
+      "score": 0.30023011801478466,
+      "entropy": 0.001604620018042624,
+      "disagreement": 0.6
+    }
+  ]
+}

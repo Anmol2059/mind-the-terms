@@ -1,0 +1,15 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.76it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.61it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.28it/s]
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+Loaded 126 sessions. Exact-match TermAcc = 1633/1934 = 0.8444
+99 distinct (session, term) miss cases to judge (120 total missed occurrences)
+Judging 99 cases with gemini-3.6-flash...
+  [25/99] epic_st_11-02-04-p-123-org-es term='sharon' -> HIT  quote='Charon' (5.52s/case)
+  [50/99] epic_st_21-07-04-m-002-org-es term='unchanged' -> still miss (4.91s/case)
+  [75/99] epic_st_22-07-04-m-061-org-es term='lulling' -> HIT  quote='Mrs Luling' (5.04s/case)
+  [99/99] epic_st_31-03-04-m-054-org-es term='to respect' -> HIT  quote='respecting' (5.13s/case)
+
+RESULT: 74/99 miss cases (88 occurrences) judged as semantically correct by the LLM judge.
+Exact-match TermAcc:    1633/1934 = 0.8444
+Semantic-aware TermAcc: 1721/1934 = 0.8899
+Written: /mnt/thau08a/aguragain/TFM/experiments/exp14_llm_judge_semantic_termacc/results/llm_judge_semantic_termacc_2026-08-28_10-17-48.json

@@ -1,0 +1,4 @@
+[13:51:11] exp04 dynamic policy (glossary=fused_sugd_llm_roundtrip, tau=0.01, beta=100.0, top_n=6): shard 0/1, 2/2 sessions
+[13:57:53]   [2/2] epic_st_01-04-04-m-028-org-es termacc=0.818 prompt_tier=30 logit_tier=0 (199.0s/session avg)
+[13:57:55] RESULT [dynamic glossary=fused_sugd_llm_roundtrip tau=0.01 beta=100.0]: TermAcc=0.8462 (11/13) COMET-Kiwi=0.7633 BLEU=16.40 chrF=55.31 vs-baseline-delta=-0.0229 p=0.0000 avg_prompt_tier=28.0 avg_logit_tier=0.0 [400s]
+[13:57:55] Written: /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/dynamic_fused_sugd_llm_roundtrip_tau0.01_beta100.0_2026-08-27_13-51-11.json

@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_22-07-04-m-050-org-es",
+ "rows": [
+  {
+   "term": "puestos",
+   "D": 0.1585414845362054,
+   "R": 0.875,
+   "C": 5.760435797319552e-05,
+   "U": 7.99109537522224e-06,
+   "debug": {
+    "p_biased": 0.9999001574654636,
+    "p_unbiased": 0.9998425531074904,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "garanticen",
+   "D": 0.1857267597543323,
+   "R": 1.0,
+   "C": 2.565944590360303e-06,
+   "U": 4.7656457447677663e-07,
+   "debug": {
+    "p_biased": 0.9997653489438177,
+    "p_unbiased": 0.9997627829992274,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "interviniente",
+   "D": 0.6397998361667353,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "pertenecen",
+   "D": 0.6194184377101378,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "diputadas",
+   "D": 0.5079215698753111,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9015791787315801,
+    "p_unbiased": 0.9623026789903638,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "micrófono",
+   "D": 0.4867525555454674,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Estamos",
+   "D": 0.41711895139848226,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "estos",
+   "D": 0.29166929841562866,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "adscritos",
+   "D": 0.20628923610306218,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.987088416861542,
+    "p_unbiased": 0.9940082496291524,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "cortará",
+   "D": 0.19936035974865213,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "entiende",
+   "D": 0.19335296338265268,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "reasignación",
+   "D": 0.1836271414852556,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "formulen",
+   "D": 0.16279698486901753,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Corresponde",
+   "D": 0.15712426982511327,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "estrictamente",
+   "D": 0.14911336816041354,
+   "R": 0.875,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9998486876711669,
+    "p_unbiased": 0.9999680118246913,
+    "chunk": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-061-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Election of the President of the Commission",
+  "candidates": [
+    {
+      "term": "luling",
+      "score": 0.05948567561470787
+    },
+    {
+      "term": "madame",
+      "score": 0.041781898008156765
+    },
+    {
+      "term": "luli",
+      "score": 0.03986411020104244
+    },
+    {
+      "term": "vot",
+      "score": 0.029386529386529386
+    },
+    {
+      "term": "dónde",
+      "score": 0.02761904761904762
+    },
+    {
+      "term": "ver",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "escrutadores",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "escucha",
+      "score": 0.015625
+    },
+    {
+      "term": "señora",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "palf",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "favor",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "están",
+      "score": 0.012987012987012988
+    }
+  ]
+}

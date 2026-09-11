@@ -1,0 +1,22 @@
+{
+  "experiment": "exp01_baseline",
+  "arm": "cascade",
+  "timestamp": "2026-08-23_09-20-39",
+  "n_pairs": 126,
+  "total_elapsed_sec": 1722.5,
+  "metrics": {
+    "bleu": 16.66832352852565,
+    "chrf": 59.240714160322106,
+    "term_acc": null,
+    "comet_kiwi": 0.5314668946795993,
+    "comet_da": 0.7149997675229632
+  },
+  "thesis_reported": {
+    "bleu": 1.48,
+    "chrf": 18.5,
+    "comet_da": 0.567,
+    "comet_kiwi": 0.521,
+    "term_acc": 0.02,
+    "composite": 0.361
+  }
+}

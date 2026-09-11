@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-056-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    {
+      "word": "web",
+      "score": 0.5161099682161671,
+      "entropy": 2.139707565307617,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ses",
+      "score": 0.5082353205512785,
+      "entropy": 0.042348477989435196,
+      "disagreement": 1.0
+    },
+    {
+      "word": "direct",
+      "score": 0.50004895671482,
+      "entropy": 0.00025283737340942025,
+      "disagreement": 1.0
+    },
+    {
+      "word": "página",
+      "score": 0.4302546609280826,
+      "entropy": 2.212441921234131,
+      "disagreement": 0.0
+    },
+    {
+      "word": "seamos",
+      "score": 0.4168713955034619,
+      "entropy": 0.0867566077504307,
+      "disagreement": 0.8
+    },
+    {
+      "word": "antes",
+      "score": 0.3079121417339998,
+      "entropy": 0.04068663890939206,
+      "disagreement": 0.6
+    },
+    {
+      "word": "jornada",
+      "score": 0.3064869946031538,
+      "entropy": 0.03335829599139591,
+      "disagreement": 0.6
+    },
+    {
+      "word": "presidentes",
+      "score": 0.30073380746288203,
+      "entropy": 0.0037744535075034946,
+      "disagreement": 0.6
+    },
+    {
+      "word": "julio",
+      "score": 0.23025497304145048,
+      "entropy": 0.15557718321603412,
+      "disagreement": 0.4
+    },
+    {
+      "word": "debate",
+      "score": 0.2001704110100312,
+      "entropy": 0.0008773755034781061,
+      "disagreement": 0.4
+    },
+    {
+      "word": "parlamentarias",
+      "score": 0.20007929447492287,
+      "entropy": 0.0004088391676001872,
+      "disagreement": 0.4
+    },
+    {
+      "word": "nueve",
+      "score": 0.20002514742161587,
+      "entropy": 0.0001304060388065409,
+      "disagreement": 0.4
+    },
+    {
+      "word": "electrónico",
+      "score": 0.13664231568465293,
+      "entropy": 0.18842195847537369,
+      "disagreement": 0.2
+    },
+    {
+      "word": "mañana",
+      "score": 0.10771243136049852,
+      "entropy": 0.5538762807846069,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.10160289296337614,
+      "entropy": 0.008243435295298696,
+      "disagreement": 0.2
+    },
+    {
+      "word": "jueves",
+      "score": 0.10158689264402583,
+      "entropy": 0.008161158999428153,
+      "disagreement": 0.2
+    },
+    {
+      "word": "gracias",
+      "score": 0.10012220674844378,
+      "entropy": 0.0006295011953625362,
+      "disagreement": 0.2
+    },
+    {
+      "word": "mañana",
+      "score": 0.1001186429155481,
+      "entropy": 0.0006111753755249083,
+      "disagreement": 0.2
+    },
+    {
+      "word": "conferencia",
+      "score": 0.0886816957840459,
+      "entropy": 0.45601708206231706,
+      "disagreement": 0.0
+    },
+    {
+      "word": "mañana",
+      "score": 0.07303490023967323,
+      "entropy": 0.37555866423645057,
+      "disagreement": 0.0
+    }
+  ]
+}

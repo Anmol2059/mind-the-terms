@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_08-03-04-p-072-org-es",
+  "event_id": "epic_08-03-04-p",
+  "specific_topic": null,
+  "candidates": [
+    {
+      "word": "responsabil",
+      "score": 0.6042816043162222,
+      "entropy": 0.31674638390541077,
+      "disagreement": 1.0
+    },
+    {
+      "word": "discapacit",
+      "score": 0.5928536312236715,
+      "entropy": 0.28203519283670175,
+      "disagreement": 1.0
+    },
+    {
+      "word": "multidiscipl",
+      "score": 0.5314352535732683,
+      "entropy": 0.09548373489330213,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nuevos",
+      "score": 0.5014205068719411,
+      "entropy": 0.004317296261433512,
+      "disagreement": 1.0
+    },
+    {
+      "word": "insuficiente",
+      "score": 0.43482892365171844,
+      "entropy": 0.10579162847716361,
+      "disagreement": 0.8
+    },
+    {
+      "word": "afectados",
+      "score": 0.42143972124588236,
+      "entropy": 0.36886224647363025,
+      "disagreement": 0.6
+    },
+    {
+      "word": "médicos",
+      "score": 0.41504933125220395,
+      "entropy": 0.34945215106320876,
+      "disagreement": 0.6
+    },
+    {
+      "word": "parezca",
+      "score": 0.40582450869532005,
+      "entropy": 0.32143278352062526,
+      "disagreement": 0.6
+    },
+    {
+      "word": "escuelas",
+      "score": 0.35698750834132553,
+      "entropy": 0.17309585300972685,
+      "disagreement": 0.6
+    },
+    {
+      "word": "euros",
+      "score": 0.3512632626295641,
+      "entropy": 0.4594479203224182,
+      "disagreement": 0.4
+    },
+    {
+      "word": "policías",
+      "score": 0.34203675971405234,
+      "entropy": 0.1276846249626639,
+      "disagreement": 0.6
+    },
+    {
+      "word": "abogados",
+      "score": 0.33094153209960503,
+      "entropy": 0.09398411109577864,
+      "disagreement": 0.6
+    },
+    {
+      "word": "formación",
+      "score": 0.32927178608518165,
+      "entropy": 0.08891244418919086,
+      "disagreement": 0.6
+    },
+    {
+      "word": "profesionales",
+      "score": 0.32592737489443036,
+      "entropy": 0.0787541689714999,
+      "disagreement": 0.6
+    },
+    {
+      "word": "dafne",
+      "score": 0.3244737761396348,
+      "entropy": 0.3780778491248687,
+      "disagreement": 0.4
+    },
+    {
+      "word": "prestaciones",
+      "score": 0.3177060950135781,
+      "entropy": 0.05378295015058635,
+      "disagreement": 0.6
+    },
+    {
+      "word": "programas",
+      "score": 0.31473410755239006,
+      "entropy": 0.0447558703890536,
+      "disagreement": 0.6
+    },
+    {
+      "word": "modificaciones",
+      "score": 0.31397127814352743,
+      "entropy": 0.34617768522972864,
+      "disagreement": 0.4
+    },
+    {
+      "word": "bastante",
+      "score": 0.3138830537818802,
+      "entropy": 0.04217088967561722,
+      "disagreement": 0.6
+    },
+    {
+      "word": "mayor",
+      "score": 0.31382151719661555,
+      "entropy": 0.6494616270065308,
+      "disagreement": 0.2
+    }
+  ]
+}

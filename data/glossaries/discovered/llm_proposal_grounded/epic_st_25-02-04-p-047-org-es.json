@@ -1,0 +1,20 @@
+{
+  "source_text_id": "epic_st_25-02-04-p-047-org-es",
+  "event_id": "epic_25-02-04-p",
+  "specific_topic": "Economic and financial guidelines",
+  "candidates": [
+    "estrategia de lisboa"
+  ],
+  "detail": [
+    {
+      "original": "estrategia de lisboa",
+      "grounded": "estrategia de lisboa",
+      "how": "as-is"
+    },
+    {
+      "original": "comunidad euroasiática",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

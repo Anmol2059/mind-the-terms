@@ -1,0 +1,67 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-006-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    {
+      "term": "diputados",
+      "score": 0.046451914098972924
+    },
+    {
+      "term": "puedo",
+      "score": 0.029418126757516764
+    },
+    {
+      "term": "señores",
+      "score": 0.028612012987012988
+    },
+    {
+      "term": "rogar",
+      "score": 0.02761904761904762
+    },
+    {
+      "term": "utilizando",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "president",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "visto",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "commission",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "sienten",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "interrumpan",
+      "score": 0.015151515151515152
+    },
+    {
+      "term": "favor",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "ruego",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "están",
+      "score": 0.0136986301369863
+    },
+    {
+      "term": "expresión",
+      "score": 0.013513513513513514
+    },
+    {
+      "term": "disturben",
+      "score": 0.013157894736842105
+    }
+  ]
+}

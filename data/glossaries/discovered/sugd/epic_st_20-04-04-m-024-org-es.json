@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-024-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "word": "refug",
+      "score": 0.7208724416078626,
+      "entropy": 0.6240916550159454,
+      "disagreement": 1.0
+    },
+    {
+      "word": "inapropi",
+      "score": 0.7070218521258274,
+      "entropy": 0.584956867445726,
+      "disagreement": 1.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.5415357625614488,
+      "entropy": 0.11737655475735664,
+      "disagreement": 1.0
+    },
+    {
+      "word": "hundimiento",
+      "score": 0.4891691979238568,
+      "entropy": 0.25196464406326413,
+      "disagreement": 0.8
+    },
+    {
+      "word": "navegaba",
+      "score": 0.47017196438406406,
+      "entropy": 0.19828803340593973,
+      "disagreement": 0.8
+    },
+    {
+      "word": "barco",
+      "score": 0.42787040218510264,
+      "entropy": 0.9264139831066132,
+      "disagreement": 0.2
+    },
+    {
+      "word": "trabajo",
+      "score": 0.4173550069393001,
+      "entropy": 0.049053922295570374,
+      "disagreement": 0.8
+    },
+    {
+      "word": "sociedad",
+      "score": 0.40177874663607366,
+      "entropy": 0.005043258424848318,
+      "disagreement": 0.8
+    },
+    {
+      "word": "hacen",
+      "score": 0.32705655666820416,
+      "entropy": 0.924114465713501,
+      "disagreement": 0.0
+    },
+    {
+      "word": "buque",
+      "score": 0.3169896119545854,
+      "entropy": 0.6131207346916199,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ello",
+      "score": 0.3009186393257255,
+      "entropy": 0.002613028511404991,
+      "disagreement": 0.6
+    },
+    {
+      "word": "pan",
+      "score": 0.30024386766306727,
+      "entropy": 0.0007064637611620128,
+      "disagreement": 0.6
+    },
+    {
+      "word": "sicilia",
+      "score": 0.29334476603944826,
+      "entropy": 0.26376269579244155,
+      "disagreement": 0.4
+    },
+    {
+      "word": "clasificación",
+      "score": 0.2796354198611184,
+      "entropy": 0.22502699063625187,
+      "disagreement": 0.4
+    },
+    {
+      "word": "abs",
+      "score": 0.25602277363311005,
+      "entropy": 0.15830954909324646,
+      "disagreement": 0.4
+    },
+    {
+      "word": "adecuadamente",
+      "score": 0.2546486344836667,
+      "entropy": 0.15442692418582737,
+      "disagreement": 0.4
+    },
+    {
+      "word": "instando",
+      "score": 0.23211559503521792,
+      "entropy": 0.3733095247298479,
+      "disagreement": 0.2
+    },
+    {
+      "word": "navegabilidad",
+      "score": 0.21504814046939205,
+      "entropy": 0.325085497177497,
+      "disagreement": 0.2
+    },
+    {
+      "word": "entonces",
+      "score": 0.2082565080231607,
+      "entropy": 0.023346148431301117,
+      "disagreement": 0.4
+    },
+    {
+      "word": "después",
+      "score": 0.201351047247578,
+      "entropy": 0.0038347954396158457,
+      "disagreement": 0.4
+    }
+  ]
+}

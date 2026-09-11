@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-m-039-org-es",
+  "event_id": "epic_21-07-04-m",
+  "specific_topic": "Work programme of the Netherlands presidency",
+  "candidates": [
+    {
+      "word": "valken",
+      "score": 0.8,
+      "entropy": 2.6559728384017944,
+      "disagreement": 0.6
+    },
+    {
+      "word": "neerland",
+      "score": 0.5632736920149918,
+      "entropy": 0.336145156994462,
+      "disagreement": 1.0
+    },
+    {
+      "word": "end",
+      "score": 0.5024447002522717,
+      "entropy": 0.01303025335073471,
+      "disagreement": 1.0
+    },
+    {
+      "word": "consejo",
+      "score": 0.28741535004887964,
+      "entropy": 0.9955678880214691,
+      "disagreement": 0.2
+    },
+    {
+      "word": "orden",
+      "score": 0.1963518720281183,
+      "entropy": 1.0430374145507812,
+      "disagreement": 0.0
+    },
+    {
+      "word": "presidencia",
+      "score": 0.11445220902303342,
+      "entropy": 0.6079981190850958,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.039910264928063516,
+      "entropy": 0.212041974067688,
+      "disagreement": 0.0
+    },
+    {
+      "word": "vamos",
+      "score": 0.03522868885757051,
+      "entropy": 0.18717411160469055,
+      "disagreement": 0.0
+    },
+    {
+      "word": "diputados",
+      "score": 0.03132271305278003,
+      "entropy": 0.16642612681607716,
+      "disagreement": 0.0
+    },
+    {
+      "word": "actividad",
+      "score": 0.009549167671831152,
+      "entropy": 0.05076816810469609,
+      "disagreement": 0.0
+    },
+    {
+      "word": "debate",
+      "score": 0.006386018345590068,
+      "entropy": 0.03396597132086754,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tomen",
+      "score": 0.003728450561635511,
+      "entropy": 0.019849351374432445,
+      "disagreement": 0.0
+    },
+    {
+      "word": "asiento",
+      "score": 0.0034995297495681046,
+      "entropy": 0.018633356764136504,
+      "disagreement": 0.0
+    },
+    {
+      "word": "declaración",
+      "score": 0.003480489626420537,
+      "entropy": 0.018532218353357166,
+      "disagreement": 0.0
+    },
+    {
+      "word": "programa",
+      "score": 0.0006699835275260917,
+      "entropy": 0.003603211953304708,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señoras",
+      "score": 0.0006188288081534566,
+      "entropy": 0.0033314854008494876,
+      "disagreement": 0.0
+    },
+    {
+      "word": "día",
+      "score": 0.00042661023998963023,
+      "entropy": 0.002310447860509157,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ruego",
+      "score": 0.00030988889160970764,
+      "entropy": 0.0016904407530091703,
+      "disagreement": 0.0
+    },
+    {
+      "word": "empezar",
+      "score": 0.00019294044834141755,
+      "entropy": 0.0010692273499444127,
+      "disagreement": 0.0
+    },
+    {
+      "word": "consejo",
+      "score": 0.00017509580233354547,
+      "entropy": 0.0009744391427375376,
+      "disagreement": 0.0
+    }
+  ]
+}

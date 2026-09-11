@@ -1,0 +1,26 @@
+main_prompt.md
+WRITING.md
+HANDOFF_PROMPT.md
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+data/raw/
+data/processed/
+datasets/
+thesis_overleaf/
+
+# Model weights and HF dataset/model caches — multi-GB, never committed.
+models/
+
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Slide decks aren't part of the code repo.
+*.pptx
+.claude/

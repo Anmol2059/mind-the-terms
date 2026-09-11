@@ -1,0 +1,31 @@
+{
+ "model": "openai/whisper-small",
+ "glossary": "sugd",
+ "n_sessions": 126,
+ "note": "grounded TermAcc vs interpreter reference; dynamic policy excluded (needs per-model COMET-Kiwi-delta ranking)",
+ "arms": {
+  "baseline": {
+   "term_acc": 0.8016877637130801,
+   "hits": 190,
+   "total": 237
+  },
+  "prompt": {
+   "term_acc": 0.7468354430379747,
+   "delta": -0.05485232067510548,
+   "p": 0.041,
+   "ci": [
+    -0.11250000000000004,
+    -0.004166666666666652
+   ]
+  },
+  "logit": {
+   "term_acc": 0.7932489451476793,
+   "delta": -0.008438818565400852,
+   "p": 0.629,
+   "ci": [
+    -0.03389830508474578,
+    0.013452914798206317
+   ]
+  }
+ }
+}

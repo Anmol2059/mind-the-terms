@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-112-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Debates on cases of breaches of human rights, democracy and the rule of law (Rule 50), Elections in Iran",
+  "candidates": [
+    {
+      "word": "gall",
+      "score": 0.6006133873403263,
+      "entropy": 0.3801405131816864,
+      "disagreement": 1.0
+    },
+    {
+      "word": "minutos",
+      "score": 0.3065621907746842,
+      "entropy": 0.4026154146704357,
+      "disagreement": 0.4
+    },
+    {
+      "word": "día",
+      "score": 0.2003072508087141,
+      "entropy": 0.0011784980233642273,
+      "disagreement": 0.4
+    },
+    {
+      "word": "palabra",
+      "score": 0.20005312839852188,
+      "entropy": 0.00021840979752596468,
+      "disagreement": 0.4
+    },
+    {
+      "word": "lugar",
+      "score": 0.2000170241352272,
+      "entropy": 8.20059358375147e-05,
+      "disagreement": 0.4
+    },
+    {
+      "word": "tiene",
+      "score": 0.18446042013497518,
+      "entropy": 0.6969191431999207,
+      "disagreement": 0.0
+    },
+    {
+      "word": "orden",
+      "score": 0.17781041670816594,
+      "entropy": 0.6717950701713562,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.15478850784064146,
+      "entropy": 0.5848170518875122,
+      "disagreement": 0.0
+    },
+    {
+      "word": "dar",
+      "score": 0.0008402047486374784,
+      "entropy": 0.0031920268665999174,
+      "disagreement": 0.0
+    },
+    {
+      "word": "irán",
+      "score": 0.00044754405134568586,
+      "entropy": 0.0017085334905762768,
+      "disagreement": 0.0
+    },
+    {
+      "word": "resolución",
+      "score": 0.0003837522100989527,
+      "entropy": 0.001467524460167624,
+      "disagreement": 0.0
+    },
+    {
+      "word": "elecciones",
+      "score": 0.00032014212828988277,
+      "entropy": 0.0012272021267563105,
+      "disagreement": 0.0
+    },
+    {
+      "word": "debate",
+      "score": 0.0002487542748175979,
+      "entropy": 0.0009574949508532882,
+      "disagreement": 0.0
+    },
+    {
+      "word": "durante",
+      "score": 0.00020132102641983926,
+      "entropy": 0.0007782895700074732,
+      "disagreement": 0.0
+    },
+    {
+      "word": "siete",
+      "score": 0.00018822746392771218,
+      "entropy": 0.0007288213819265366,
+      "disagreement": 0.0
+    },
+    {
+      "word": "procedemos",
+      "score": 0.00015224476400363274,
+      "entropy": 0.0005928767932346091,
+      "disagreement": 0.0
+    },
+    {
+      "word": "resolución",
+      "score": 0.00014620445908724162,
+      "entropy": 0.0005700561941921478,
+      "disagreement": 0.0
+    },
+    {
+      "word": "propuestas",
+      "score": 7.397618918674828e-05,
+      "entropy": 0.00029717387951677665,
+      "disagreement": 0.0
+    },
+    {
+      "word": "consecutivamente",
+      "score": 6.346516175523544e-05,
+      "entropy": 0.00025746264873305336,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sobre",
+      "score": 4.783464324454194e-05,
+      "entropy": 0.0001984097034437582,
+      "disagreement": 0.0
+    }
+  ]
+}

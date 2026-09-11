@@ -1,0 +1,37 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-046-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Statement by the President-designate of the European Commission (continuation)",
+  "candidates": [
+    "diputados",
+    "acta",
+    "sentado"
+  ],
+  "detail": [
+    {
+      "original": "president",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "diputados",
+      "grounded": "diputados",
+      "how": "as-is"
+    },
+    {
+      "original": "session",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "acta",
+      "grounded": "acta",
+      "how": "as-is"
+    },
+    {
+      "original": "sitting",
+      "grounded": "sentado",
+      "how": "translated"
+    }
+  ]
+}

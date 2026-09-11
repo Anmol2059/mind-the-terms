@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-041-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "word": "amer",
+      "score": 0.6861733955974978,
+      "entropy": 0.5658467411994934,
+      "disagreement": 1.0
+    },
+    {
+      "word": "vas",
+      "score": 0.6817774178846635,
+      "entropy": 0.5524860620498657,
+      "disagreement": 1.0
+    },
+    {
+      "word": "reconoc",
+      "score": 0.6692328344321794,
+      "entropy": 0.5143593549728394,
+      "disagreement": 1.0
+    },
+    {
+      "word": "atentado",
+      "score": 0.4552576297244869,
+      "entropy": 0.47188456589356065,
+      "disagreement": 0.6
+    },
+    {
+      "word": "recuperación",
+      "score": 0.36121759806534565,
+      "entropy": 1.09785795211792,
+      "disagreement": 0.0
+    },
+    {
+      "word": "recalcitrantes",
+      "score": 0.34700438395258437,
+      "entropy": 0.1428708678846912,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europeo",
+      "score": 0.3007582120041219,
+      "entropy": 0.002315044888140013,
+      "disagreement": 0.6
+    },
+    {
+      "word": "habida",
+      "score": 0.3007466637491458,
+      "entropy": 0.002279946318594739,
+      "disagreement": 0.6
+    },
+    {
+      "word": "lisboa",
+      "score": 0.23547154931600478,
+      "entropy": 0.10781916532141622,
+      "disagreement": 0.4
+    },
+    {
+      "word": "europa",
+      "score": 0.21683788716602193,
+      "entropy": 0.6590452194213867,
+      "disagreement": 0.0
+    },
+    {
+      "word": "españoles",
+      "score": 0.2143938371105914,
+      "entropy": 0.04375775091466494,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gracias",
+      "score": 0.21106598217071904,
+      "entropy": 0.3375730514526367,
+      "disagreement": 0.2
+    },
+    {
+      "word": "único",
+      "score": 0.21076739840795833,
+      "entropy": 0.032735928893089294,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ciudadanos",
+      "score": 0.20946428363757746,
+      "entropy": 0.028775376888612907,
+      "disagreement": 0.4
+    },
+    {
+      "word": "saben",
+      "score": 0.2071525712310999,
+      "entropy": 0.021749397739768028,
+      "disagreement": 0.4
+    },
+    {
+      "word": "monetaria",
+      "score": 0.2056934336111937,
+      "entropy": 0.017314646053515997,
+      "disagreement": 0.4
+    },
+    {
+      "word": "país",
+      "score": 0.20373348711302047,
+      "entropy": 0.011357787756423932,
+      "disagreement": 0.4
+    },
+    {
+      "word": "incluidos",
+      "score": 0.202000202248318,
+      "entropy": 0.006089821341447532,
+      "disagreement": 0.4
+    },
+    {
+      "word": "político",
+      "score": 0.2014773216311006,
+      "entropy": 0.004500632174313068,
+      "disagreement": 0.4
+    },
+    {
+      "word": "bien",
+      "score": 0.20003772043590803,
+      "entropy": 0.0001252574729733169,
+      "disagreement": 0.4
+    }
+  ]
+}

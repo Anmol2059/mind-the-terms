@@ -1,0 +1,85 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-086-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Approval of the Minutes of the previous sitting",
+  "candidates": [
+    {
+      "word": "alguna",
+      "score": 0.04874614469073763,
+      "entropy": 0.047101765871047974,
+      "disagreement": 0.0
+    },
+    {
+      "word": "observación",
+      "score": 0.03436748056050536,
+      "entropy": 0.03321253519970924,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sido",
+      "score": 0.02006347154259843,
+      "entropy": 0.01939541846513748,
+      "disagreement": 0.0
+    },
+    {
+      "word": "debo",
+      "score": 0.008263913258759498,
+      "entropy": 0.007997503795195371,
+      "disagreement": 0.0
+    },
+    {
+      "word": "distribuida",
+      "score": 0.002766984558065508,
+      "entropy": 0.00268768432821768,
+      "disagreement": 0.0
+    },
+    {
+      "word": "preguntarle",
+      "score": 0.002585095763423742,
+      "entropy": 0.0025119868223555386,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tiene",
+      "score": 0.0017775723133226019,
+      "entropy": 0.001731950556859374,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.0005416038371563114,
+      "entropy": 0.0005380530492402613,
+      "disagreement": 0.0
+    },
+    {
+      "word": "acta",
+      "score": 0.0004795760114769358,
+      "entropy": 0.00047813658056838904,
+      "disagreement": 0.0
+    },
+    {
+      "word": "rubic",
+      "score": 0.00011594740768838998,
+      "entropy": 0.00012688548304140568,
+      "disagreement": 0.0
+    },
+    {
+      "word": "hay",
+      "score": 0.00011421168301555307,
+      "entropy": 0.0001252088404726237,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sesión",
+      "score": 8.74160096839291e-05,
+      "entropy": 9.932526154443622e-05,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ayer",
+      "score": 7.90934894785191e-05,
+      "entropy": 9.12860305106733e-05,
+      "disagreement": 0.0
+    }
+  ]
+}

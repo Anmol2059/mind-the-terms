@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_31-03-04-m-027-org-es",
+ "rows": [
+  {
+   "term": "nuestra",
+   "D": 0.9927296249387539,
+   "R": 1.0,
+   "C": 0.25686713334887545,
+   "U": 0.254999612948522,
+   "debug": {
+    "p_biased": 0.7637223231491379,
+    "p_unbiased": 0.5068551898002625,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "juntos",
+   "D": 0.4524559762920197,
+   "R": 1.0,
+   "C": 0.011894809114419758,
+   "U": 0.005381877470672006,
+   "debug": {
+    "p_biased": 0.8675107696154092,
+    "p_unbiased": 0.8556159605009894,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Fondo",
+   "D": 0.48839359805744803,
+   "R": 1.0,
+   "C": 0.004638010338343657,
+   "U": 0.0022651745569713003,
+   "debug": {
+    "p_biased": 0.7619089574978136,
+    "p_unbiased": 0.75727094715947,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "prevé",
+   "D": 0.35188599432214457,
+   "R": 1.0,
+   "C": 2.077812274881019e-05,
+   "U": 7.311530383612645e-06,
+   "debug": {
+    "p_biased": 0.9995530648910625,
+    "p_unbiased": 0.9995322867683137,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Orzondo",
+   "D": 0.9810214278665458,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.35921200673168013,
+    "p_unbiased": 0.8147323850220989,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "material",
+   "D": 0.9740601985131188,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "eurodiputados",
+   "D": 0.966618003123411,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8181902200026836,
+    "p_unbiased": 0.8578510379156657,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "moral",
+   "D": 0.7341560024390987,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "nuestro",
+   "D": 0.6903385522249839,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "menoscabo",
+   "D": 0.48514874654564594,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "necesidades",
+   "D": 0.4185279049217193,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "colegas",
+   "D": 0.3946682319288442,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9997439503070237,
+    "p_unbiased": 0.9999388258990178,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "europeas",
+   "D": 0.3615969807817154,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "usted",
+   "D": 0.35081108251690074,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "personalmente",
+   "D": 0.34211322717322173,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9999045300210725,
+    "p_unbiased": 0.9999625278737027,
+    "chunk": 0
+   }
+  }
+ ]
+}

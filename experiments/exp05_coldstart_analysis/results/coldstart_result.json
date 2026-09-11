@@ -1,0 +1,22 @@
+{
+  "sugd": {
+    "singleton_hits": 301,
+    "singleton_total": 371,
+    "singleton_term_acc": 0.8113207547169812,
+    "n_singleton_terms": 371,
+    "recurring_hits": 1073,
+    "recurring_total": 1241,
+    "recurring_term_acc": 0.8646253021756648,
+    "n_recurring_terms": 231
+  },
+  "fused": {
+    "singleton_hits": 368,
+    "singleton_total": 477,
+    "singleton_term_acc": 0.7714884696016772,
+    "n_singleton_terms": 477,
+    "recurring_hits": 1706,
+    "recurring_total": 2064,
+    "recurring_term_acc": 0.8265503875968992,
+    "n_recurring_terms": 479
+  }
+}

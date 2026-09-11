@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-008-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Political Dialogue and Cooperation Agreements with Central America and the Andean Community",
+  "candidates": [
+    {
+      "word": "solid",
+      "score": 0.9505710252934808,
+      "entropy": 1.7878919839859009,
+      "disagreement": 1.0
+    },
+    {
+      "word": "cará",
+      "score": 0.6502813076570367,
+      "entropy": 0.596326220780611,
+      "disagreement": 1.0
+    },
+    {
+      "word": "lat",
+      "score": 0.6341727428431592,
+      "entropy": 0.5324065685272217,
+      "disagreement": 1.0
+    },
+    {
+      "word": "recordar",
+      "score": 0.569355932396989,
+      "entropy": 1.4656261238269508,
+      "disagreement": 0.4
+    },
+    {
+      "word": "parlamento",
+      "score": 0.5618913259267353,
+      "entropy": 1.4360061635573704,
+      "disagreement": 0.4
+    },
+    {
+      "word": "latinoam",
+      "score": 0.526597825323738,
+      "entropy": 0.10554350540041924,
+      "disagreement": 1.0
+    },
+    {
+      "word": "subsigu",
+      "score": 0.5117347244361499,
+      "entropy": 0.046565921045839787,
+      "disagreement": 1.0
+    },
+    {
+      "word": "iniciat",
+      "score": 0.5026153093860007,
+      "entropy": 0.010379591258242726,
+      "disagreement": 1.0
+    },
+    {
+      "word": "deleg",
+      "score": 0.5022727172956036,
+      "entropy": 0.009020167402923107,
+      "disagreement": 1.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.5008069696444812,
+      "entropy": 0.0032040018268162385,
+      "disagreement": 1.0
+    },
+    {
+      "word": "propos",
+      "score": 0.5001295247002,
+      "entropy": 0.0005158638232387602,
+      "disagreement": 1.0
+    },
+    {
+      "word": "comunic",
+      "score": 0.5001275770583856,
+      "entropy": 0.0005081354756839573,
+      "disagreement": 1.0
+    },
+    {
+      "word": "cumbre",
+      "score": 0.47196204093458194,
+      "entropy": 0.28555115475319326,
+      "disagreement": 0.8
+    },
+    {
+      "word": "lamí",
+      "score": 0.45289031318284023,
+      "entropy": 0.20987351246488592,
+      "disagreement": 0.8
+    },
+    {
+      "word": "frecuente",
+      "score": 0.44980068389595834,
+      "entropy": 0.19761369714979082,
+      "disagreement": 0.8
+    },
+    {
+      "word": "defensa",
+      "score": 0.4051451630251019,
+      "entropy": 0.02041818667203188,
+      "disagreement": 0.8
+    },
+    {
+      "word": "biregional",
+      "score": 0.40381028934713575,
+      "entropy": 0.015121336065931246,
+      "disagreement": 0.8
+    },
+    {
+      "word": "previo",
+      "score": 0.40236231343493356,
+      "entropy": 0.009375689706454674,
+      "disagreement": 0.8
+    },
+    {
+      "word": "obiol",
+      "score": 0.4013220908095702,
+      "entropy": 0.005248030337194602,
+      "disagreement": 0.8
+    },
+    {
+      "word": "obiol",
+      "score": 0.4003411678034822,
+      "entropy": 0.0013556750491261482,
+      "disagreement": 0.8
+    }
+  ]
+}

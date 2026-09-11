@@ -1,0 +1,85 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-007-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "seguimos",
+      "score": 0.6877046191984619,
+      "entropy": 0.7651404938660562,
+      "disagreement": 0.8
+    },
+    {
+      "word": "votar",
+      "score": 0.37338407584495253,
+      "entropy": 0.195217119360071,
+      "disagreement": 0.6
+    },
+    {
+      "word": "acudiendo",
+      "score": 0.052871897773753215,
+      "entropy": 0.14067092625191435,
+      "disagreement": 0.0
+    },
+    {
+      "word": "diputados",
+      "score": 0.05246275271008178,
+      "entropy": 0.13958292352617718,
+      "disagreement": 0.0
+    },
+    {
+      "word": "votar",
+      "score": 0.02814927015190117,
+      "entropy": 0.07492826276090152,
+      "disagreement": 0.0
+    },
+    {
+      "word": "compañero",
+      "score": 0.010834519172782248,
+      "entropy": 0.02888470038305968,
+      "disagreement": 0.0
+    },
+    {
+      "word": "trance",
+      "score": 0.0071507151281442385,
+      "entropy": 0.019088691100478172,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señoras",
+      "score": 0.0017385625962201392,
+      "entropy": 0.004696639894973487,
+      "disagreement": 0.0
+    },
+    {
+      "word": "queda",
+      "score": 0.0013688632609502524,
+      "entropy": 0.0037135316524654627,
+      "disagreement": 0.0
+    },
+    {
+      "word": "todavía",
+      "score": 0.00042554370191558405,
+      "entropy": 0.0012050466611981392,
+      "disagreement": 0.0
+    },
+    {
+      "word": "está",
+      "score": 0.000278672734748421,
+      "entropy": 0.0008144858875311911,
+      "disagreement": 0.0
+    },
+    {
+      "word": "alguien",
+      "score": 1.9657768817288585e-05,
+      "entropy": 0.0001257106487173587,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señores",
+      "score": 1.0905029490200323e-06,
+      "entropy": 7.633638597326353e-05,
+      "disagreement": 0.0
+    }
+  ]
+}

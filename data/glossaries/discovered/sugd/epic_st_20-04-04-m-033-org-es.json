@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-033-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "word": "vej",
+      "score": 0.624612116225798,
+      "entropy": 0.8810715675354004,
+      "disagreement": 1.0
+    },
+    {
+      "word": "refug",
+      "score": 0.5323040039422642,
+      "entropy": 0.22840787607128732,
+      "disagreement": 1.0
+    },
+    {
+      "word": "marít",
+      "score": 0.5126465709056935,
+      "entropy": 0.08942016965011135,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5047559625542081,
+      "entropy": 0.03362969309091568,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señor",
+      "score": 0.5,
+      "entropy": 3.535248279571533,
+      "disagreement": 0.0
+    },
+    {
+      "word": "bermer",
+      "score": 0.4071115172457788,
+      "entropy": 0.05028462170351607,
+      "disagreement": 0.8
+    },
+    {
+      "word": "altamar",
+      "score": 0.40031564258438973,
+      "entropy": 0.002234450017567724,
+      "disagreement": 0.8
+    },
+    {
+      "word": "cámara",
+      "score": 0.20662013523100922,
+      "entropy": 0.046810309514209315,
+      "disagreement": 0.4
+    },
+    {
+      "word": "repetir",
+      "score": 0.20221174117545263,
+      "entropy": 0.01564079833527406,
+      "disagreement": 0.4
+    },
+    {
+      "word": "prestige",
+      "score": 0.20101591986921918,
+      "entropy": 0.007185754366219044,
+      "disagreement": 0.4
+    },
+    {
+      "word": "dejar",
+      "score": 0.20001396800526633,
+      "entropy": 0.0001014625740936026,
+      "disagreement": 0.4
+    },
+    {
+      "word": "transmitiera",
+      "score": 0.159337502169182,
+      "entropy": 1.1265971017128322,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.13117653786860947,
+      "entropy": 0.22043613716959953,
+      "disagreement": 0.2
+    },
+    {
+      "word": "seguimiento",
+      "score": 0.12995570607975854,
+      "entropy": 0.918853372335434,
+      "disagreement": 0.0
+    },
+    {
+      "word": "investigación",
+      "score": 0.1257738624066595,
+      "entropy": 0.889285683631897,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ninguneados",
+      "score": 0.12459311043433324,
+      "entropy": 0.17388807172392262,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ester",
+      "score": 0.12174879279430559,
+      "entropy": 0.15377734900721407,
+      "disagreement": 0.2
+    },
+    {
+      "word": "pide",
+      "score": 0.12101979165467171,
+      "entropy": 0.8556720684282482,
+      "disagreement": 0.0
+    },
+    {
+      "word": "hundirse",
+      "score": 0.11696234372056116,
+      "entropy": 0.11993480316596106,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ester",
+      "score": 0.10516033975235517,
+      "entropy": 0.036488838493824005,
+      "disagreement": 0.2
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-040-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    {
+      "term": "animales",
+      "score": 0.12187664179002206
+    },
+    {
+      "term": "destinados",
+      "score": 0.10312501728772389
+    },
+    {
+      "term": "animales destinados",
+      "score": 0.09844152262471574
+    },
+    {
+      "term": "cerdos",
+      "score": 0.09844152262471574
+    },
+    {
+      "term": "matadero",
+      "score": 0.09844152262471574
+    },
+    {
+      "term": "bienestar",
+      "score": 0.09571165420590155
+    },
+    {
+      "term": "viaje",
+      "score": 0.09069267902370716
+    },
+    {
+      "term": "proyecto informe",
+      "score": 0.08519478699387507
+    },
+    {
+      "term": "podrán",
+      "score": 0.080930290628762
+    },
+    {
+      "term": "destinados engorde",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "destinados matadero",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "engorde",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "parada prolongada",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "podrán viajar",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "viajar",
+      "score": 0.07942200061539093
+    },
+    {
+      "term": "parada",
+      "score": 0.07317028238878401
+    },
+    {
+      "term": "prolongada",
+      "score": 0.07317028238878401
+    },
+    {
+      "term": "animal",
+      "score": 0.06873461771665869
+    },
+    {
+      "term": "bienestar animal",
+      "score": 0.06873461771665869
+    },
+    {
+      "term": "nueve horas",
+      "score": 0.06529404890073805
+    }
+  ]
+}

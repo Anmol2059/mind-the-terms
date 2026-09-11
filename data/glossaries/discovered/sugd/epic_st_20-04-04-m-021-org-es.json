@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-021-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "word": "pregunt",
+      "score": 0.9668093408862568,
+      "entropy": 0.7728304266929626,
+      "disagreement": 1.0
+    },
+    {
+      "word": "españ",
+      "score": 0.5911433191776215,
+      "entropy": 0.15089574456214905,
+      "disagreement": 1.0
+    },
+    {
+      "word": "miemb",
+      "score": 0.5855143178976921,
+      "entropy": 0.14157663950754795,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nos",
+      "score": 0.569719705703255,
+      "entropy": 0.7776486873626709,
+      "disagreement": 0.2
+    },
+    {
+      "word": "versión",
+      "score": 0.5611327872044829,
+      "entropy": 0.5978773832321167,
+      "disagreement": 0.4
+    },
+    {
+      "word": "inocuo",
+      "score": 0.510757314377604,
+      "entropy": 0.5144781619310379,
+      "disagreement": 0.4
+    },
+    {
+      "word": "favor",
+      "score": 0.47283189192137015,
+      "entropy": 0.2861354351043701,
+      "disagreement": 0.6
+    },
+    {
+      "word": "audiciones",
+      "score": 0.4703566829480251,
+      "entropy": 0.11648238469206262,
+      "disagreement": 0.8
+    },
+    {
+      "word": "nada",
+      "score": 0.43369186488310596,
+      "entropy": 0.22133708000183105,
+      "disagreement": 0.6
+    },
+    {
+      "word": "especialmente",
+      "score": 0.4201879153674425,
+      "entropy": 0.6956462264060974,
+      "disagreement": 0.0
+    },
+    {
+      "word": "original",
+      "score": 0.41126941872505735,
+      "entropy": 0.01866033859550953,
+      "disagreement": 0.8
+    },
+    {
+      "word": "contra",
+      "score": 0.40067130632669506,
+      "entropy": 0.0011146110482513905,
+      "disagreement": 0.8
+    },
+    {
+      "word": "tanto",
+      "score": 0.39651314148467,
+      "entropy": 0.656451404094696,
+      "disagreement": 0.0
+    },
+    {
+      "word": "popular",
+      "score": 0.368283555654765,
+      "entropy": 0.4441606402397156,
+      "disagreement": 0.2
+    },
+    {
+      "word": "tenemos",
+      "score": 0.36385878611048017,
+      "entropy": 0.2712799906730652,
+      "disagreement": 0.4
+    },
+    {
+      "word": "sobre",
+      "score": 0.3579675940022809,
+      "entropy": 0.5926372408866882,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cinco",
+      "score": 0.3574866183637439,
+      "entropy": 0.2607305347919464,
+      "disagreement": 0.4
+    },
+    {
+      "word": "superflua",
+      "score": 0.3546800078466552,
+      "entropy": 0.25608404477437335,
+      "disagreement": 0.4
+    },
+    {
+      "word": "casa",
+      "score": 0.31982331712610995,
+      "entropy": 0.032821763306856155,
+      "disagreement": 0.6
+    },
+    {
+      "word": "presidente",
+      "score": 0.3022264833652052,
+      "entropy": 0.003689287705734993,
+      "disagreement": 0.6
+    }
+  ]
+}

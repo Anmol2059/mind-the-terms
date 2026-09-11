@@ -1,0 +1,38 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-030-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Statement by the President-designate of the European Commission",
+  "candidates": [
+    "catalan",
+    "el reglamento",
+    "artículo",
+    "Inglés"
+  ],
+  "detail": [
+    {
+      "original": "catalan",
+      "grounded": "catalan",
+      "how": "as-is"
+    },
+    {
+      "original": "regulation",
+      "grounded": "el reglamento",
+      "how": "translated"
+    },
+    {
+      "original": "article",
+      "grounded": "artículo",
+      "how": "translated"
+    },
+    {
+      "original": "english",
+      "grounded": "Inglés",
+      "how": "translated"
+    },
+    {
+      "original": "spanish",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

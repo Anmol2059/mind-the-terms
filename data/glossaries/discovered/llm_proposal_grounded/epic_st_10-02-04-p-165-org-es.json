@@ -1,0 +1,110 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-165-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Recovery of the Northern hake stock",
+  "candidates": [
+    "norte",
+    "merluza",
+    "biomasa",
+    "recuperación",
+    "población",
+    "limite biológico",
+    "seguridad",
+    "industria pesquera",
+    "gestión",
+    "medidas",
+    "participación",
+    "científicos",
+    "dictámenes",
+    "informaciones científicas",
+    "evaluaciones científicas",
+    "ciem"
+  ],
+  "detail": [
+    {
+      "original": "norte",
+      "grounded": "norte",
+      "how": "as-is"
+    },
+    {
+      "original": "merluza",
+      "grounded": "merluza",
+      "how": "as-is"
+    },
+    {
+      "original": "biomasa",
+      "grounded": "biomasa",
+      "how": "as-is"
+    },
+    {
+      "original": "sustentable",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "recuperación",
+      "grounded": "recuperación",
+      "how": "as-is"
+    },
+    {
+      "original": "población",
+      "grounded": "población",
+      "how": "as-is"
+    },
+    {
+      "original": "limite biológico",
+      "grounded": "limite biológico",
+      "how": "as-is"
+    },
+    {
+      "original": "seguridad",
+      "grounded": "seguridad",
+      "how": "as-is"
+    },
+    {
+      "original": "industria pesquera",
+      "grounded": "industria pesquera",
+      "how": "as-is"
+    },
+    {
+      "original": "gestión",
+      "grounded": "gestión",
+      "how": "as-is"
+    },
+    {
+      "original": "medidas",
+      "grounded": "medidas",
+      "how": "as-is"
+    },
+    {
+      "original": "participación",
+      "grounded": "participación",
+      "how": "as-is"
+    },
+    {
+      "original": "científicos",
+      "grounded": "científicos",
+      "how": "as-is"
+    },
+    {
+      "original": "dictámenes",
+      "grounded": "dictámenes",
+      "how": "as-is"
+    },
+    {
+      "original": "informaciones científicas",
+      "grounded": "informaciones científicas",
+      "how": "as-is"
+    },
+    {
+      "original": "evaluaciones científicas",
+      "grounded": "evaluaciones científicas",
+      "how": "as-is"
+    },
+    {
+      "original": "ciem",
+      "grounded": "ciem",
+      "how": "as-is"
+    }
+  ]
+}

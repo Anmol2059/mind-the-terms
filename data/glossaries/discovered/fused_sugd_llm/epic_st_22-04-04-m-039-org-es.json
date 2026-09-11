@@ -1,0 +1,99 @@
+{
+  "source_text_id": "epic_st_22-04-04-m-039-org-es",
+  "event_id": "epic_22-04-04-m",
+  "specific_topic": "Economy/employment",
+  "candidates": [
+    {
+      "term": "empleo",
+      "score": 0.03131881575727918
+    },
+    {
+      "term": "gracias",
+      "score": 0.030090497737556562
+    },
+    {
+      "term": "específic",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "impresc",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "estrategia de empleo",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "emple",
+      "score": 0.015873015873015872
+    },
+    {
+      "term": "cohesion social",
+      "score": 0.015873015873015872
+    },
+    {
+      "term": "president",
+      "score": 0.015625
+    },
+    {
+      "term": "productividad",
+      "score": 0.015625
+    },
+    {
+      "term": "deslocalización",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "europe",
+      "score": 0.015151515151515152
+    },
+    {
+      "term": "estabilidad",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "instrumento",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "estímulos",
+      "score": 0.014084507042253521
+    },
+    {
+      "term": "parecen",
+      "score": 0.013888888888888888
+    },
+    {
+      "term": "presidenta",
+      "score": 0.0136986301369863
+    },
+    {
+      "term": "señor",
+      "score": 0.013513513513513514
+    },
+    {
+      "term": "señora",
+      "score": 0.013333333333333334
+    },
+    {
+      "term": "tres",
+      "score": 0.013157894736842105
+    },
+    {
+      "term": "comisario",
+      "score": 0.012987012987012988
+    },
+    {
+      "term": "objetivos",
+      "score": 0.01282051282051282
+    },
+    {
+      "term": "caso",
+      "score": 0.012658227848101266
+    },
+    {
+      "term": "escéticos",
+      "score": 0.0125
+    }
+  ]
+}

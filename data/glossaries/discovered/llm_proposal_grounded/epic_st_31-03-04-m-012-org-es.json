@@ -1,0 +1,32 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-012-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    "parlamento",
+    "terrorismo",
+    "blanqueo de dinero"
+  ],
+  "detail": [
+    {
+      "original": "parlamento",
+      "grounded": "parlamento",
+      "how": "as-is"
+    },
+    {
+      "original": "comunidad europea",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "terrorismo",
+      "grounded": "terrorismo",
+      "how": "as-is"
+    },
+    {
+      "original": "blanqueo de dinero",
+      "grounded": "blanqueo de dinero",
+      "how": "as-is"
+    }
+  ]
+}

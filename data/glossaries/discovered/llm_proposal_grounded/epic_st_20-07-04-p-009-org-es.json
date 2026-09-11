@@ -1,0 +1,28 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-009-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [],
+  "detail": [
+    {
+      "original": "voting",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "session",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "recording",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "suspension",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

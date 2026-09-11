@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_21-04-04-m-055-org-es",
+  "event_id": "epic_21-04-04-m",
+  "specific_topic": "Situation in the Middle East",
+  "candidates": [
+    {
+      "term": "bush",
+      "score": 0.100127840602729
+    },
+    {
+      "term": "israel",
+      "score": 0.09770497367873657
+    },
+    {
+      "term": "textual",
+      "score": 0.0955804648115277
+    },
+    {
+      "term": "pide",
+      "score": 0.09405797848441907
+    },
+    {
+      "term": "hoja",
+      "score": 0.0880568299327811
+    },
+    {
+      "term": "hoja ruta",
+      "score": 0.0880568299327811
+    },
+    {
+      "term": "ruta",
+      "score": 0.0880568299327811
+    },
+    {
+      "term": "gaza",
+      "score": 0.08271872603430475
+    },
+    {
+      "term": "ineficaz",
+      "score": 0.0771137171863957
+    },
+    {
+      "term": "powell",
+      "score": 0.0771137171863957
+    },
+    {
+      "term": "presión sobre",
+      "score": 0.0771137171863957
+    },
+    {
+      "term": "punto cuarenta",
+      "score": 0.0771137171863957
+    },
+    {
+      "term": "siendo ineficaz",
+      "score": 0.0771137171863957
+    },
+    {
+      "term": "opinión",
+      "score": 0.07171178551227521
+    },
+    {
+      "term": "ejecuciones",
+      "score": 0.07104369593888034
+    },
+    {
+      "term": "ejecuciones extrajudiciales",
+      "score": 0.07104369593888034
+    },
+    {
+      "term": "fin cita",
+      "score": 0.07104369593888034
+    },
+    {
+      "term": "gobierno israel",
+      "score": 0.07104369593888034
+    },
+    {
+      "term": "parlamento pide",
+      "score": 0.07104369593888034
+    },
+    {
+      "term": "presión",
+      "score": 0.07104369593888034
+    }
+  ]
+}

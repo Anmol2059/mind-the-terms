@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-001-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "ele",
+      "score": 0.8350031372069799,
+      "entropy": 1.2665081024169922,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ses",
+      "score": 0.7806909225579876,
+      "entropy": 1.0611776113510132,
+      "disagreement": 1.0
+    },
+    {
+      "word": "sigu",
+      "score": 0.6841534447313578,
+      "entropy": 0.6962120532989502,
+      "disagreement": 1.0
+    },
+    {
+      "word": "rochberendt",
+      "score": 0.6649310378907791,
+      "entropy": 0.6235406245687045,
+      "disagreement": 1.0
+    },
+    {
+      "word": "jaque",
+      "score": 0.6172445255179464,
+      "entropy": 0.821314811706543,
+      "disagreement": 0.8
+    },
+    {
+      "word": "señora",
+      "score": 0.5957514470107405,
+      "entropy": 1.874226450920105,
+      "disagreement": 0.2
+    },
+    {
+      "word": "tracatel",
+      "score": 0.5386927534454559,
+      "entropy": 0.1462894370779395,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señora",
+      "score": 0.5384808337106336,
+      "entropy": 0.14548826217651367,
+      "disagreement": 1.0
+    },
+    {
+      "word": "tied",
+      "score": 0.5252398030169848,
+      "entropy": 0.09542977437376976,
+      "disagreement": 1.0
+    },
+    {
+      "word": "hann",
+      "score": 0.5234233782715849,
+      "entropy": 0.08856267482042313,
+      "disagreement": 1.0
+    },
+    {
+      "word": "aparte",
+      "score": 0.5204978491870444,
+      "entropy": 0.07750254170969129,
+      "disagreement": 1.0
+    },
+    {
+      "word": "bers",
+      "score": 0.5201905117297181,
+      "entropy": 0.0763406345504336,
+      "disagreement": 1.0
+    },
+    {
+      "word": "regl",
+      "score": 0.5166351850727939,
+      "entropy": 0.06289951503276825,
+      "disagreement": 1.0
+    },
+    {
+      "word": "emil",
+      "score": 0.515214857693307,
+      "entropy": 1.191697359085083,
+      "disagreement": 0.4
+    },
+    {
+      "word": "saryuswolski",
+      "score": 0.5150709456162555,
+      "entropy": 0.4350416414672509,
+      "disagreement": 0.8
+    },
+    {
+      "word": "zingarett",
+      "score": 0.5125038698059478,
+      "entropy": 0.04728083702502772,
+      "disagreement": 1.0
+    },
+    {
+      "word": "hanna",
+      "score": 0.5052179149371627,
+      "entropy": 0.019735860250269372,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señor",
+      "score": 0.5002521834923696,
+      "entropy": 0.0009626232786104083,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señor",
+      "score": 0.48310627639232084,
+      "entropy": 0.6922531723976135,
+      "disagreement": 0.6
+    },
+    {
+      "word": "bersani",
+      "score": 0.4736907426354982,
+      "entropy": 0.2786013737786561,
+      "disagreement": 0.8
+    }
+  ]
+}

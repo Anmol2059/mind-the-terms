@@ -1,0 +1,5 @@
+[13:25:43] exp02 scoring: 3 sessions, conditions=['sugd']
+[13:25:47] === condition: sugd ===
+[13:26:07]   [3/3] epic_st_08-03-04-p-014-org-es termacc=0.000 (0/0)
+[13:29:33]   RESULT [sugd]: TermAcc=0.0000 (0/0) COMET-Kiwi=0.7885 BLEU=16.99 chrF=55.11 vs-baseline-delta=-0.0050 p=0.0754 [226s]
+[13:29:33]   Written: /mnt/thau08a/aguragain/TFM/experiments/exp02_discovery_fusion/results/sugd_2026-08-23_13-25-43.json

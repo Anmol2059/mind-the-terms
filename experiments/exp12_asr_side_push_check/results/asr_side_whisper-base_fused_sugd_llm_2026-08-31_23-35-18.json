@@ -1,0 +1,30 @@
+{
+ "model": "openai/whisper-base",
+ "glossary": "fused_sugd_llm",
+ "n_sessions": 126,
+ "baseline_accuracy_on_candidates": 0.8464088397790055,
+ "baseline_hits": 766,
+ "baseline_total": 905,
+ "arms": {
+  "prompt": {
+   "accuracy": 0.8497237569060774,
+   "delta": 0.0033149171270718814,
+   "p": 0.9178,
+   "ci": [
+    -0.039457459926017235,
+    0.04587155963302747
+   ]
+  },
+  "logit": {
+   "accuracy": 0.8906077348066298,
+   "delta": 0.04419889502762431,
+   "p": 0.0002,
+   "ci": [
+    0.01833872707659112,
+    0.07293868921775903
+   ]
+  }
+ },
+ "headroom_exists": true,
+ "large_v3_reference": 0.957
+}

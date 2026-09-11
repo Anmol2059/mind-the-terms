@@ -1,0 +1,54 @@
+{
+  "source_text_id": "epic_st_12-02-04-m-010-org-es",
+  "event_id": "epic_12-02-04-m",
+  "specific_topic": "Afghanistan",
+  "candidates": [
+    "Afganistán",
+    "los talibanes",
+    "régimen",
+    "reconstrucción económica",
+    "las naciones unidas"
+  ],
+  "detail": [
+    {
+      "original": "afghanistan",
+      "grounded": "Afganistán",
+      "how": "translated"
+    },
+    {
+      "original": "taliban",
+      "grounded": "los talibanes",
+      "how": "translated"
+    },
+    {
+      "original": "regime",
+      "grounded": "régimen",
+      "how": "translated"
+    },
+    {
+      "original": "governance",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "economic reconstruction",
+      "grounded": "reconstrucción económica",
+      "how": "translated"
+    },
+    {
+      "original": "drug trafficking",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "united nations",
+      "grounded": "las naciones unidas",
+      "how": "translated"
+    },
+    {
+      "original": "opium production",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_09-03-04-m-029-org-es",
+  "event_id": "epic_09-03-04-m",
+  "specific_topic": "Intellectual property",
+  "candidates": [
+    {
+      "word": "inten",
+      "score": 0.7001534331064043,
+      "entropy": 0.7036969661712646,
+      "disagreement": 1.0
+    },
+    {
+      "word": "enmiend",
+      "score": 0.6433629588568373,
+      "entropy": 0.5040350770577788,
+      "disagreement": 1.0
+    },
+    {
+      "word": "fortuna",
+      "score": 0.6397981654505543,
+      "entropy": 0.4915021057240665,
+      "disagreement": 1.0
+    },
+    {
+      "word": "com",
+      "score": 0.5019739370100328,
+      "entropy": 0.006944683380424976,
+      "disagreement": 1.0
+    },
+    {
+      "word": "neces",
+      "score": 0.5001009272554889,
+      "entropy": 0.0003596236347220838,
+      "disagreement": 1.0
+    },
+    {
+      "word": "oponente",
+      "score": 0.4928100044310705,
+      "entropy": 0.32630283385515213,
+      "disagreement": 0.8
+    },
+    {
+      "word": "embargo",
+      "score": 0.403237934293482,
+      "entropy": 0.01138859917409718,
+      "disagreement": 0.8
+    },
+    {
+      "word": "suponer",
+      "score": 0.31531188688367334,
+      "entropy": 1.1085668802261353,
+      "disagreement": 0.0
+    },
+    {
+      "word": "derecho",
+      "score": 0.2966901806829302,
+      "entropy": 0.6915209889411926,
+      "disagreement": 0.2
+    },
+    {
+      "word": "desvirtuado",
+      "score": 0.274007205698667,
+      "entropy": 0.2601966362024541,
+      "disagreement": 0.4
+    },
+    {
+      "word": "admerreír",
+      "score": 0.2382560477562113,
+      "entropy": 0.1345040120941121,
+      "disagreement": 0.4
+    },
+    {
+      "word": "crítica",
+      "score": 0.22352455070832977,
+      "entropy": 0.7858642935752869,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señora",
+      "score": 0.21453093450147961,
+      "entropy": 0.754244863986969,
+      "disagreement": 0.0
+    },
+    {
+      "word": "consejo",
+      "score": 0.20107663170818935,
+      "entropy": 0.003789969952777028,
+      "disagreement": 0.4
+    },
+    {
+      "word": "eso",
+      "score": 0.20040759886717335,
+      "entropy": 0.00143780856160447,
+      "disagreement": 0.4
+    },
+    {
+      "word": "diciembre",
+      "score": 0.20034996746200923,
+      "entropy": 0.001235190158089002,
+      "disagreement": 0.4
+    },
+    {
+      "word": "directiva",
+      "score": 0.20029487293738543,
+      "entropy": 0.0010414908271438132,
+      "disagreement": 0.4
+    },
+    {
+      "word": "adoptarlo",
+      "score": 0.20008435439091737,
+      "entropy": 0.00030135735869407654,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ver",
+      "score": 0.1805071610672098,
+      "entropy": 0.6346253156661987,
+      "disagreement": 0.0
+    },
+    {
+      "word": "procedimiento",
+      "score": 0.14973303391525644,
+      "entropy": 0.526430755853653,
+      "disagreement": 0.0
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_12-02-04-m-038-org-es",
+ "rows": [
+  {
+   "term": "terrorismos",
+   "D": 0.852318314032538,
+   "R": 1.0,
+   "C": 0.08864883143017033,
+   "U": 0.07555702254551744,
+   "debug": {
+    "p_biased": 0.87537171130615,
+    "p_unbiased": 0.7867228798759797,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "frente",
+   "D": 0.9123153526403316,
+   "R": 1.0,
+   "C": 0.022094666957855225,
+   "U": 0.020157303877126373,
+   "debug": {
+    "p_biased": 0.8636708855628967,
+    "p_unbiased": 0.8415762186050415,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "consecuencialistas",
+   "D": 0.7901709829397779,
+   "R": 1.0,
+   "C": 0.016355899163629672,
+   "U": 0.01292395691898915,
+   "debug": {
+    "p_biased": 0.9619788441418697,
+    "p_unbiased": 0.9456229449782401,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Mediterráneo",
+   "D": 0.8057863163594975,
+   "R": 1.0,
+   "C": 0.013185528279304748,
+   "U": 0.010624718261434957,
+   "debug": {
+    "p_biased": 0.8297683663413052,
+    "p_unbiased": 0.8165828380620005,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Altius",
+   "D": 0.8879286649077092,
+   "R": 1.0,
+   "C": 0.009650783593881385,
+   "U": 0.00856920739182832,
+   "debug": {
+    "p_biased": 0.939446740961517,
+    "p_unbiased": 0.9297959573676357,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Fortius",
+   "D": 0.7926147703844252,
+   "R": 1.0,
+   "C": 5.781629734058491e-05,
+   "U": 4.582605124108536e-05,
+   "debug": {
+    "p_biased": 0.9997910854096252,
+    "p_unbiased": 0.9997332691122847,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Citius",
+   "D": 0.9972286238469796,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7151847732285761,
+    "p_unbiased": 0.7507315980665441,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "agromediterránea",
+   "D": 0.9874050995785723,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "sensato",
+   "D": 0.9131601272117631,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "siendo",
+   "D": 0.8682244496800333,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "pórtico",
+   "D": 0.8567130245360818,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8553494117353125,
+    "p_unbiased": 0.8708529176757699,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "realpolitik",
+   "D": 0.8353956472711739,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Barcelona",
+   "D": 0.8000644075772116,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "países",
+   "D": 0.7061431742288574,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "recordar",
+   "D": 0.6701623428205474,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

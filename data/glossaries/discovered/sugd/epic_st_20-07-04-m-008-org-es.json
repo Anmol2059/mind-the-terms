@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-07-04-m-008-org-es",
+  "event_id": "epic_20-07-04-m",
+  "specific_topic": "Results of the first ballot",
+  "candidates": [
+    {
+      "word": "inc",
+      "score": 0.7083490549155286,
+      "entropy": 0.7260202169418335,
+      "disagreement": 1.0
+    },
+    {
+      "word": "just",
+      "score": 0.6562264957774299,
+      "entropy": 0.5443928241729736,
+      "disagreement": 1.0
+    },
+    {
+      "word": "confi",
+      "score": 0.60259081381377,
+      "entropy": 0.35749277099967003,
+      "disagreement": 1.0
+    },
+    {
+      "word": "occ",
+      "score": 0.5918670911624769,
+      "entropy": 0.32012465596199036,
+      "disagreement": 1.0
+    },
+    {
+      "word": "gerem",
+      "score": 0.5876976954133045,
+      "entropy": 0.30559588968753815,
+      "disagreement": 1.0
+    },
+    {
+      "word": "conven",
+      "score": 0.5362268645449432,
+      "entropy": 0.12623952329158783,
+      "disagreement": 1.0
+    },
+    {
+      "word": "referénd",
+      "score": 0.5197749854274113,
+      "entropy": 0.06891095079481602,
+      "disagreement": 1.0
+    },
+    {
+      "word": "legisl",
+      "score": 0.5103733280123096,
+      "entropy": 0.036149732768535614,
+      "disagreement": 1.0
+    },
+    {
+      "word": "parl",
+      "score": 0.5090102849431537,
+      "entropy": 0.03140004351735115,
+      "disagreement": 1.0
+    },
+    {
+      "word": "med",
+      "score": 0.5012374434696267,
+      "entropy": 0.004314632620662451,
+      "disagreement": 1.0
+    },
+    {
+      "word": "instit",
+      "score": 0.5000649549776,
+      "entropy": 0.00022895395522937179,
+      "disagreement": 1.0
+    },
+    {
+      "word": "responsabilidad",
+      "score": 0.4923756458419417,
+      "entropy": 0.3218967765569687,
+      "disagreement": 0.8
+    },
+    {
+      "word": "parlamento",
+      "score": 0.48622890631917903,
+      "entropy": 0.9974020253866911,
+      "disagreement": 0.4
+    },
+    {
+      "word": "inmensa",
+      "score": 0.48352447555253536,
+      "entropy": 0.2910537978314096,
+      "disagreement": 0.8
+    },
+    {
+      "word": "consciente",
+      "score": 0.43371736867661664,
+      "entropy": 0.11749487991134326,
+      "disagreement": 0.8
+    },
+    {
+      "word": "presidencia",
+      "score": 0.40638578853538104,
+      "entropy": 0.022254666779190302,
+      "disagreement": 0.8
+    },
+    {
+      "word": "momento",
+      "score": 0.40022649437781327,
+      "entropy": 0.0007918576302472502,
+      "disagreement": 0.8
+    },
+    {
+      "word": "sólo",
+      "score": 0.38556905523603713,
+      "entropy": 0.6466405391693115,
+      "disagreement": 0.4
+    },
+    {
+      "word": "wurz",
+      "score": 0.3426966700228192,
+      "entropy": 0.1487843468785286,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señor",
+      "score": 0.3405271509011891,
+      "entropy": 0.4896865487098694,
+      "disagreement": 0.4
+    }
+  ]
+}

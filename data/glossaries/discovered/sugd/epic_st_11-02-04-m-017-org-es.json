@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_11-02-04-m-017-org-es",
+  "event_id": "epic_11-02-04-m",
+  "specific_topic": "Progress in implementing the area of freedom, security and justice (AFSJ) in 2003",
+  "candidates": [
+    {
+      "word": "miem",
+      "score": 0.8651160433990148,
+      "entropy": 0.7217406928539276,
+      "disagreement": 1.0
+    },
+    {
+      "word": "leg",
+      "score": 0.8529631475195918,
+      "entropy": 0.6977180242538452,
+      "disagreement": 1.0
+    },
+    {
+      "word": "global",
+      "score": 0.6483020679602375,
+      "entropy": 0.29316380620002747,
+      "disagreement": 1.0
+    },
+    {
+      "word": "cinco",
+      "score": 0.6438567199186956,
+      "entropy": 0.8773876428604126,
+      "disagreement": 0.4
+    },
+    {
+      "word": "tan",
+      "score": 0.6034342409368142,
+      "entropy": 0.7974843978881836,
+      "disagreement": 0.4
+    },
+    {
+      "word": "proces",
+      "score": 0.5142683899986457,
+      "entropy": 0.02821900136768818,
+      "disagreement": 1.0
+    },
+    {
+      "word": "años",
+      "score": 0.509692363012809,
+      "entropy": 0.6121845245361328,
+      "disagreement": 0.4
+    },
+    {
+      "word": "conse",
+      "score": 0.5003152640919677,
+      "entropy": 0.0006378122488968074,
+      "disagreement": 1.0
+    },
+    {
+      "word": "sobre",
+      "score": 0.5,
+      "entropy": 0.9883662462234497,
+      "disagreement": 0.0
+    },
+    {
+      "word": "correcta",
+      "score": 0.43467524942895625,
+      "entropy": 0.4638979534308116,
+      "disagreement": 0.4
+    },
+    {
+      "word": "criminalidad",
+      "score": 0.4304833434419085,
+      "entropy": 0.060271152295172215,
+      "disagreement": 0.8
+    },
+    {
+      "word": "afecta",
+      "score": 0.41550789971357727,
+      "entropy": 0.6236801147460938,
+      "disagreement": 0.2
+    },
+    {
+      "word": "readmisión",
+      "score": 0.38815762337352183,
+      "entropy": 0.17427608801517636,
+      "disagreement": 0.6
+    },
+    {
+      "word": "pienso",
+      "score": 0.37283516198559263,
+      "entropy": 0.3416584525257349,
+      "disagreement": 0.4
+    },
+    {
+      "word": "humanos",
+      "score": 0.36407060430626564,
+      "entropy": 0.7196741700172424,
+      "disagreement": 0.0
+    },
+    {
+      "word": "presidente",
+      "score": 0.32800569446054717,
+      "entropy": 0.055373575538396835,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europeos",
+      "score": 0.3156781069969719,
+      "entropy": 0.22867591702379286,
+      "disagreement": 0.4
+    },
+    {
+      "word": "solo",
+      "score": 0.31181966629337515,
+      "entropy": 0.023378601297736168,
+      "disagreement": 0.6
+    },
+    {
+      "word": "ciertas",
+      "score": 0.3078901727426433,
+      "entropy": 0.015611158683896065,
+      "disagreement": 0.6
+    },
+    {
+      "word": "estados",
+      "score": 0.30010300614162827,
+      "entropy": 0.00021824127179570496,
+      "disagreement": 0.6
+    }
+  ]
+}

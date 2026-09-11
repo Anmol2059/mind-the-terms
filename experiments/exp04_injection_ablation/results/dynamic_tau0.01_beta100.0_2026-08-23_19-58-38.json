@@ -1,0 +1,42 @@
+{
+  "condition": "dynamic",
+  "tau": 0.01,
+  "beta": 100.0,
+  "top_n": 6,
+  "n_sessions": 2,
+  "term_acc": 0.9375,
+  "term_hits": 15,
+  "term_total": 16,
+  "comet_kiwi": 0.7835917472839355,
+  "bleu": 15.070089674801197,
+  "chrf": 54.744607685946434,
+  "vs_baseline_comet_kiwi": {
+    "delta": -0.002537369728088379,
+    "ci_low": -0.009053707122802734,
+    "ci_high": 0.0039789676666259766,
+    "p_value": 0.501,
+    "n": 2
+  },
+  "avg_prompt_tier": 30.0,
+  "avg_logit_tier": 0.0,
+  "per_utterance": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "mt_output": "Thank you very much Mrs. Gebhardt I will convey your request to the Speaker of this House and without further ado we will proceed with the agenda with Mr. Oostlander's report on the progress made by Turkey in 2003 on the path to accession please Mr. Oostlander",
+      "n_prompt_tier": 30,
+      "n_logit_tier": 0,
+      "term_acc_score": 1.0,
+      "term_hits": 2,
+      "term_total": 2
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "mt_output": "Well, thank you, Mr President, I am sorry that the Commissioner has had to be absent to attend another meeting and in this respect is not present at what is a discussion of the highest body of Parliament which is the plenary, precisely, no, I wanted to say and congratulate the President, Mr Oslander, because I think he has made a good report, progress has been made in Turkey, but there are still many gaps, especially in what refers to the role of the army and in what refers also to respect for the minorities existing in Turkey. The European Union must deepen and move forward. I think there is a considerable risk from those who want a European Union which is not much more than a free trade union and therefore see in enlargement and the incorporation of other countries the possibility that the European Union will not move towards political unity. Therefore, in this sense, I believe that Turkey should be required to meet the Copenhagen criteria exactly and to move towards a more democratic society that is more respectful of minorities. Thank you, Mr President.",
+      "n_prompt_tier": 30,
+      "n_logit_tier": 0,
+      "term_acc_score": 0.9285714285714286,
+      "term_hits": 13,
+      "term_total": 14
+    }
+  ]
+}

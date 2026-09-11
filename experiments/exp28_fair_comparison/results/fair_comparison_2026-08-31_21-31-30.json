@@ -1,0 +1,124 @@
+{
+ "generated": "2026-08-31T21:31:25",
+ "n_sessions": 126,
+ "top_k": 6,
+ "part_a_same_glossary": [
+  {
+   "condition": "sugd alone",
+   "baseline_termacc": 0.8441558441558441,
+   "adapted_termacc": 0.8311688311688312,
+   "delta": -0.01298701298701288,
+   "ci": [
+    -0.03584905660377358,
+    0.008676789587852451
+   ],
+   "p": 0.285,
+   "n_term_occurrences": 462
+  },
+  {
+   "condition": "fused (3-method)",
+   "baseline_termacc": 0.8884381338742393,
+   "adapted_termacc": 0.010141987829614604,
+   "delta": -0.8782961460446247,
+   "ci": [
+    -0.9168399168399168,
+    -0.83704974271012
+   ],
+   "p": 0.0,
+   "n_term_occurrences": 493
+  },
+  {
+   "condition": "fused_sugd_llm",
+   "baseline_termacc": 0.832,
+   "adapted_termacc": 0.828,
+   "delta": -0.0040000000000000036,
+   "ci": [
+    -0.023121387283236983,
+    0.017274472168905874
+   ],
+   "p": 0.7498,
+   "n_term_occurrences": 500
+  },
+  {
+   "condition": "fused_sugd_gemini",
+   "baseline_termacc": 0.8369304556354916,
+   "adapted_termacc": 0.8273381294964028,
+   "delta": -0.00959232613908878,
+   "ci": [
+    -0.034146341463414664,
+    0.016470588235294126
+   ],
+   "p": 0.4898,
+   "n_term_occurrences": 417
+  },
+  {
+   "condition": "fused_sugd_claude",
+   "baseline_termacc": 0.8481781376518218,
+   "adapted_termacc": 0.8380566801619433,
+   "delta": -0.010121457489878471,
+   "ci": [
+    -0.03386454183266929,
+    0.012477718360071277
+   ],
+   "p": 0.4392,
+   "n_term_occurrences": 494
+  },
+  {
+   "condition": "ragm",
+   "baseline_termacc": 0.8560885608856088,
+   "adapted_termacc": 0.8468634686346863,
+   "delta": -0.009225092250922495,
+   "ci": [
+    -0.023550724637681153,
+    0.0053859964093357915
+   ],
+   "p": 0.2708,
+   "n_term_occurrences": 542
+  },
+  {
+   "condition": "fused_sugd_llm_roundtrip",
+   "baseline_termacc": 0.7792642140468228,
+   "adapted_termacc": 0.7792642140468228,
+   "delta": 0.0,
+   "ci": [
+    -0.03308823529411764,
+    0.034482758620689724
+   ],
+   "p": 1.0,
+   "n_term_occurrences": 299
+  }
+ ],
+ "part_c_oracle": {
+  "n_terms": 738,
+  "mean_per_session": 5.857142857142857,
+  "translation_cache_coverage": 0.1951219512195122,
+  "examples": {
+   "epic_st_01-04-04-m-006-org-es": [
+    "Gebhardt",
+    "proseguir",
+    "Oostlander",
+    "realizados",
+    "Turquía",
+    "adhesión"
+   ],
+   "epic_st_01-04-04-m-028-org-es": [
+    "minorías",
+    "asistir",
+    "ausentarse",
+    "Copenhague",
+    "cumpla",
+    "ejército"
+   ],
+   "epic_st_08-03-04-p-014-org-es": [
+    "agradeciéndole",
+    "masculinos",
+    "minidebate",
+    "Napoletano",
+    "Trabajadora",
+    "trabajamos"
+   ]
+  },
+  "construction": "gold-transcript tokens, len>=5, alphabetic, not in parliamentary stoplist, corpus df<=0.05, ranked by rarity; discovery output never consulted"
+ },
+ "part_c_status": "blocked_on_translation"
+}

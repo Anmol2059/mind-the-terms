@@ -1,0 +1,173 @@
+{
+ "source_text_id": "epic_st_22-07-04-m-004-org-es",
+ "rows": [
+  {
+   "term": "previamente",
+   "D": 0.8589829285382432,
+   "R": 1.0,
+   "C": 0.09895782900863659,
+   "U": 0.08500308576362538,
+   "debug": {
+    "p_biased": 0.6710158144762788,
+    "p_unbiased": 0.5720579854676422,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "anfitrión",
+   "D": 0.8910062424204698,
+   "R": 1.0,
+   "C": 0.06034190697166719,
+   "U": 0.05376501579131073,
+   "debug": {
+    "p_biased": 0.7770592335772352,
+    "p_unbiased": 0.716717326605568,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "hombros",
+   "D": 0.9998849317246572,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "elegido",
+   "D": 0.9982856156973183,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "cidadanos",
+   "D": 0.983548690508415,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "decisorio",
+   "D": 0.9610668099141556,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "nuevo",
+   "D": 0.9570431011796486,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "serán",
+   "D": 0.9457123785649004,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "nominadas",
+   "D": 0.926972084220861,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "ciudadanos",
+   "D": 0.8467502556962011,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "soberanías",
+   "D": 0.808870145621253,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "azores",
+   "D": 0.7883546591965115,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "preguntarle",
+   "D": 0.6298108614565832,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "quisiera",
+   "D": 0.6026561369521406,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "constitucional",
+   "D": 0.5704528608574604,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9609480008654226,
+    "p_unbiased": 0.9663839274562657,
+    "chunk": 2
+   }
+  }
+ ]
+}

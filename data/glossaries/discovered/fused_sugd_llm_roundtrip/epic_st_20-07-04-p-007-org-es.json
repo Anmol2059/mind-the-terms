@@ -1,0 +1,79 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-007-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "term": "diputados",
+      "score": 0.047891458495966696
+    },
+    {
+      "term": "acudiendo",
+      "score": 0.031746031746031744
+    },
+    {
+      "term": "votar",
+      "score": 0.0315136476426799
+    },
+    {
+      "term": "compañero",
+      "score": 0.03128054740957967
+    },
+    {
+      "term": "trance",
+      "score": 0.029850746268656716
+    },
+    {
+      "term": "alguien",
+      "score": 0.029513888888888888
+    },
+    {
+      "term": "está",
+      "score": 0.028790389395194696
+    },
+    {
+      "term": "seguimos",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "vice-presidents",
+      "score": 0.01639344262295082
+    },
+    {
+      "term": "european parliament",
+      "score": 0.016129032258064516
+    },
+    {
+      "term": "algunos",
+      "score": 0.015384615384615385
+    },
+    {
+      "term": "quedan",
+      "score": 0.015151515151515152
+    },
+    {
+      "term": "señoras",
+      "score": 0.014705882352941176
+    },
+    {
+      "term": "queda",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "urna",
+      "score": 0.014492753623188406
+    },
+    {
+      "term": "todavía",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "pasa",
+      "score": 0.014285714285714285
+    },
+    {
+      "term": "señores",
+      "score": 0.0136986301369863
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-040-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    {
+      "word": "rep",
+      "score": 0.7169390263457356,
+      "entropy": 0.3301815390586853,
+      "disagreement": 1.0
+    },
+    {
+      "word": "próxim",
+      "score": 0.5003075519541409,
+      "entropy": 0.0004805200733244419,
+      "disagreement": 1.0
+    },
+    {
+      "word": "reconocerle",
+      "score": 0.5,
+      "entropy": 0.7609845500749847,
+      "disagreement": 0.0
+    },
+    {
+      "word": "problemas",
+      "score": 0.4188278671776946,
+      "entropy": 0.6374450922012329,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.41118649733170676,
+      "entropy": 0.32142651081085205,
+      "disagreement": 0.4
+    },
+    {
+      "word": "entre",
+      "score": 0.41032484720009377,
+      "entropy": 0.6245039701461792,
+      "disagreement": 0.0
+    },
+    {
+      "word": "países",
+      "score": 0.4082961001668043,
+      "entropy": 0.6214163303375244,
+      "disagreement": 0.0
+    },
+    {
+      "word": "todos",
+      "score": 0.40743826311384934,
+      "entropy": 0.6201107501983643,
+      "disagreement": 0.0
+    },
+    {
+      "word": "animales",
+      "score": 0.3659468184892737,
+      "entropy": 0.5569630861282349,
+      "disagreement": 0.0
+    },
+    {
+      "word": "proyecto",
+      "score": 0.33995530354116116,
+      "entropy": 0.5174054503440857,
+      "disagreement": 0.0
+    },
+    {
+      "word": "bat",
+      "score": 0.3013668863412416,
+      "entropy": 0.0020927679142914712,
+      "disagreement": 0.6
+    },
+    {
+      "word": "lejano",
+      "score": 0.24000248926548165,
+      "entropy": 0.21308842161670327,
+      "disagreement": 0.2
+    },
+    {
+      "word": "español",
+      "score": 0.2329488842247188,
+      "entropy": 0.3545476496219635,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ejemplo",
+      "score": 0.2187508383948863,
+      "entropy": 0.02855017315596342,
+      "disagreement": 0.4
+    },
+    {
+      "word": "viajar",
+      "score": 0.21873756794567567,
+      "entropy": 0.33291881904006004,
+      "disagreement": 0.0
+    },
+    {
+      "word": "batadero",
+      "score": 0.20484734220207687,
+      "entropy": 0.007389827573206276,
+      "disagreement": 0.4
+    },
+    {
+      "word": "batadero",
+      "score": 0.2018051564637065,
+      "entropy": 0.0027597905912746987,
+      "disagreement": 0.4
+    },
+    {
+      "word": "porcino",
+      "score": 0.20113258117850516,
+      "entropy": 0.3061250112950802,
+      "disagreement": 0.0
+    },
+    {
+      "word": "horas",
+      "score": 0.2010801243939532,
+      "entropy": 0.0016563322278670967,
+      "disagreement": 0.4
+    },
+    {
+      "word": "informe",
+      "score": 0.20035567398789794,
+      "entropy": 0.0005537591241591144,
+      "disagreement": 0.4
+    }
+  ]
+}

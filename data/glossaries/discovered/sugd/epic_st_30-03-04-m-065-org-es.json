@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-065-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    {
+      "word": "prote",
+      "score": 0.7745992188930828,
+      "entropy": 0.6290037631988525,
+      "disagreement": 1.0
+    },
+    {
+      "word": "repobl",
+      "score": 0.6725737183724844,
+      "entropy": 0.39530586334876716,
+      "disagreement": 1.0
+    },
+    {
+      "word": "nueva",
+      "score": 0.582513820510087,
+      "entropy": 0.8761911392211914,
+      "disagreement": 0.4
+    },
+    {
+      "word": "avanzada",
+      "score": 0.5657819300743678,
+      "entropy": 0.3797487070163091,
+      "disagreement": 0.8
+    },
+    {
+      "word": "esté",
+      "score": 0.46677155931436615,
+      "entropy": 1.069190502166748,
+      "disagreement": 0.0
+    },
+    {
+      "word": "serie",
+      "score": 0.36270349691295833,
+      "entropy": 0.8308139443397522,
+      "disagreement": 0.0
+    },
+    {
+      "word": "investigando",
+      "score": 0.33634125143132576,
+      "entropy": 0.5413707047700882,
+      "disagreement": 0.2
+    },
+    {
+      "word": "determinados",
+      "score": 0.3350600856555725,
+      "entropy": 0.767494410276413,
+      "disagreement": 0.0
+    },
+    {
+      "word": "certeza",
+      "score": 0.32310626916041774,
+      "entropy": 0.7401131987571716,
+      "disagreement": 0.0
+    },
+    {
+      "word": "animales",
+      "score": 0.30233836077404197,
+      "entropy": 0.005367609206587076,
+      "disagreement": 0.6
+    },
+    {
+      "word": "resto",
+      "score": 0.3012119280459728,
+      "entropy": 0.002787421297398396,
+      "disagreement": 0.6
+    },
+    {
+      "word": "supone",
+      "score": 0.3010867770181862,
+      "entropy": 0.002500752452760935,
+      "disagreement": 0.6
+    },
+    {
+      "word": "esperar",
+      "score": 0.27630800544715695,
+      "entropy": 0.6329178810119629,
+      "disagreement": 0.0
+    },
+    {
+      "word": "perjudicar",
+      "score": 0.24695849731560068,
+      "entropy": 0.10757374539389275,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ponen",
+      "score": 0.22134217516163635,
+      "entropy": 0.04889742762316018,
+      "disagreement": 0.4
+    },
+    {
+      "word": "cual",
+      "score": 0.21987578099827154,
+      "entropy": 0.045538529753685,
+      "disagreement": 0.4
+    },
+    {
+      "word": "invisible",
+      "score": 0.21236277205228,
+      "entropy": 0.028329357504844666,
+      "disagreement": 0.4
+    },
+    {
+      "word": "siga",
+      "score": 0.20763417608018486,
+      "entropy": 0.24655643723963294,
+      "disagreement": 0.2
+    },
+    {
+      "word": "gracias",
+      "score": 0.20755081676875733,
+      "entropy": 0.01730717346072197,
+      "disagreement": 0.4
+    },
+    {
+      "word": "realidad",
+      "score": 0.20352066682859252,
+      "entropy": 0.46619242429733276,
+      "disagreement": 0.0
+    }
+  ]
+}

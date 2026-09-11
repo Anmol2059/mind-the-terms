@@ -1,0 +1,115 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-065-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Social legislation relating to road transport",
+  "candidates": [
+    "el transporte",
+    "carretera",
+    "social",
+    "legislación",
+    "seguridad",
+    "control",
+    "normativa",
+    "sector",
+    "transporte",
+    "conducción",
+    "descanso",
+    "riesgo",
+    "respeto",
+    "legislación",
+    "tiempo",
+    "trabajo"
+  ],
+  "detail": [
+    {
+      "original": "transportation",
+      "grounded": "el transporte",
+      "how": "translated"
+    },
+    {
+      "original": "road",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "carretera",
+      "grounded": "carretera",
+      "how": "as-is"
+    },
+    {
+      "original": "social",
+      "grounded": "social",
+      "how": "as-is"
+    },
+    {
+      "original": "legislation",
+      "grounded": "legislación",
+      "how": "translated"
+    },
+    {
+      "original": "security",
+      "grounded": "seguridad",
+      "how": "translated"
+    },
+    {
+      "original": "vía",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "control",
+      "grounded": "control",
+      "how": "as-is"
+    },
+    {
+      "original": "normativa",
+      "grounded": "normativa",
+      "how": "as-is"
+    },
+    {
+      "original": "sector",
+      "grounded": "sector",
+      "how": "as-is"
+    },
+    {
+      "original": "transporte",
+      "grounded": "transporte",
+      "how": "as-is"
+    },
+    {
+      "original": "conducción",
+      "grounded": "conducción",
+      "how": "as-is"
+    },
+    {
+      "original": "descanso",
+      "grounded": "descanso",
+      "how": "as-is"
+    },
+    {
+      "original": "riesgo",
+      "grounded": "riesgo",
+      "how": "as-is"
+    },
+    {
+      "original": "respeto",
+      "grounded": "respeto",
+      "how": "as-is"
+    },
+    {
+      "original": "legislación",
+      "grounded": "legislación",
+      "how": "as-is"
+    },
+    {
+      "original": "tiempo",
+      "grounded": "tiempo",
+      "how": "as-is"
+    },
+    {
+      "original": "trabajo",
+      "grounded": "trabajo",
+      "how": "as-is"
+    }
+  ]
+}

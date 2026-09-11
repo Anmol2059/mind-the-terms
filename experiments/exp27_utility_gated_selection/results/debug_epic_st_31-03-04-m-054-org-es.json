@@ -1,0 +1,178 @@
+{
+ "source_text_id": "epic_st_31-03-04-m-054-org-es",
+ "rows": [
+  {
+   "term": "había",
+   "D": 0.9465759945338053,
+   "R": 0.8571428571428572,
+   "C": 0.29092735052108765,
+   "U": 0.23604415384850017,
+   "debug": {
+    "p_biased": 0.8806036114692688,
+    "p_unbiased": 0.5896762609481812,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Aznar",
+   "D": 0.9578568993559077,
+   "R": 1.0,
+   "C": 0.12884071142477405,
+   "U": 0.12341096435614334,
+   "debug": {
+    "p_biased": 0.9937922906391056,
+    "p_unbiased": 0.8649515792143315,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "prometió",
+   "D": 0.5786185451503926,
+   "R": 1.0,
+   "C": 0.13436573515728312,
+   "U": 0.07774650619477011,
+   "debug": {
+    "p_biased": 0.9976330144586967,
+    "p_unbiased": 0.8632672793014136,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "policiales",
+   "D": 0.5077139572906219,
+   "R": 1.0,
+   "C": 0.07143955237749633,
+   "U": 0.03627085784464931,
+   "debug": {
+    "p_biased": 0.9580662996521323,
+    "p_unbiased": 0.886626747274636,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "hacer",
+   "D": 0.4653583156416331,
+   "R": 1.0,
+   "C": 0.047393983526610395,
+   "U": 0.02205518434549072,
+   "debug": {
+    "p_biased": 0.99792238414669,
+    "p_unbiased": 0.9505284006200796,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "contra",
+   "D": 0.9999991766367722,
+   "R": 0.8571428571428572,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9999139308929443,
+    "p_unbiased": 0.9999258518218994,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "astuve",
+   "D": 0.835832149043601,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Partido",
+   "D": 0.7341211694754811,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9548020280292284,
+    "p_unbiased": 0.9586597832837637,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "respetar",
+   "D": 0.7310118800639427,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "identidad",
+   "D": 0.7188643576985713,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "recordar",
+   "D": 0.6358364102157379,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "intereses",
+   "D": 0.5991547414167919,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "terrorismo",
+   "D": 0.7858675691163396,
+   "R": 0.7142857142857143,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9991354143334262,
+    "p_unbiased": 0.9995348700247649,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "votado",
+   "D": 0.5062227296944309,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "negativamente",
+   "D": 0.4221604747833461,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "model": "openai/whisper-small",
+  "n_sessions": 2,
+  "records": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "terms_grounded": [
+        "informe",
+        "adhesión",
+        "orden del día",
+        "cámara",
+        "gracias"
+      ],
+      "terms_ungrounded": [
+        "osland"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "terms_grounded": [
+        "presidente",
+        "gracias",
+        "señor comisario",
+        "felicitar",
+        "el pleno",
+        "señor"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 11,
+          "score": 0.6363636363636364
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    }
+  ]
+}

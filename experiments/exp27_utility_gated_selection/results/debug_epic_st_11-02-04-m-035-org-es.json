@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_11-02-04-m-035-org-es",
+ "rows": [
+  {
+   "term": "partes",
+   "D": 0.9226019439758659,
+   "R": 1.0,
+   "C": 0.02088230848312378,
+   "U": 0.019266058401233715,
+   "debug": {
+    "p_biased": 0.7458743453025818,
+    "p_unbiased": 0.724992036819458,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "frontera",
+   "D": 0.48102650391600094,
+   "R": 1.0,
+   "C": 0.013571041332762324,
+   "U": 0.006528030566798206,
+   "debug": {
+    "p_biased": 0.9799773888654816,
+    "p_unbiased": 0.9664063475327193,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "escandalosos",
+   "D": 0.3459017575662319,
+   "R": 1.0,
+   "C": 0.005709094715207641,
+   "U": 0.0019747858961024095,
+   "debug": {
+    "p_biased": 0.9925720310025643,
+    "p_unbiased": 0.9868629362873567,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "notariedad",
+   "D": 0.7547431471196908,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "usura",
+   "D": 0.7207754307419558,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "compromiso",
+   "D": 0.6917151658546314,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "casos",
+   "D": 0.663271766304741,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "algunos",
+   "D": 0.6657973176884239,
+   "R": 0.8,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "reflejar",
+   "D": 0.4818700153386255,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "aportaciones",
+   "D": 0.4687052305644749,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9445648433566085,
+    "p_unbiased": 0.9803403443712794,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "inmigración",
+   "D": 0.46002260937052913,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9992915320554462,
+    "p_unbiased": 0.9994249745839875,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "acción",
+   "D": 0.440606138216162,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "mafias",
+   "D": 0.35053356456908474,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9994898812425353,
+    "p_unbiased": 0.9996620995135709,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "niveles",
+   "D": 0.3454178043187072,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "realizado",
+   "D": 0.32674130963339404,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  }
+ ]
+}

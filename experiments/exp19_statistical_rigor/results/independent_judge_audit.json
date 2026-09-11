@@ -1,0 +1,26 @@
+{
+  "auditor": "Claude (Opus 5) — independent model family from the Gemini judge under audit",
+  "protocol": "20 of Gemini's 84 YES verdicts on fused_sugd_gemini, sampled at random (seed 7). Each judged on two axes: (a) is Gemini's YES defensible, (b) is the target term a genuine domain term at all.",
+  "cases": [
+    {"term": "council formations", "gemini_quote": "formations of the Council", "claude_verdict": "unverifiable", "note": "quote not visible within the truncated output shown; cannot confirm or refute"},
+    {"term": "of the european", "gemini_quote": "European Union's", "claude_verdict": "agree_loose", "junk_term": true, "note": "term is a sentence fragment, not domain terminology"},
+    {"term": "the debate", "gemini_quote": "closed debate", "claude_verdict": "agree", "junk_term": true},
+    {"term": "to do", "gemini_quote": "could be done", "claude_verdict": "agree", "junk_term": true, "note": "'to do' is not a domain term"},
+    {"term": "fish", "gemini_quote": "cod", "claude_verdict": "disagree", "note": "cod is a hyponym (specific species), not a rendering of generic 'fish'; semantic narrowing"},
+    {"term": "different", "gemini_quote": "various", "claude_verdict": "agree", "junk_term": true},
+    {"term": "the structural funds", "gemini_quote": "structural funds", "claude_verdict": "agree"},
+    {"term": "i declare the vote closed", "gemini_quote": "I declare, closed, the, vote", "claude_verdict": "agree", "note": "degenerate comma-separated output but all words present in order"},
+    {"term": "third generation agreements", "gemini_quote": "the third generation of agreements", "claude_verdict": "agree"},
+    {"term": "article one hundred and thirty-seven of the treaty", "gemini_quote": "Article 137 of the Treaty", "claude_verdict": "agree", "note": "numeral-vs-words formatting"},
+    {"term": "chairman", "gemini_quote": "Mr. President", "claude_verdict": "borderline", "note": "same EP role in context, but not a lexical equivalence"},
+    {"term": "coast guard service", "gemini_quote": "coastguard service", "claude_verdict": "agree", "note": "whitespace only"},
+    {"term": "the charter of fundamental rights", "gemini_quote": "our Charter of Fundamental Rights", "claude_verdict": "agree"},
+    {"term": "the debate", "gemini_quote": "a five-minute debate", "claude_verdict": "agree", "junk_term": true},
+    {"term": "common", "gemini_quote": "mutual", "claude_verdict": "borderline", "junk_term": true},
+    {"term": "minutes", "gemini_quote": "on the record", "claude_verdict": "borderline", "note": "'el acta' -> 'on the record' is a defensible interpreting rendering, but not a term match"},
+    {"term": "criticism", "gemini_quote": "I doubt whether the European Parliament has done its duty properly in this case", "claude_verdict": "disagree", "note": "a clause expressing doubt is not the term 'criticism'; over-generous on abstract concepts — same failure mode flagged in the original exp14 smoke test"},
+    {"term": "members", "gemini_quote": "honourable Member", "claude_verdict": "agree"},
+    {"term": "european growth initiative", "gemini_quote": "European initiative for growth", "claude_verdict": "agree"},
+    {"term": "real candidates", "gemini_quote": "actual candidates", "claude_verdict": "agree"}
+  ]
+}

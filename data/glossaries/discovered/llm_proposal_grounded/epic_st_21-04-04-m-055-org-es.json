@@ -1,0 +1,69 @@
+{
+  "source_text_id": "epic_st_21-04-04-m-055-org-es",
+  "event_id": "epic_21-04-04-m",
+  "specific_topic": "Situation in the Middle East",
+  "candidates": [
+    "consejo europeo",
+    "hoja de ruta",
+    "presión",
+    "responsabilidad",
+    "negociaciones",
+    "reunión",
+    "israel",
+    "palestina",
+    "gaza",
+    "west bank"
+  ],
+  "detail": [
+    {
+      "original": "consejo europeo",
+      "grounded": "consejo europeo",
+      "how": "as-is"
+    },
+    {
+      "original": "hoja de ruta",
+      "grounded": "hoja de ruta",
+      "how": "as-is"
+    },
+    {
+      "original": "presión",
+      "grounded": "presión",
+      "how": "as-is"
+    },
+    {
+      "original": "responsabilidad",
+      "grounded": "responsabilidad",
+      "how": "as-is"
+    },
+    {
+      "original": "negociaciones",
+      "grounded": "negociaciones",
+      "how": "as-is"
+    },
+    {
+      "original": "reunión",
+      "grounded": "reunión",
+      "how": "as-is"
+    },
+    {
+      "original": "israel",
+      "grounded": "israel",
+      "how": "as-is"
+    },
+    {
+      "original": "palestina",
+      "grounded": "palestina",
+      "how": "as-is"
+    },
+    {
+      "original": "gaza",
+      "grounded": "gaza",
+      "how": "as-is"
+    },
+    {
+      "original": "west bank",
+      "grounded": "west bank",
+      "how": "as-is"
+    }
+  ]
+}

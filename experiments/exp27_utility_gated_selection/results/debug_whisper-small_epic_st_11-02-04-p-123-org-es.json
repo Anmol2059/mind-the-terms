@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_11-02-04-p-123-org-es",
+ "rows": [
+  {
+   "term": "franquencia",
+   "D": 0.9339589712580286,
+   "R": 1.0,
+   "C": 0.2104688550550583,
+   "U": 0.1965692753490774,
+   "debug": {
+    "p_biased": 0.9242085003710176,
+    "p_unbiased": 0.7137396453159593,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Cordania",
+   "D": 0.9950515180946781,
+   "R": 1.0,
+   "C": 0.14254838153802762,
+   "U": 0.14184298345135377,
+   "debug": {
+    "p_biased": 0.5809704884908607,
+    "p_unbiased": 0.4384221069528331,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "pakistan",
+   "D": 0.8498062317303544,
+   "R": 1.0,
+   "C": 0.15258111375309258,
+   "U": 0.12966438131173616,
+   "debug": {
+    "p_biased": 0.8540293585514495,
+    "p_unbiased": 0.7014482447983569,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "francamente",
+   "D": 0.8203216032845987,
+   "R": 1.0,
+   "C": 0.009378842788445918,
+   "U": 0.007693667353172152,
+   "debug": {
+    "p_biased": 0.563111649418166,
+    "p_unbiased": 0.5537328066297201,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "cis-cordanas",
+   "D": 0.9879507797115893,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "medio",
+   "D": 0.9752662355778411,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9946468472480774,
+    "p_unbiased": 0.9950963854789734,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "dirigiendo",
+   "D": 0.9660065777464465,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "carromatos",
+   "D": 0.8456983542953723,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "cuatro",
+   "D": 0.8143450077498048,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "colinas",
+   "D": 0.8110188240972723,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "esfuerzo",
+   "D": 0.7453502187814819,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "claves",
+   "D": 0.6859932518114871,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "ministro",
+   "D": 0.6431104847758501,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "desperdigados",
+   "D": 0.6395940284265819,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "aprovecho",
+   "D": 0.5758078499999403,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

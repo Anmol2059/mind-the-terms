@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_10-02-04-p-165-org-es",
+ "rows": [
+  {
+   "term": "proporcionada",
+   "D": 0.9998614387649682,
+   "R": 1.0,
+   "C": 0.3073206687448329,
+   "U": 0.3072780860134208,
+   "debug": {
+    "p_biased": 0.9810352799666985,
+    "p_unbiased": 0.6737146112218656,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Sousé",
+   "D": 0.9999991637503068,
+   "R": 0.8888888888888888,
+   "C": 0.28342122845346684,
+   "U": 0.2519297701711569,
+   "debug": {
+    "p_biased": 0.753904857480943,
+    "p_unbiased": 0.4704836290274762,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "plazo",
+   "D": 0.6220059765983375,
+   "R": 1.0,
+   "C": 0.03879977265791923,
+   "U": 0.02413369048388252,
+   "debug": {
+    "p_biased": 0.9758137398632291,
+    "p_unbiased": 0.9370139672053098,
+    "chunk": 4
+   }
+  },
+  {
+   "term": "motivos",
+   "D": 0.5712747050030765,
+   "R": 1.0,
+   "C": 0.020263319502214605,
+   "U": 0.011575921871010737,
+   "debug": {
+    "p_biased": 0.9987538906717108,
+    "p_unbiased": 0.9784905711694962,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "novedad",
+   "D": 0.7083312481795563,
+   "R": 1.0,
+   "C": 0.011944234222144856,
+   "U": 0.008460474335120838,
+   "debug": {
+    "p_biased": 0.9270047190720934,
+    "p_unbiased": 0.9150604848499485,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "agradecer",
+   "D": 0.5544918273330357,
+   "R": 1.0,
+   "C": 0.01236006648120147,
+   "U": 0.006853555849119208,
+   "debug": {
+    "p_biased": 0.8967253393017888,
+    "p_unbiased": 0.8843652728205873,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Soussé",
+   "D": 0.9999953059113602,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": null
+   }
+  },
+  {
+   "term": "Suchet",
+   "D": 0.9946543823960461,
+   "R": 0.7777777777777778,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "correcto",
+   "D": 0.7184095842491088,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "técnicas",
+   "D": 0.6885449890249928,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "medidas",
+   "D": 0.649967740140646,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "afectada",
+   "D": 0.6361991525002936,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "existido",
+   "D": 0.5959881401755114,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "pesca",
+   "D": 0.7652452159301244,
+   "R": 0.7777777777777778,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9211976903003269,
+    "p_unbiased": 0.9878708848701803,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "científicos",
+   "D": 0.5872332908234189,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

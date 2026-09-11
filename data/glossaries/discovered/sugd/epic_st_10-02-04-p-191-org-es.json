@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-191-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Broad political framework for the next financial perspective: Making Europe prosper policy agenda and budgetary means for an enlarged Union 2007-2013",
+  "candidates": [
+    {
+      "word": "realidades",
+      "score": 0.6525457791445024,
+      "entropy": 0.7887107133865356,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comisión",
+      "score": 0.6292148111398196,
+      "entropy": 0.2531752032227814,
+      "disagreement": 0.8
+    },
+    {
+      "word": "perennes",
+      "score": 0.5515807774362442,
+      "entropy": 0.34597901945380727,
+      "disagreement": 0.6
+    },
+    {
+      "word": "europeas",
+      "score": 0.5070260498988642,
+      "entropy": 0.01377159277520453,
+      "disagreement": 0.8
+    },
+    {
+      "word": "habrá",
+      "score": 0.5038879809521398,
+      "entropy": 0.0076231955899856985,
+      "disagreement": 0.8
+    },
+    {
+      "word": "clásico",
+      "score": 0.43445597357907445,
+      "entropy": 0.11649718633270822,
+      "disagreement": 0.6
+    },
+    {
+      "word": "han",
+      "score": 0.43374999282587207,
+      "entropy": 0.3600256145000458,
+      "disagreement": 0.4
+    },
+    {
+      "word": "próximas",
+      "score": 0.4100728365634443,
+      "entropy": 0.313635122962296,
+      "disagreement": 0.4
+    },
+    {
+      "word": "elevado",
+      "score": 0.408835294737603,
+      "entropy": 0.06629876419901848,
+      "disagreement": 0.6
+    },
+    {
+      "word": "comisión",
+      "score": 0.4080238344024691,
+      "entropy": 0.06470887547281261,
+      "disagreement": 0.6
+    },
+    {
+      "word": "elecciones",
+      "score": 0.3924581427260002,
+      "entropy": 0.5240344243647996,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisión",
+      "score": 0.3827718255541857,
+      "entropy": 0.015232785954140127,
+      "disagreement": 0.6
+    },
+    {
+      "word": "presupuestos",
+      "score": 0.37820135755298123,
+      "entropy": 0.006277899025008082,
+      "disagreement": 0.6
+    },
+    {
+      "word": "muro",
+      "score": 0.3774195678263836,
+      "entropy": 0.004746143720694818,
+      "disagreement": 0.6
+    },
+    {
+      "word": "quiero",
+      "score": 0.37645548423801156,
+      "entropy": 0.0028572212904691696,
+      "disagreement": 0.6
+    },
+    {
+      "word": "comisión",
+      "score": 0.3755949185264084,
+      "entropy": 0.001171120733488351,
+      "disagreement": 0.6
+    },
+    {
+      "word": "comisión",
+      "score": 0.37538701871602403,
+      "entropy": 0.0007637840462848544,
+      "disagreement": 0.6
+    },
+    {
+      "word": "presidente",
+      "score": 0.35162483722183047,
+      "entropy": 0.6889416575431824,
+      "disagreement": 0.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.3273562002947251,
+      "entropy": 0.15156897902488708,
+      "disagreement": 0.4
+    },
+    {
+      "word": "berlín",
+      "score": 0.3268306435345329,
+      "entropy": 0.1505392592322702,
+      "disagreement": 0.4
+    }
+  ]
+}

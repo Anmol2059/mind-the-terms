@@ -1,0 +1,49 @@
+# Shared config across all experiments. Per-experiment config.yaml overrides
+# these when needed.
+
+models:
+  asr:
+    name: whisper-large-v3
+    # backend: openai-whisper | transformers | faster-whisper — must be
+    # identical across every experiment so results are comparable.
+  mt:
+    name: nllb-200-3.3B
+  end_to_end:
+    name: seamlessm4t-v2
+
+audio:
+  sample_rate: 16000
+  channels: 1
+
+decoding:
+  source_language: es
+  target_language: en
+  task: transcribe
+  temperature: 0.0
+  beam_size: 5
+
+dataset:
+  name: epic_v2.0
+  direction: es-en
+  eval_subset_speeches: 130
+  eval_subset_hours: 6.3
+
+metrics:
+  comet_da: true
+  comet_kiwi: true
+  term_acc: true
+  bleu: true
+  chrf: true
+  composite: true   # weighting formula TBD, see docs/architecture.md
+
+injection_policy:
+  tau: null    # confidence-gate threshold, TBD (thesis Ch.6 S6.3.2)
+  beta: null   # logit-bias strength scaling constant, TBD
+
+paths:
+  datasets_root: datasets
+  eval_subset_dir: data/eval_subset
+  processed_audio: data/processed
+  glossaries_discovered: data/glossaries/discovered
+  glossaries_provided: data/glossaries/provided
+  logs_root: results/logs

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-109-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Implementation of Directive 73/239/EEC by the United Kingdom between 1978 and 2001 (Lloyd's)",
+  "candidates": [
+    {
+      "word": "jurispr",
+      "score": 0.5370716634483832,
+      "entropy": 0.42058611230459064,
+      "disagreement": 1.0
+    },
+    {
+      "word": "just",
+      "score": 0.5164919661643639,
+      "entropy": 0.18710778653621674,
+      "disagreement": 1.0
+    },
+    {
+      "word": "concretamente",
+      "score": 0.5110557027500241,
+      "entropy": 0.1254329395790895,
+      "disagreement": 1.0
+    },
+    {
+      "word": "tenso",
+      "score": 0.5010278414312773,
+      "entropy": 0.011666044010780752,
+      "disagreement": 1.0
+    },
+    {
+      "word": "president",
+      "score": 0.5006368798889711,
+      "entropy": 0.007230553776025772,
+      "disagreement": 1.0
+    },
+    {
+      "word": "remitiría",
+      "score": 0.42302093814971614,
+      "entropy": 0.26117950037587434,
+      "disagreement": 0.8
+    },
+    {
+      "word": "menos",
+      "score": 0.41923591306863894,
+      "entropy": 0.21823808550834656,
+      "disagreement": 0.8
+    },
+    {
+      "word": "continental",
+      "score": 0.4022535931584485,
+      "entropy": 0.025572296231985092,
+      "disagreement": 0.8
+    },
+    {
+      "word": "perry",
+      "score": 0.4002130827176551,
+      "entropy": 0.002422540681436658,
+      "disagreement": 0.8
+    },
+    {
+      "word": "derecho",
+      "score": 0.3607798808657919,
+      "entropy": 4.093081951141357,
+      "disagreement": 0.0
+    },
+    {
+      "word": "comunitario",
+      "score": 0.32745535891975064,
+      "entropy": 0.311488361718754,
+      "disagreement": 0.6
+    },
+    {
+      "word": "porque",
+      "score": 0.3011845025349321,
+      "entropy": 0.013443376868963242,
+      "disagreement": 0.6
+    },
+    {
+      "word": "perry",
+      "score": 0.30003235193226224,
+      "entropy": 0.00037213534233160317,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tarde",
+      "score": 0.26444838747830546,
+      "entropy": 1.8656853213906288,
+      "disagreement": 0.2
+    },
+    {
+      "word": "gracias",
+      "score": 0.2642006515876003,
+      "entropy": 0.7283666711300611,
+      "disagreement": 0.4
+    },
+    {
+      "word": "obligaciones",
+      "score": 0.22161401369176673,
+      "entropy": 0.24521782890951727,
+      "disagreement": 0.4
+    },
+    {
+      "word": "señor",
+      "score": 0.21526271251066384,
+      "entropy": 0.1731618046760559,
+      "disagreement": 0.4
+    },
+    {
+      "word": "incluido",
+      "score": 0.2028498602857066,
+      "entropy": 0.03233699488919228,
+      "disagreement": 0.4
+    },
+    {
+      "word": "incluyendo",
+      "score": 0.20258979728103332,
+      "entropy": 0.029386559122940525,
+      "disagreement": 0.4
+    },
+    {
+      "word": "parte",
+      "score": 0.2015825422118759,
+      "entropy": 0.0179591691121459,
+      "disagreement": 0.4
+    }
+  ]
+}

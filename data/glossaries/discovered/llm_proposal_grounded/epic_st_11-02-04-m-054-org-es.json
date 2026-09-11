@@ -1,0 +1,18 @@
+{
+  "source_text_id": "epic_st_11-02-04-m-054-org-es",
+  "event_id": "epic_11-02-04-m",
+  "specific_topic": "Nuclear disarmament",
+  "candidates": [],
+  "detail": [
+    {
+      "original": "nuclear",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "disarmament",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

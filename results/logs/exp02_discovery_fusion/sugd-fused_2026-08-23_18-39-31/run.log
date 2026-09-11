@@ -1,0 +1,21 @@
+[18:39:31] exp02 scoring: 126 sessions, conditions=['sugd', 'fused']
+[18:39:44] === condition: sugd ===
+[18:55:43]   [20/126] epic_st_10-02-04-p-170-org-es termacc=1.000 (10/10)
+[18:59:44]   [40/126] epic_st_12-02-04-p-109-org-es termacc=0.875 (7/8)
+[19:07:11]   [60/126] epic_st_20-07-04-m-008-org-es termacc=1.000 (13/13)
+[19:09:31]   [80/126] epic_st_21-07-04-p-006-org-es termacc=1.000 (3/3)
+[19:14:20]   [100/126] epic_st_25-02-04-p-034-org-es termacc=0.833 (5/6)
+[19:24:10]   [120/126] epic_st_31-03-04-m-023-org-es termacc=1.000 (28/28)
+[19:26:04]   [126/126] epic_st_31-03-04-m-054-org-es termacc=0.800 (4/5)
+[19:26:18]   RESULT [sugd]: TermAcc=0.8524 (1374/1612) COMET-Kiwi=0.5252 BLEU=16.74 chrF=59.14 vs-baseline-delta=-0.0062 p=0.2528 [2794s]
+[19:26:18]   Written: /mnt/thau08a/aguragain/TFM/experiments/exp02_discovery_fusion/results/sugd_2026-08-23_18-39-31.json
+[19:26:18] === condition: fused ===
+[19:34:39]   [20/126] epic_st_10-02-04-p-170-org-es termacc=0.947 (18/19)
+[19:40:09]   [40/126] epic_st_12-02-04-p-109-org-es termacc=0.778 (14/18)
+[19:48:22]   [60/126] epic_st_20-07-04-m-008-org-es termacc=1.000 (25/25)
+[19:51:15]   [80/126] epic_st_21-07-04-p-006-org-es termacc=0.917 (11/12)
+[19:56:26]   [100/126] epic_st_25-02-04-p-034-org-es termacc=0.833 (10/12)
+[20:02:28]   [120/126] epic_st_31-03-04-m-023-org-es termacc=0.968 (30/31)
+[20:03:47]   [126/126] epic_st_31-03-04-m-054-org-es termacc=0.933 (14/15)
+[20:03:52]   RESULT [fused]: TermAcc=0.8162 (2074/2541) COMET-Kiwi=0.5183 BLEU=16.63 chrF=59.00 vs-baseline-delta=-0.0132 p=0.0530 [2254s]
+[20:03:52]   Written: /mnt/thau08a/aguragain/TFM/experiments/exp02_discovery_fusion/results/fused_2026-08-23_18-39-31.json

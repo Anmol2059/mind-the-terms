@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_31-03-04-m-041-org-es",
+ "rows": [
+  {
+   "term": "Chávez",
+   "D": 0.9998645366708995,
+   "R": 1.0,
+   "C": 0.2720604688302873,
+   "U": 0.27202361461346286,
+   "debug": {
+    "p_biased": 0.5459506309966485,
+    "p_unbiased": 0.27389016216636125,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "hecho",
+   "D": 0.9999842704439262,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "cumbre",
+   "D": 0.9750602936384016,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.573579424794561,
+    "p_unbiased": 0.7448325643224974,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "inseguridad",
+   "D": 0.9509477715553668,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "terrorista",
+   "D": 0.9435948988364447,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "primavera",
+   "D": 0.9380818689263842,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8997548609472985,
+    "p_unbiased": 0.9228645871509136,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "evidentes",
+   "D": 0.9243674358219495,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "hemiciclo",
+   "D": 0.889053936681128,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "consecuencias",
+   "D": 0.8800820907876113,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9959371284502437,
+    "p_unbiased": 0.998468248186309,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "padecido",
+   "D": 0.8721054367431927,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "recalcitrantes",
+   "D": 0.85901238703955,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "habido",
+   "D": 0.8404449237793792,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "vasco",
+   "D": 0.9308143776098257,
+   "R": 0.8571428571428572,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "incertidumbre",
+   "D": 0.7953217840594646,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.969649204856726,
+    "p_unbiased": 0.9786394137012413,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "ciudadanos",
+   "D": 0.9239593883805002,
+   "R": 0.8571428571428572,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9994026499017958,
+    "p_unbiased": 0.9997525605375635,
+    "chunk": 0
+   }
+  }
+ ]
+}

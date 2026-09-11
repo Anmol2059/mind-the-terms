@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_09-02-04-p-007-org-es",
+  "event_id": "epic_09-02-04-p",
+  "specific_topic": "Order of business",
+  "candidates": [
+    {
+      "word": "Señor",
+      "score": 2.2468442916870117
+    },
+    {
+      "word": "presidente",
+      "score": 1.4225103594362736
+    },
+    {
+      "word": "transforme",
+      "score": 1.2810094356536865
+    },
+    {
+      "word": "Kirchner",
+      "score": 0.9994864435866475
+    },
+    {
+      "word": "reporter",
+      "score": 0.7151492238044739
+    },
+    {
+      "word": "posible",
+      "score": 0.5365063846111298
+    },
+    {
+      "word": "pase",
+      "score": 0.5358984731137753
+    },
+    {
+      "word": "trabajo",
+      "score": 0.38198204757645726
+    },
+    {
+      "word": "tiempo",
+      "score": 0.11470216512680054
+    },
+    {
+      "word": "directiva",
+      "score": 0.08746940101264045
+    },
+    {
+      "word": "iniciativa",
+      "score": 0.06105891462842313
+    },
+    {
+      "word": "favor",
+      "score": 0.03527487115934491
+    },
+    {
+      "word": "mañana",
+      "score": 0.030622286460129544
+    },
+    {
+      "word": "informe",
+      "score": 0.030010991511517204
+    },
+    {
+      "word": "votara",
+      "score": 0.026718656765297055
+    },
+    {
+      "word": "querría",
+      "score": 0.024215888930484653
+    },
+    {
+      "word": "miércoles",
+      "score": 0.017285098061256575
+    },
+    {
+      "word": "solicitarle",
+      "score": 0.01715429115574807
+    },
+    {
+      "word": "martes",
+      "score": 0.014207858170266263
+    },
+    {
+      "word": "votación",
+      "score": 0.011319108492898522
+    },
+    {
+      "word": "continuar",
+      "score": 0.0033924104645848274
+    },
+    {
+      "word": "preparatorias",
+      "score": 0.0030794799749855883
+    },
+    {
+      "word": "votarse",
+      "score": 0.0026368118706159294
+    },
+    {
+      "word": "Diversos",
+      "score": 0.0025958493943107896
+    },
+    {
+      "word": "gustaría",
+      "score": 0.0020959940738976
+    },
+    {
+      "word": "necesitan",
+      "score": 0.002060511236777529
+    },
+    {
+      "word": "reuniones",
+      "score": 0.0020552756104734726
+    },
+    {
+      "word": "trabajando",
+      "score": 0.0010387660004198551
+    },
+    {
+      "word": "acuerdos",
+      "score": 0.0010341262871709962
+    },
+    {
+      "word": "solicito",
+      "score": 0.0008081163978204131
+    }
+  ]
+}

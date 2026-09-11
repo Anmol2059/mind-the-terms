@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.85it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.69it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.63it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.31it/s]
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+Condition: fused_sugd_gemini
+Loaded 126 sessions. Exact-match TermAcc = 1929/2234 = 0.8635
+119 distinct (session, term) miss cases to judge (139 total missed occurrences)
+Judging 119 miss cases with gemini-3.6-flash...
+  [25/119] epic_st_10-02-04-p-194-org-es term='the letter' -> still miss (5.26s/case)
+  [50/119] epic_st_20-04-04-m-040-org-es term='safety and security' -> HIT  quote='safety in the sense of sûreté and in the sense of sécurité' (4.76s/case)
+  [75/119] epic_st_21-07-04-m-039-org-es term='netherlands' -> HIT  quote='Dutch' (4.53s/case)
+  [100/119] epic_st_25-02-04-p-047-org-es term='you can' -> still miss (4.97s/case)
+  [119/119] epic_st_31-03-04-m-054-org-es term='to respect' -> HIT  quote='respecting' (4.89s/case)
+
+Checking 150 exact-match HITS for genuineness (out of 802 distinct hit cases)...
+  [25/150] epic_st_25-02-04-p-024-org-es term='budgetary guidelines' -> GENUINE (2.56s/case)
+  [50/150] epic_st_20-04-04-m-064-org-es term='road transport' -> GENUINE (2.58s/case)
+  [75/150] epic_st_10-02-04-p-156-org-es term='change' -> GENUINE (2.53s/case)
+  [100/150] epic_st_22-07-04-m-050-org-es term='groups' -> GENUINE (2.54s/case)
+  [125/150] epic_st_12-02-04-p-089-org-es term='minutes' -> GENUINE (2.51s/case)
+  [150/150] epic_st_22-07-04-m-048-org-es term='example' -> GENUINE (2.52s/case)
+
+RESULT: 84/119 miss cases (88 occurrences) judged as semantically correct by the LLM judge.
+        0/150 sampled hits judged coincidental (0.0% estimated rate, ~0 occurrences extrapolated across all 1929 exact hits)
+Exact-match TermAcc:    1929/2234 = 0.8635
+Semantic-aware TermAcc: 2017/2234 = 0.9029  (miss-recovery minus estimated false positives)
+Written: /mnt/thau08a/aguragain/TFM/experiments/exp14_llm_judge_semantic_termacc/results/llm_judge_semantic_termacc_fused_sugd_gemini_2026-08-28_19-51-03.json

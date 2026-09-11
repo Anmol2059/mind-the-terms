@@ -1,0 +1,31 @@
+{
+ "model": "openai/whisper-small",
+ "glossary": "fused_sugd_llm",
+ "n_sessions": 3,
+ "note": "grounded TermAcc vs interpreter reference; dynamic policy excluded (needs per-model COMET-Kiwi-delta ranking)",
+ "arms": {
+  "baseline": {
+   "term_acc": 1.0,
+   "hits": 2,
+   "total": 2
+  },
+  "prompt": {
+   "term_acc": 1.0,
+   "delta": 0.0,
+   "p": 1.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "logit": {
+   "term_acc": 1.0,
+   "delta": 0.0,
+   "p": 1.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

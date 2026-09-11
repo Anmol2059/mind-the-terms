@@ -1,0 +1,9 @@
+[05:01:27] exp12 ASR-side push check: glossary=fused_sugd_llm_grounded shard 1/2, 63/126 sessions
+[05:03:57]   [10/63] epic_st_10-02-04-p-170-org-es (15.0s/session)
+[05:07:13]   [20/63] epic_st_12-02-04-p-109-org-es (17.3s/session)
+[05:11:28]   [30/63] epic_st_20-07-04-m-008-org-es (20.0s/session)
+[05:12:20]   [40/63] epic_st_21-07-04-p-006-org-es (16.3s/session)
+[05:14:04]   [50/63] epic_st_25-02-04-p-034-org-es (15.1s/session)
+[05:18:23]   [60/63] epic_st_31-03-04-m-023-org-es (16.9s/session)
+[05:19:11]   [63/63] epic_st_31-03-04-m-054-org-es (16.9s/session)
+[05:19:11] Shard 1/2 done: 63 sessions -> /mnt/thau08a/aguragain/TFM/experiments/exp12_asr_side_push_check/results/.checkpoint_asr_side_fused_sugd_llm_grounded_shard1of2.json

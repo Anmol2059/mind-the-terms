@@ -1,0 +1,4 @@
+[18:54:37] exp04 dynamic policy (tau=0.0, beta=500.0, top_n=6): 2 sessions
+[18:57:25]   [2/2] epic_st_01-04-04-m-028-org-es termacc=0.929 prompt_tier=30 logit_tier=0 (81.8s/session avg)
+[18:57:27] RESULT [dynamic tau=0.0 beta=500.0]: TermAcc=0.9375 (15/16) COMET-Kiwi=0.7836 BLEU=15.07 chrF=54.74 vs-baseline-delta=-0.0025 p=0.5010 avg_prompt_tier=30.0 avg_logit_tier=0.0 [166s]
+[18:57:27] Written: /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/dynamic_tau0.0_beta500.0_2026-08-23_18-54-37.json

@@ -1,0 +1,44 @@
+{
+  "source_text_id": "epic_st_10-03-04-m-008-org-es",
+  "event_id": "epic_10-03-04-m",
+  "specific_topic": "Preparation of the European Council (Brussels, 25-26 March 2004) Â Follow-up to the IGC",
+  "candidates": [
+    "consejo europeo",
+    "constitución europea",
+    "eurobarómetro",
+    "parlamento",
+    "unión europea"
+  ],
+  "detail": [
+    {
+      "original": "consejo europeo",
+      "grounded": "consejo europeo",
+      "how": "as-is"
+    },
+    {
+      "original": "igc",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "constitución europea",
+      "grounded": "constitución europea",
+      "how": "as-is"
+    },
+    {
+      "original": "eurobarómetro",
+      "grounded": "eurobarómetro",
+      "how": "as-is"
+    },
+    {
+      "original": "parlamento",
+      "grounded": "parlamento",
+      "how": "as-is"
+    },
+    {
+      "original": "unión europea",
+      "grounded": "unión europea",
+      "how": "as-is"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_12-02-04-p-104-org-es",
+  "event_id": "epic_12-02-04-p",
+  "specific_topic": "Commission strategy on services of general interest (SGI), Implementation of Directive 73/239/EEC by the United Kingdom between 1978 and 2001 (Lloyd's)",
+  "candidates": [
+    {
+      "word": "comisión",
+      "score": 0.5003114724405173,
+      "entropy": 0.0009914460824802518,
+      "disagreement": 0.6
+    },
+    {
+      "word": "seis",
+      "score": 0.5,
+      "entropy": 1.5014605522155762,
+      "disagreement": 0.0
+    },
+    {
+      "word": "oral",
+      "score": 0.22823289425042712,
+      "entropy": 0.6853958964347839,
+      "disagreement": 0.0
+    },
+    {
+      "word": "europeos",
+      "score": 0.16704976473450195,
+      "entropy": 0.0012065241462551057,
+      "disagreement": 0.2
+    },
+    {
+      "word": "directiva",
+      "score": 0.10654749689501312,
+      "entropy": 0.319997914833948,
+      "disagreement": 0.0
+    },
+    {
+      "word": "orden",
+      "score": 0.10347788778723271,
+      "entropy": 0.31078046560287476,
+      "disagreement": 0.0
+    },
+    {
+      "word": "autor",
+      "score": 0.06475136696406439,
+      "entropy": 0.1944921282120049,
+      "disagreement": 0.0
+    },
+    {
+      "word": "europeo",
+      "score": 0.04940102607903447,
+      "entropy": 0.1483979895710945,
+      "disagreement": 0.0
+    },
+    {
+      "word": "gracias",
+      "score": 0.03752408765679008,
+      "entropy": 0.11273381439968944,
+      "disagreement": 0.0
+    },
+    {
+      "word": "aplicación",
+      "score": 0.026698226902260962,
+      "entropy": 0.08022582449484617,
+      "disagreement": 0.0
+    },
+    {
+      "word": "durante",
+      "score": 0.013965379046630358,
+      "entropy": 0.04199151694774628,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.013382792394387217,
+      "entropy": 0.04024212062358856,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sobre",
+      "score": 0.011445398993630368,
+      "entropy": 0.03442449867725372,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ahora",
+      "score": 0.01053384441676625,
+      "entropy": 0.03168727457523346,
+      "disagreement": 0.0
+    },
+    {
+      "word": "demócratas",
+      "score": 0.009917620090663954,
+      "entropy": 0.029836870748113142,
+      "disagreement": 0.0
+    },
+    {
+      "word": "muchas",
+      "score": 0.009042069635783256,
+      "entropy": 0.027207760140299797,
+      "disagreement": 0.0
+    },
+    {
+      "word": "tiene",
+      "score": 0.0072870527782397405,
+      "entropy": 0.0219377800822258,
+      "disagreement": 0.0
+    },
+    {
+      "word": "73239",
+      "score": 0.0068832394960666,
+      "entropy": 0.02072520600631833,
+      "disagreement": 0.0
+    },
+    {
+      "word": "partido",
+      "score": 0.0055629205789982615,
+      "entropy": 0.016760540747782215,
+      "disagreement": 0.0
+    },
+    {
+      "word": "grupo",
+      "score": 0.005440727681431998,
+      "entropy": 0.016393618840083946,
+      "disagreement": 0.0
+    }
+  ]
+}

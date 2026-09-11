@@ -1,0 +1,174 @@
+{
+ "source_text_id": "epic_st_08-03-04-p-014-org-es",
+ "rows": [
+  {
+   "term": "mini-debate",
+   "D": 0.8993899638779407,
+   "R": 1.0,
+   "C": 0.166048025802792,
+   "U": 0.14934192792877646,
+   "debug": {
+    "p_biased": 0.9592221787921988,
+    "p_unbiased": 0.7931741529894069,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "igualdad",
+   "D": 0.7419807015582865,
+   "R": 1.0,
+   "C": 0.0044040980673581975,
+   "U": 0.0032677557737499294,
+   "debug": {
+    "p_biased": 0.9927360828395574,
+    "p_unbiased": 0.9883319847721992,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "estar",
+   "D": 0.9593832249881602,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "siguientes",
+   "D": 0.8272884445804795,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "reconocimiento",
+   "D": 0.7282782063019697,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "informes",
+   "D": 0.7133178369295604,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "avanza",
+   "D": 0.681677509638658,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "mantenga",
+   "D": 0.6550900088965136,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Napolitano",
+   "D": 0.6021884984172662,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "institución",
+   "D": 0.5755501619655642,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "llamada",
+   "D": 0.5527036336385999,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "conseguir",
+   "D": 0.5286654049613948,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "mujer",
+   "D": 0.595366925542337,
+   "R": 0.8,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9880315065383911,
+    "p_unbiased": 0.9904817938804626,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "camino",
+   "D": 0.47367320056397666,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "hacer",
+   "D": 0.45937296313086656,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9949280023574829,
+    "p_unbiased": 0.9955193996429443,
+    "chunk": 0
+   }
+  }
+ ]
+}

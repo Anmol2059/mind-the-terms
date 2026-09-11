@@ -1,0 +1,172 @@
+{
+ "source_text_id": "epic_st_08-03-04-p-072-org-es",
+ "rows": [
+  {
+   "term": "DAFNE",
+   "D": 0.823610021487322,
+   "R": 1.0,
+   "C": 0.0029885751959372042,
+   "U": 0.002461420481342318,
+   "debug": {
+    "p_biased": 0.9786390360808965,
+    "p_unbiased": 0.9756504608849593,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "todavía",
+   "D": 0.9998318958717284,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "están",
+   "D": 0.999551226320921,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "nuevos",
+   "D": 0.9984142494224924,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "discapacitas",
+   "D": 0.9920197022184105,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "introduce",
+   "D": 0.9303763873257666,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "cotizaciones",
+   "D": 0.8022544813842774,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "nueve",
+   "D": 0.7934250534166597,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.4978701377628092,
+    "p_unbiased": 0.6721526523430348,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "preventivas",
+   "D": 0.7502161747518509,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Tengo",
+   "D": 0.7124809160072104,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "abogados",
+   "D": 0.6761507021655838,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "dependientes",
+   "D": 0.6088359076788844,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "fomentar",
+   "D": 0.5980308810594597,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "parcial",
+   "D": 0.5926437822218509,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "intercambio",
+   "D": 0.5901333455570444,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  }
+ ]
+}

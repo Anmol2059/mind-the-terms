@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_08-03-04-p-031-org-es",
+  "event_id": "epic_08-03-04-p",
+  "specific_topic": "Order of business",
+  "candidates": [
+    {
+      "word": "señor",
+      "score": 0.52655625535125,
+      "entropy": 1.415637731552124,
+      "disagreement": 0.6
+    },
+    {
+      "word": "paten",
+      "score": 0.4005235046770663,
+      "entropy": 0.003289104972888405,
+      "disagreement": 0.8
+    },
+    {
+      "word": "espero",
+      "score": 0.30135451696165527,
+      "entropy": 0.00848162267357111,
+      "disagreement": 0.6
+    },
+    {
+      "word": "paten",
+      "score": 0.20690943161010442,
+      "entropy": 0.04319108867396911,
+      "disagreement": 0.4
+    },
+    {
+      "word": "andina",
+      "score": 0.20016350613749284,
+      "entropy": 0.0010396811994723976,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comunidad",
+      "score": 0.11742112051905385,
+      "entropy": 0.7337150573730469,
+      "disagreement": 0.0
+    },
+    {
+      "word": "grupo",
+      "score": 0.10105259251115592,
+      "entropy": 0.006595070473849773,
+      "disagreement": 0.2
+    },
+    {
+      "word": "pediría",
+      "score": 0.10072229984714003,
+      "entropy": 0.004531261627562344,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisario",
+      "score": 0.08954811589453512,
+      "entropy": 0.5595526862889528,
+      "disagreement": 0.0
+    },
+    {
+      "word": "funciona",
+      "score": 0.08740836617838207,
+      "entropy": 0.5461826212704182,
+      "disagreement": 0.0
+    },
+    {
+      "word": "responsable",
+      "score": 0.06486996035071277,
+      "entropy": 0.40535308917363483,
+      "disagreement": 0.0
+    },
+    {
+      "word": "presencia",
+      "score": 0.053081499310753226,
+      "entropy": 0.3316937778145075,
+      "disagreement": 0.0
+    },
+    {
+      "word": "estar",
+      "score": 0.05215843267730662,
+      "entropy": 0.3259260654449463,
+      "disagreement": 0.0
+    },
+    {
+      "word": "quisiera",
+      "score": 0.025736271689755345,
+      "entropy": 0.16082918160524665,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.01703968689784885,
+      "entropy": 0.10648922622203827,
+      "disagreement": 0.0
+    },
+    {
+      "word": "central",
+      "score": 0.016714610638369723,
+      "entropy": 0.10445801168680191,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ulterior",
+      "score": 0.009581793950633823,
+      "entropy": 0.05988914358022157,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ser",
+      "score": 0.004931656270012743,
+      "entropy": 0.030833108350634575,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.0037135071395812914,
+      "entropy": 0.023221595212817192,
+      "disagreement": 0.0
+    },
+    {
+      "word": "diálogo",
+      "score": 0.003120217114538601,
+      "entropy": 0.019514467154901165,
+      "disagreement": 0.0
+    }
+  ]
+}

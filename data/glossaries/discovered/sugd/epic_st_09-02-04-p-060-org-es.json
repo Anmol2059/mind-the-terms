@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_09-02-04-p-060-org-es",
+  "event_id": "epic_09-02-04-p",
+  "specific_topic": "Credit rating agencies, Organisation of working time",
+  "candidates": [
+    {
+      "word": "cerc",
+      "score": 1.0,
+      "entropy": 0.8088563680648804,
+      "disagreement": 1.0
+    },
+    {
+      "word": "debate",
+      "score": 0.5021788354935021,
+      "entropy": 0.2057703137397766,
+      "disagreement": 0.8
+    },
+    {
+      "word": "partir",
+      "score": 0.46614588294331927,
+      "entropy": 0.7540929913520813,
+      "disagreement": 0.2
+    },
+    {
+      "word": "cerrado",
+      "score": 0.264617337754598,
+      "entropy": 0.4280947200022638,
+      "disagreement": 0.2
+    },
+    {
+      "word": "día",
+      "score": 0.2590312099105572,
+      "entropy": 0.014651374891400337,
+      "disagreement": 0.6
+    },
+    {
+      "word": "informe",
+      "score": 0.20066875769772163,
+      "entropy": 0.32464968925341964,
+      "disagreement": 0.2
+    },
+    {
+      "word": "horas",
+      "score": 0.15173556791901713,
+      "entropy": 0.24549397826194763,
+      "disagreement": 0.2
+    },
+    {
+      "word": "señor",
+      "score": 0.13884444637703025,
+      "entropy": 0.22464093565940857,
+      "disagreement": 0.2
+    },
+    {
+      "word": "mañana",
+      "score": 0.1357838908297768,
+      "entropy": 0.017486561089754105,
+      "disagreement": 0.4
+    },
+    {
+      "word": "sociales",
+      "score": 0.12958788744558988,
+      "entropy": 0.007463730871677399,
+      "disagreement": 0.4
+    },
+    {
+      "word": "asuntos",
+      "score": 0.1293350587631369,
+      "entropy": 0.2092582814511843,
+      "disagreement": 0.2
+    },
+    {
+      "word": "procederá",
+      "score": 0.12268701871886496,
+      "entropy": 0.19850422395393252,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ponente",
+      "score": 0.08689763111453923,
+      "entropy": 0.1406102988985367,
+      "disagreement": 0.2
+    },
+    {
+      "word": "palabra",
+      "score": 0.07277947966167875,
+      "entropy": 0.11777237802743912,
+      "disagreement": 0.2
+    },
+    {
+      "word": "comisaria",
+      "score": 0.0675608590231364,
+      "entropy": 0.10933058976661414,
+      "disagreement": 0.2
+    },
+    {
+      "word": "muchas",
+      "score": 0.05424940901259852,
+      "entropy": 0.087797611951828,
+      "disagreement": 0.2
+    },
+    {
+      "word": "nombre",
+      "score": 0.05302990901052859,
+      "entropy": 0.08582491427659988,
+      "disagreement": 0.2
+    },
+    {
+      "word": "señora",
+      "score": 0.05098448494437619,
+      "entropy": 0.08251617848873138,
+      "disagreement": 0.2
+    },
+    {
+      "word": "tiempo",
+      "score": 0.04829687405909101,
+      "entropy": 0.07816862314939499,
+      "disagreement": 0.2
+    },
+    {
+      "word": "cercas",
+      "score": 0.03393354164464592,
+      "entropy": 0.05493409062425295,
+      "disagreement": 0.2
+    }
+  ]
+}

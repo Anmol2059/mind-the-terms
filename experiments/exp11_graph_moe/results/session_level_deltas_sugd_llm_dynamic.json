@@ -1,0 +1,1262 @@
+[
+  {
+    "source_text_id": "epic_st_01-04-04-m-006-org-es",
+    "baseline_comet_kiwi": 0.8048604726791382,
+    "injected_comet_kiwi": 0.7982461452484131,
+    "session_delta": -0.006614327430725098,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 21.0
+  },
+  {
+    "source_text_id": "epic_st_01-04-04-m-028-org-es",
+    "baseline_comet_kiwi": 0.7673977613449097,
+    "injected_comet_kiwi": 0.7585276365280151,
+    "session_delta": -0.008870124816894531,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9090909090909091,
+    "source_duration_sec": 68.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-014-org-es",
+    "baseline_comet_kiwi": 0.8082075119018555,
+    "injected_comet_kiwi": 0.8112358450889587,
+    "session_delta": 0.0030283331871032715,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8,
+    "source_duration_sec": 72.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-020-org-es",
+    "baseline_comet_kiwi": 0.7727546691894531,
+    "injected_comet_kiwi": 0.7835534811019897,
+    "session_delta": 0.010798811912536621,
+    "n_prompt_tier": 18,
+    "n_logit_tier": 5,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 50.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-031-org-es",
+    "baseline_comet_kiwi": 0.6927956342697144,
+    "injected_comet_kiwi": 0.6806588172912598,
+    "session_delta": -0.01213681697845459,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 38.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-054-org-es",
+    "baseline_comet_kiwi": 0.7871223092079163,
+    "injected_comet_kiwi": 0.7881021499633789,
+    "session_delta": 0.0009798407554626465,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 58.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-057-org-es",
+    "baseline_comet_kiwi": 0.7849391102790833,
+    "injected_comet_kiwi": 0.7866150140762329,
+    "session_delta": 0.0016759037971496582,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 61.0
+  },
+  {
+    "source_text_id": "epic_st_08-03-04-p-072-org-es",
+    "baseline_comet_kiwi": 0.5236084461212158,
+    "injected_comet_kiwi": 0.48018428683280945,
+    "session_delta": -0.04342415928840637,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 1,
+    "term_acc_score": 0.8333333333333334,
+    "source_duration_sec": 253.0
+  },
+  {
+    "source_text_id": "epic_st_09-02-04-p-007-org-es",
+    "baseline_comet_kiwi": 0.5209614038467407,
+    "injected_comet_kiwi": 0.5576392412185669,
+    "session_delta": 0.03667783737182617,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.46153846153846156,
+    "source_duration_sec": 127.0
+  },
+  {
+    "source_text_id": "epic_st_09-02-04-p-060-org-es",
+    "baseline_comet_kiwi": 0.6909684538841248,
+    "injected_comet_kiwi": 0.6698231101036072,
+    "session_delta": -0.021145343780517578,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8571428571428571,
+    "source_duration_sec": 23.0
+  },
+  {
+    "source_text_id": "epic_st_09-02-04-p-063-org-es",
+    "baseline_comet_kiwi": 0.3587813675403595,
+    "injected_comet_kiwi": 0.3348424434661865,
+    "session_delta": -0.023938924074172974,
+    "n_prompt_tier": 18,
+    "n_logit_tier": 4,
+    "term_acc_score": 0.7222222222222222,
+    "source_duration_sec": 375.0
+  },
+  {
+    "source_text_id": "epic_st_09-03-04-m-029-org-es",
+    "baseline_comet_kiwi": 0.45775434374809265,
+    "injected_comet_kiwi": 0.45118510723114014,
+    "session_delta": -0.006569236516952515,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.0,
+    "source_duration_sec": 155.0
+  },
+  {
+    "source_text_id": "epic_st_09-03-04-m-038-org-es",
+    "baseline_comet_kiwi": 0.37342149019241333,
+    "injected_comet_kiwi": 0.40725404024124146,
+    "session_delta": 0.033832550048828125,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8181818181818182,
+    "source_duration_sec": 224.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-m-058-org-es",
+    "baseline_comet_kiwi": 0.5205001831054688,
+    "injected_comet_kiwi": 0.5205001831054688,
+    "session_delta": 0.0,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7142857142857143,
+    "source_duration_sec": 148.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-m-074-org-es",
+    "baseline_comet_kiwi": 0.32767561078071594,
+    "injected_comet_kiwi": 0.31728389859199524,
+    "session_delta": -0.010391712188720703,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7575757575757576,
+    "source_duration_sec": 1512.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-156-org-es",
+    "baseline_comet_kiwi": 0.34445372223854065,
+    "injected_comet_kiwi": 0.34445372223854065,
+    "session_delta": 0.0,
+    "n_prompt_tier": 20,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 210.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-159-org-es",
+    "baseline_comet_kiwi": 0.7840553522109985,
+    "injected_comet_kiwi": 0.8260035514831543,
+    "session_delta": 0.04194819927215576,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 25.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-164-org-es",
+    "baseline_comet_kiwi": 0.335346519947052,
+    "injected_comet_kiwi": 0.316977322101593,
+    "session_delta": -0.018369197845458984,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9166666666666666,
+    "source_duration_sec": 201.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-165-org-es",
+    "baseline_comet_kiwi": 0.40571528673171997,
+    "injected_comet_kiwi": 0.4055355489253998,
+    "session_delta": -0.00017973780632019043,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 6,
+    "term_acc_score": 0.875,
+    "source_duration_sec": 202.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-170-org-es",
+    "baseline_comet_kiwi": 0.3791511058807373,
+    "injected_comet_kiwi": 0.3791511058807373,
+    "session_delta": 0.0,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 157.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-173-org-es",
+    "baseline_comet_kiwi": 0.6847559809684753,
+    "injected_comet_kiwi": 0.6750086545944214,
+    "session_delta": -0.009747326374053955,
+    "n_prompt_tier": 16,
+    "n_logit_tier": 6,
+    "term_acc_score": 0.8333333333333334,
+    "source_duration_sec": 73.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-183-org-es",
+    "baseline_comet_kiwi": 0.3603849411010742,
+    "injected_comet_kiwi": 0.33266040682792664,
+    "session_delta": -0.027724534273147583,
+    "n_prompt_tier": 19,
+    "n_logit_tier": 4,
+    "term_acc_score": 0.9278350515463918,
+    "source_duration_sec": 358.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-191-org-es",
+    "baseline_comet_kiwi": 0.4672389328479767,
+    "injected_comet_kiwi": 0.46821075677871704,
+    "session_delta": 0.0009718239307403564,
+    "n_prompt_tier": 28,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9285714285714286,
+    "source_duration_sec": 117.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-194-org-es",
+    "baseline_comet_kiwi": 0.6907628774642944,
+    "injected_comet_kiwi": 0.7138363122940063,
+    "session_delta": 0.023073434829711914,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 82.0
+  },
+  {
+    "source_text_id": "epic_st_10-02-04-p-202-org-es",
+    "baseline_comet_kiwi": 0.44025126099586487,
+    "injected_comet_kiwi": 0.44025126099586487,
+    "session_delta": 0.0,
+    "n_prompt_tier": 27,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8666666666666667,
+    "source_duration_sec": 133.0
+  },
+  {
+    "source_text_id": "epic_st_10-03-04-m-008-org-es",
+    "baseline_comet_kiwi": 0.3367527723312378,
+    "injected_comet_kiwi": 0.360400915145874,
+    "session_delta": 0.02364814281463623,
+    "n_prompt_tier": 26,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8888888888888888,
+    "source_duration_sec": 344.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-017-org-es",
+    "baseline_comet_kiwi": 0.36147210001945496,
+    "injected_comet_kiwi": 0.3724190890789032,
+    "session_delta": 0.010946989059448242,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7272727272727273,
+    "source_duration_sec": 208.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-022-org-es",
+    "baseline_comet_kiwi": 0.3834793269634247,
+    "injected_comet_kiwi": 0.3834793269634247,
+    "session_delta": 0.0,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9710144927536232,
+    "source_duration_sec": 305.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-032-org-es",
+    "baseline_comet_kiwi": 0.4318697154521942,
+    "injected_comet_kiwi": 0.4376697838306427,
+    "session_delta": 0.005800068378448486,
+    "n_prompt_tier": 28,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9393939393939394,
+    "source_duration_sec": 202.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-035-org-es",
+    "baseline_comet_kiwi": 0.3848021924495697,
+    "injected_comet_kiwi": 0.38346776366233826,
+    "session_delta": -0.0013344287872314453,
+    "n_prompt_tier": 29,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.85,
+    "source_duration_sec": 187.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-041-org-es",
+    "baseline_comet_kiwi": 0.7344744801521301,
+    "injected_comet_kiwi": 0.7384297847747803,
+    "session_delta": 0.0039553046226501465,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 46.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-m-054-org-es",
+    "baseline_comet_kiwi": 0.7748556137084961,
+    "injected_comet_kiwi": 0.7550289630889893,
+    "session_delta": -0.019826650619506836,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.3333333333333333,
+    "source_duration_sec": 104.0
+  },
+  {
+    "source_text_id": "epic_st_11-02-04-p-123-org-es",
+    "baseline_comet_kiwi": 0.4968988001346588,
+    "injected_comet_kiwi": 0.4860745072364807,
+    "session_delta": -0.0108242928981781,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 196.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-m-010-org-es",
+    "baseline_comet_kiwi": 0.48440244793891907,
+    "injected_comet_kiwi": 0.47943219542503357,
+    "session_delta": -0.004970252513885498,
+    "n_prompt_tier": 28,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8333333333333334,
+    "source_duration_sec": 143.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-m-028-org-es",
+    "baseline_comet_kiwi": 0.7833545207977295,
+    "injected_comet_kiwi": 0.7697466611862183,
+    "session_delta": -0.01360785961151123,
+    "n_prompt_tier": 20,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 27.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-m-038-org-es",
+    "baseline_comet_kiwi": 0.5718125700950623,
+    "injected_comet_kiwi": 0.5569121241569519,
+    "session_delta": -0.014900445938110352,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 130.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-p-086-org-es",
+    "baseline_comet_kiwi": 0.8435524702072144,
+    "injected_comet_kiwi": 0.8435524702072144,
+    "session_delta": 0.0,
+    "n_prompt_tier": 15,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.5714285714285714,
+    "source_duration_sec": 9.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-p-089-org-es",
+    "baseline_comet_kiwi": 0.7351246476173401,
+    "injected_comet_kiwi": 0.6693129539489746,
+    "session_delta": -0.06581169366836548,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 39.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-p-104-org-es",
+    "baseline_comet_kiwi": 0.7922515869140625,
+    "injected_comet_kiwi": 0.7884958982467651,
+    "session_delta": -0.0037556886672973633,
+    "n_prompt_tier": 27,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 27.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-p-109-org-es",
+    "baseline_comet_kiwi": 0.39567387104034424,
+    "injected_comet_kiwi": 0.3309333324432373,
+    "session_delta": -0.06474053859710693,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6153846153846154,
+    "source_duration_sec": 177.0
+  },
+  {
+    "source_text_id": "epic_st_12-02-04-p-112-org-es",
+    "baseline_comet_kiwi": 0.8383080363273621,
+    "injected_comet_kiwi": 0.8272766470909119,
+    "session_delta": -0.011031389236450195,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.5714285714285714,
+    "source_duration_sec": 20.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-012-org-es",
+    "baseline_comet_kiwi": 0.35447612404823303,
+    "injected_comet_kiwi": 0.35229507088661194,
+    "session_delta": -0.0021810531616210938,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 768.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-013-org-es",
+    "baseline_comet_kiwi": 0.35774627327919006,
+    "injected_comet_kiwi": 0.29029324650764465,
+    "session_delta": -0.06745302677154541,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.5625,
+    "source_duration_sec": 255.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-016-org-es",
+    "baseline_comet_kiwi": 0.3450314402580261,
+    "injected_comet_kiwi": 0.34802138805389404,
+    "session_delta": 0.00298994779586792,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8823529411764706,
+    "source_duration_sec": 196.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-021-org-es",
+    "baseline_comet_kiwi": 0.43874338269233704,
+    "injected_comet_kiwi": 0.43874338269233704,
+    "session_delta": 0.0,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 172.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-024-org-es",
+    "baseline_comet_kiwi": 0.5256080031394958,
+    "injected_comet_kiwi": 0.5330793261528015,
+    "session_delta": 0.007471323013305664,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 121.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-032-org-es",
+    "baseline_comet_kiwi": 0.36034485697746277,
+    "injected_comet_kiwi": 0.3580757677555084,
+    "session_delta": -0.0022690892219543457,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9166666666666666,
+    "source_duration_sec": 164.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-033-org-es",
+    "baseline_comet_kiwi": 0.5023273825645447,
+    "injected_comet_kiwi": 0.5023273825645447,
+    "session_delta": 0.0,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.625,
+    "source_duration_sec": 106.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-040-org-es",
+    "baseline_comet_kiwi": 0.2828369438648224,
+    "injected_comet_kiwi": 0.3576963543891907,
+    "session_delta": 0.07485941052436829,
+    "n_prompt_tier": 20,
+    "n_logit_tier": 3,
+    "term_acc_score": 0.782608695652174,
+    "source_duration_sec": 862.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-046-org-es",
+    "baseline_comet_kiwi": 0.4514212906360626,
+    "injected_comet_kiwi": 0.4527617394924164,
+    "session_delta": 0.0013404488563537598,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8333333333333334,
+    "source_duration_sec": 302.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-062-org-es",
+    "baseline_comet_kiwi": 0.44470593333244324,
+    "injected_comet_kiwi": 0.7755700349807739,
+    "session_delta": 0.3308641016483307,
+    "n_prompt_tier": 11,
+    "n_logit_tier": 3,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 39.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-064-org-es",
+    "baseline_comet_kiwi": 0.798081636428833,
+    "injected_comet_kiwi": 0.8221452236175537,
+    "session_delta": 0.024063587188720703,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8571428571428571,
+    "source_duration_sec": 19.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-065-org-es",
+    "baseline_comet_kiwi": 0.4000031650066376,
+    "injected_comet_kiwi": 0.3896900713443756,
+    "session_delta": -0.010313093662261963,
+    "n_prompt_tier": 28,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8947368421052632,
+    "source_duration_sec": 171.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-073-org-es",
+    "baseline_comet_kiwi": 0.7034299373626709,
+    "injected_comet_kiwi": 0.7662373781204224,
+    "session_delta": 0.06280744075775146,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 28.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-075-org-es",
+    "baseline_comet_kiwi": 0.7933499217033386,
+    "injected_comet_kiwi": 0.7933499217033386,
+    "session_delta": 0.0,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.875,
+    "source_duration_sec": 23.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-077-org-es",
+    "baseline_comet_kiwi": 0.364603191614151,
+    "injected_comet_kiwi": 0.3619548976421356,
+    "session_delta": -0.002648293972015381,
+    "n_prompt_tier": 26,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9166666666666666,
+    "source_duration_sec": 418.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-078-org-es",
+    "baseline_comet_kiwi": 0.8370915055274963,
+    "injected_comet_kiwi": 0.8273158669471741,
+    "session_delta": -0.009775638580322266,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8,
+    "source_duration_sec": 27.0
+  },
+  {
+    "source_text_id": "epic_st_20-04-04-m-081-org-es",
+    "baseline_comet_kiwi": 0.7230191826820374,
+    "injected_comet_kiwi": 0.7230191826820374,
+    "session_delta": 0.0,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 30.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-m-002-org-es",
+    "baseline_comet_kiwi": 0.4180338382720947,
+    "injected_comet_kiwi": 0.40011492371559143,
+    "session_delta": -0.017918914556503296,
+    "n_prompt_tier": 20,
+    "n_logit_tier": 3,
+    "term_acc_score": 0.6086956521739131,
+    "source_duration_sec": 312.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-m-008-org-es",
+    "baseline_comet_kiwi": 0.3444124162197113,
+    "injected_comet_kiwi": 0.35411337018013,
+    "session_delta": 0.009700953960418701,
+    "n_prompt_tier": 29,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 514.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-m-013-org-es",
+    "baseline_comet_kiwi": 0.8621902465820312,
+    "injected_comet_kiwi": 0.8621902465820312,
+    "session_delta": 0.0,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 12.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-m-018-org-es",
+    "baseline_comet_kiwi": 0.6140605211257935,
+    "injected_comet_kiwi": 0.6274611949920654,
+    "session_delta": 0.013400673866271973,
+    "n_prompt_tier": 20,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 46.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-001-org-es",
+    "baseline_comet_kiwi": 0.23810160160064697,
+    "injected_comet_kiwi": 0.24639356136322021,
+    "session_delta": 0.008291959762573242,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.975609756097561,
+    "source_duration_sec": 413.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-003-org-es",
+    "baseline_comet_kiwi": 0.638258159160614,
+    "injected_comet_kiwi": 0.6987051963806152,
+    "session_delta": 0.06044703722000122,
+    "n_prompt_tier": 7,
+    "n_logit_tier": 6,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 11.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-005-org-es",
+    "baseline_comet_kiwi": 0.7634055614471436,
+    "injected_comet_kiwi": 0.7583706378936768,
+    "session_delta": -0.005034923553466797,
+    "n_prompt_tier": 14,
+    "n_logit_tier": 6,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 31.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-007-org-es",
+    "baseline_comet_kiwi": 0.4627116024494171,
+    "injected_comet_kiwi": 0.37607982754707336,
+    "session_delta": -0.08663177490234375,
+    "n_prompt_tier": 8,
+    "n_logit_tier": 6,
+    "term_acc_score": 0.0,
+    "source_duration_sec": 31.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-008-org-es",
+    "baseline_comet_kiwi": 0.8266611099243164,
+    "injected_comet_kiwi": 0.8391691446304321,
+    "session_delta": 0.012508034706115723,
+    "n_prompt_tier": 18,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 17.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-009-org-es",
+    "baseline_comet_kiwi": 0.6441442966461182,
+    "injected_comet_kiwi": 0.6248213052749634,
+    "session_delta": -0.019322991371154785,
+    "n_prompt_tier": 17,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 19.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-010-org-es",
+    "baseline_comet_kiwi": 0.4494694173336029,
+    "injected_comet_kiwi": 0.5088762640953064,
+    "session_delta": 0.05940684676170349,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 165.0
+  },
+  {
+    "source_text_id": "epic_st_20-07-04-p-012-org-es",
+    "baseline_comet_kiwi": 0.5418375730514526,
+    "injected_comet_kiwi": 0.579623281955719,
+    "session_delta": 0.03778570890426636,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 2,
+    "term_acc_score": 0.9333333333333333,
+    "source_duration_sec": 71.0
+  },
+  {
+    "source_text_id": "epic_st_21-04-04-m-055-org-es",
+    "baseline_comet_kiwi": 0.4539513885974884,
+    "injected_comet_kiwi": 0.4554564654827118,
+    "session_delta": 0.0015050768852233887,
+    "n_prompt_tier": 29,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.88,
+    "source_duration_sec": 200.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-m-002-org-es",
+    "baseline_comet_kiwi": 0.6644440293312073,
+    "injected_comet_kiwi": 0.6397066116333008,
+    "session_delta": -0.024737417697906494,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6363636363636364,
+    "source_duration_sec": 125.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-m-004-org-es",
+    "baseline_comet_kiwi": 0.6646151542663574,
+    "injected_comet_kiwi": 0.6554984450340271,
+    "session_delta": -0.009116709232330322,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 43.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-m-031-org-es",
+    "baseline_comet_kiwi": 0.32596710324287415,
+    "injected_comet_kiwi": 0.3336407244205475,
+    "session_delta": 0.00767362117767334,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8181818181818182,
+    "source_duration_sec": 139.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-m-035-org-es",
+    "baseline_comet_kiwi": 0.8154011368751526,
+    "injected_comet_kiwi": 0.8154011368751526,
+    "session_delta": 0.0,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 1,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 18.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-m-039-org-es",
+    "baseline_comet_kiwi": 0.824489951133728,
+    "injected_comet_kiwi": 0.7369498610496521,
+    "session_delta": -0.08754009008407593,
+    "n_prompt_tier": 19,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 34.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-001-org-es",
+    "baseline_comet_kiwi": 0.7173183560371399,
+    "injected_comet_kiwi": 0.641880214214325,
+    "session_delta": -0.07543814182281494,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 47.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-003-org-es",
+    "baseline_comet_kiwi": 0.7147276401519775,
+    "injected_comet_kiwi": 0.6390625238418579,
+    "session_delta": -0.07566511631011963,
+    "n_prompt_tier": 10,
+    "n_logit_tier": 4,
+    "term_acc_score": 0.25,
+    "source_duration_sec": 16.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-005-org-es",
+    "baseline_comet_kiwi": 0.4103831350803375,
+    "injected_comet_kiwi": 0.4333433210849762,
+    "session_delta": 0.022960186004638672,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 151.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-006-org-es",
+    "baseline_comet_kiwi": 0.7246015071868896,
+    "injected_comet_kiwi": 0.7175393104553223,
+    "session_delta": -0.007062196731567383,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 40.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-007-org-es",
+    "baseline_comet_kiwi": 0.4621915817260742,
+    "injected_comet_kiwi": 0.4621915817260742,
+    "session_delta": 0.0,
+    "n_prompt_tier": 29,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 291.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-008-org-es",
+    "baseline_comet_kiwi": 0.49722346663475037,
+    "injected_comet_kiwi": 0.7604689598083496,
+    "session_delta": 0.26324549317359924,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.75,
+    "source_duration_sec": 41.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-030-org-es",
+    "baseline_comet_kiwi": 0.7465741634368896,
+    "injected_comet_kiwi": 0.6702796220779419,
+    "session_delta": -0.07629454135894775,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 1,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 50.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-042-org-es",
+    "baseline_comet_kiwi": 0.3098158836364746,
+    "injected_comet_kiwi": 0.31507256627082825,
+    "session_delta": 0.005256682634353638,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 6,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 221.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-044-org-es",
+    "baseline_comet_kiwi": 0.36664584279060364,
+    "injected_comet_kiwi": 0.36664584279060364,
+    "session_delta": 0.0,
+    "n_prompt_tier": 28,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 184.0
+  },
+  {
+    "source_text_id": "epic_st_21-07-04-p-056-org-es",
+    "baseline_comet_kiwi": 0.7371325492858887,
+    "injected_comet_kiwi": 0.7152180671691895,
+    "session_delta": -0.02191448211669922,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8181818181818182,
+    "source_duration_sec": 46.0
+  },
+  {
+    "source_text_id": "epic_st_22-04-04-m-039-org-es",
+    "baseline_comet_kiwi": 0.4006461799144745,
+    "injected_comet_kiwi": 0.40783318877220154,
+    "session_delta": 0.007187008857727051,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 1,
+    "term_acc_score": 0.8571428571428571,
+    "source_duration_sec": 166.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-001-org-es",
+    "baseline_comet_kiwi": 0.34910348057746887,
+    "injected_comet_kiwi": 0.34869804978370667,
+    "session_delta": -0.00040543079376220703,
+    "n_prompt_tier": 26,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9347826086956522,
+    "source_duration_sec": 220.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-004-org-es",
+    "baseline_comet_kiwi": 0.424070805311203,
+    "injected_comet_kiwi": 0.431029349565506,
+    "session_delta": 0.0069585442543029785,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.875,
+    "source_duration_sec": 226.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-006-org-es",
+    "baseline_comet_kiwi": 0.6311415433883667,
+    "injected_comet_kiwi": 0.5822519063949585,
+    "session_delta": -0.0488896369934082,
+    "n_prompt_tier": 15,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 23.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-023-org-es",
+    "baseline_comet_kiwi": 0.3841131329536438,
+    "injected_comet_kiwi": 0.40263238549232483,
+    "session_delta": 0.01851925253868103,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.875,
+    "source_duration_sec": 163.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-045-org-es",
+    "baseline_comet_kiwi": 0.7287870645523071,
+    "injected_comet_kiwi": 0.685888946056366,
+    "session_delta": -0.04289811849594116,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 27.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-046-org-es",
+    "baseline_comet_kiwi": 0.7453829646110535,
+    "injected_comet_kiwi": 0.713376522064209,
+    "session_delta": -0.03200644254684448,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.38095238095238093,
+    "source_duration_sec": 71.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-048-org-es",
+    "baseline_comet_kiwi": 0.6950879096984863,
+    "injected_comet_kiwi": 0.5209590196609497,
+    "session_delta": -0.17412889003753662,
+    "n_prompt_tier": 16,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.0,
+    "source_duration_sec": 37.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-050-org-es",
+    "baseline_comet_kiwi": 0.7631562352180481,
+    "injected_comet_kiwi": 0.7297488451004028,
+    "session_delta": -0.033407390117645264,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.625,
+    "source_duration_sec": 59.0
+  },
+  {
+    "source_text_id": "epic_st_22-07-04-m-061-org-es",
+    "baseline_comet_kiwi": 0.5551301836967468,
+    "injected_comet_kiwi": 0.26166391372680664,
+    "session_delta": -0.2934662699699402,
+    "n_prompt_tier": 14,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.16666666666666666,
+    "source_duration_sec": 187.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-024-org-es",
+    "baseline_comet_kiwi": 0.36761847138404846,
+    "injected_comet_kiwi": 0.2793871760368347,
+    "session_delta": -0.08823129534721375,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 5,
+    "term_acc_score": 0.9142857142857143,
+    "source_duration_sec": 510.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-027-org-es",
+    "baseline_comet_kiwi": 0.39087754487991333,
+    "injected_comet_kiwi": 0.38082459568977356,
+    "session_delta": -0.01005294919013977,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9166666666666666,
+    "source_duration_sec": 134.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-030-org-es",
+    "baseline_comet_kiwi": 0.3388996422290802,
+    "injected_comet_kiwi": 0.32877597212791443,
+    "session_delta": -0.010123670101165771,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.782608695652174,
+    "source_duration_sec": 191.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-034-org-es",
+    "baseline_comet_kiwi": 0.4422079026699066,
+    "injected_comet_kiwi": 0.4419913589954376,
+    "session_delta": -0.00021654367446899414,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8,
+    "source_duration_sec": 134.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-037-org-es",
+    "baseline_comet_kiwi": 0.3558931052684784,
+    "injected_comet_kiwi": 0.31113144755363464,
+    "session_delta": -0.04476165771484375,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.7777777777777778,
+    "source_duration_sec": 176.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-043-org-es",
+    "baseline_comet_kiwi": 0.4400215744972229,
+    "injected_comet_kiwi": 0.4274876117706299,
+    "session_delta": -0.012533962726593018,
+    "n_prompt_tier": 16,
+    "n_logit_tier": 4,
+    "term_acc_score": 0.8602150537634409,
+    "source_duration_sec": 736.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-047-org-es",
+    "baseline_comet_kiwi": 0.3436157703399658,
+    "injected_comet_kiwi": 0.3504388630390167,
+    "session_delta": 0.006823092699050903,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.4666666666666667,
+    "source_duration_sec": 349.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-072-org-es",
+    "baseline_comet_kiwi": 0.5333111882209778,
+    "injected_comet_kiwi": 0.5226693749427795,
+    "session_delta": -0.010641813278198242,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 114.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-081-org-es",
+    "baseline_comet_kiwi": 0.4664900600910187,
+    "injected_comet_kiwi": 0.46593382954597473,
+    "session_delta": -0.0005562305450439453,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 484.0
+  },
+  {
+    "source_text_id": "epic_st_25-02-04-p-096-org-es",
+    "baseline_comet_kiwi": 0.8216848969459534,
+    "injected_comet_kiwi": 0.8090590834617615,
+    "session_delta": -0.012625813484191895,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 76.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-007-org-es",
+    "baseline_comet_kiwi": 0.38245752453804016,
+    "injected_comet_kiwi": 0.3832985460758209,
+    "session_delta": 0.0008410215377807617,
+    "n_prompt_tier": 26,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 315.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-008-org-es",
+    "baseline_comet_kiwi": 0.42470794916152954,
+    "injected_comet_kiwi": 0.42470794916152954,
+    "session_delta": 0.0,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.875,
+    "source_duration_sec": 454.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-009-org-es",
+    "baseline_comet_kiwi": 0.4390754997730255,
+    "injected_comet_kiwi": 0.4356720745563507,
+    "session_delta": -0.0034034252166748047,
+    "n_prompt_tier": 18,
+    "n_logit_tier": 6,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 246.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-011-org-es",
+    "baseline_comet_kiwi": 0.42406269907951355,
+    "injected_comet_kiwi": 0.44037047028541565,
+    "session_delta": 0.0163077712059021,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 128.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-012-org-es",
+    "baseline_comet_kiwi": 0.5450659990310669,
+    "injected_comet_kiwi": 0.5647439360618591,
+    "session_delta": 0.019677937030792236,
+    "n_prompt_tier": 19,
+    "n_logit_tier": 2,
+    "term_acc_score": 0.9166666666666666,
+    "source_duration_sec": 134.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-040-org-es",
+    "baseline_comet_kiwi": 0.36892202496528625,
+    "injected_comet_kiwi": 0.33415576815605164,
+    "session_delta": -0.03476625680923462,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9230769230769231,
+    "source_duration_sec": 162.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-046-org-es",
+    "baseline_comet_kiwi": 0.4580676853656769,
+    "injected_comet_kiwi": 0.4652960002422333,
+    "session_delta": 0.0072283148765563965,
+    "n_prompt_tier": 19,
+    "n_logit_tier": 1,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 134.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-062-org-es",
+    "baseline_comet_kiwi": 0.3246089518070221,
+    "injected_comet_kiwi": 0.32697734236717224,
+    "session_delta": 0.0023683905601501465,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 5,
+    "term_acc_score": 0.7272727272727273,
+    "source_duration_sec": 142.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-065-org-es",
+    "baseline_comet_kiwi": 0.363114595413208,
+    "injected_comet_kiwi": 0.363114595413208,
+    "session_delta": 0.0,
+    "n_prompt_tier": 27,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9,
+    "source_duration_sec": 134.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-m-066-org-es",
+    "baseline_comet_kiwi": 0.4419885575771332,
+    "injected_comet_kiwi": 0.5269210338592529,
+    "session_delta": 0.08493247628211975,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 128.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-p-172-org-es",
+    "baseline_comet_kiwi": 0.43952158093452454,
+    "injected_comet_kiwi": 0.4421308934688568,
+    "session_delta": 0.0026093125343322754,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 2,
+    "term_acc_score": 0.9047619047619048,
+    "source_duration_sec": 316.0
+  },
+  {
+    "source_text_id": "epic_st_30-03-04-p-187-org-es",
+    "baseline_comet_kiwi": 0.41695165634155273,
+    "injected_comet_kiwi": 0.3789524734020233,
+    "session_delta": -0.03799918293952942,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9230769230769231,
+    "source_duration_sec": 190.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-012-org-es",
+    "baseline_comet_kiwi": 0.3785687983036041,
+    "injected_comet_kiwi": 0.38202178478240967,
+    "session_delta": 0.003452986478805542,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.9420289855072463,
+    "source_duration_sec": 337.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-023-org-es",
+    "baseline_comet_kiwi": 0.42417457699775696,
+    "injected_comet_kiwi": 0.4180338382720947,
+    "session_delta": -0.0061407387256622314,
+    "n_prompt_tier": 25,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.96875,
+    "source_duration_sec": 182.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-024-org-es",
+    "baseline_comet_kiwi": 0.3070814609527588,
+    "injected_comet_kiwi": 0.3064591586589813,
+    "session_delta": -0.0006223022937774658,
+    "n_prompt_tier": 24,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 190.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-027-org-es",
+    "baseline_comet_kiwi": 0.38005322217941284,
+    "injected_comet_kiwi": 0.3497683107852936,
+    "session_delta": -0.030284911394119263,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 4,
+    "term_acc_score": 0.85,
+    "source_duration_sec": 202.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-028-org-es",
+    "baseline_comet_kiwi": 0.35292062163352966,
+    "injected_comet_kiwi": 0.321198433637619,
+    "session_delta": -0.031722187995910645,
+    "n_prompt_tier": 22,
+    "n_logit_tier": 1,
+    "term_acc_score": 0.6666666666666666,
+    "source_duration_sec": 192.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-041-org-es",
+    "baseline_comet_kiwi": 0.42479953169822693,
+    "injected_comet_kiwi": 0.418972909450531,
+    "session_delta": -0.005826622247695923,
+    "n_prompt_tier": 30,
+    "n_logit_tier": 0,
+    "term_acc_score": 1.0,
+    "source_duration_sec": 148.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-044-org-es",
+    "baseline_comet_kiwi": 0.46958473324775696,
+    "injected_comet_kiwi": 0.49240320920944214,
+    "session_delta": 0.02281847596168518,
+    "n_prompt_tier": 23,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8,
+    "source_duration_sec": 163.0
+  },
+  {
+    "source_text_id": "epic_st_31-03-04-m-054-org-es",
+    "baseline_comet_kiwi": 0.6673220992088318,
+    "injected_comet_kiwi": 0.6338618993759155,
+    "session_delta": -0.03346019983291626,
+    "n_prompt_tier": 21,
+    "n_logit_tier": 0,
+    "term_acc_score": 0.8333333333333334,
+    "source_duration_sec": 103.0
+  }
+]

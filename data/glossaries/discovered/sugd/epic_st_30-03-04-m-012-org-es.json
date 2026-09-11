@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-012-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Political Dialogue and Cooperation Agreements with Central America and the Andean Community",
+  "candidates": [
+    {
+      "word": "intercamb",
+      "score": 0.5361728302285407,
+      "entropy": 0.11450708486760657,
+      "disagreement": 1.0
+    },
+    {
+      "word": "president",
+      "score": 0.5090287861618835,
+      "entropy": 0.02858375757932663,
+      "disagreement": 1.0
+    },
+    {
+      "word": "general",
+      "score": 0.5004411415533412,
+      "entropy": 0.0013999305665493011,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ayudarles",
+      "score": 0.4654152542182508,
+      "entropy": 1.1567100994288921,
+      "disagreement": 0.2
+    },
+    {
+      "word": "hoy",
+      "score": 0.4031402382856989,
+      "entropy": 0.009943807497620583,
+      "disagreement": 0.8
+    },
+    {
+      "word": "comisión",
+      "score": 0.4009743966475494,
+      "entropy": 0.0030879270889272448,
+      "disagreement": 0.8
+    },
+    {
+      "word": "concreto",
+      "score": 0.30043732632027703,
+      "entropy": 0.0013878536071085061,
+      "disagreement": 0.6
+    },
+    {
+      "word": "región",
+      "score": 0.3002133091927479,
+      "entropy": 0.0006787368329241872,
+      "disagreement": 0.6
+    },
+    {
+      "word": "estabilidad",
+      "score": 0.2555598433810593,
+      "entropy": 0.17587585777982895,
+      "disagreement": 0.4
+    },
+    {
+      "word": "quizás",
+      "score": 0.23168271464918794,
+      "entropy": 0.10029381327331066,
+      "disagreement": 0.4
+    },
+    {
+      "word": "nada",
+      "score": 0.2245408519003801,
+      "entropy": 0.7107781171798706,
+      "disagreement": 0.0
+    },
+    {
+      "word": "podemos",
+      "score": 0.19888255122773194,
+      "entropy": 0.6295578479766846,
+      "disagreement": 0.0
+    },
+    {
+      "word": "américa",
+      "score": 0.1983736972172541,
+      "entropy": 0.6279470920562744,
+      "disagreement": 0.0
+    },
+    {
+      "word": "eso",
+      "score": 0.17091256504744817,
+      "entropy": 0.5410200357437134,
+      "disagreement": 0.0
+    },
+    {
+      "word": "vandenberg",
+      "score": 0.16596215139664938,
+      "entropy": 0.20880392531398684,
+      "disagreement": 0.2
+    },
+    {
+      "word": "américa",
+      "score": 0.15425471383366357,
+      "entropy": 0.48829030990600586,
+      "disagreement": 0.0
+    },
+    {
+      "word": "unión",
+      "score": 0.11751059274094819,
+      "entropy": 0.37197834346443415,
+      "disagreement": 0.0
+    },
+    {
+      "word": "globo",
+      "score": 0.1168940575328997,
+      "entropy": 0.05348094255896285,
+      "disagreement": 0.2
+    },
+    {
+      "word": "latina",
+      "score": 0.11431326621914384,
+      "entropy": 0.36185734113678336,
+      "disagreement": 0.0
+    },
+    {
+      "word": "negativa",
+      "score": 0.11215039298252685,
+      "entropy": 0.35501085707801394,
+      "disagreement": 0.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-007-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    "diputados"
+  ],
+  "detail": [
+    {
+      "original": "vice-presidents",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "european parliament",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "diputados",
+      "grounded": "diputados",
+      "how": "as-is"
+    }
+  ]
+}

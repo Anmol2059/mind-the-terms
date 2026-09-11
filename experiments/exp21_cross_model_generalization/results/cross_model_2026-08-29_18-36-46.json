@@ -1,0 +1,345 @@
+{
+  "models": [
+    {
+      "name": "whisper-tiny",
+      "params": "39M",
+      "n_sessions": 126,
+      "n_words": 28746,
+      "n_errors": 9608,
+      "error_rate": 0.33423780699923467
+    },
+    {
+      "name": "whisper-base",
+      "params": "74M",
+      "n_sessions": 126,
+      "n_words": 26488,
+      "n_errors": 6163,
+      "error_rate": 0.23267139836907277
+    },
+    {
+      "name": "whisper-small",
+      "params": "244M",
+      "n_sessions": 126,
+      "n_words": 24381,
+      "n_errors": 2481,
+      "error_rate": 0.10175956687584595
+    },
+    {
+      "name": "whisper-medium",
+      "params": "769M",
+      "n_sessions": 126,
+      "n_words": 21863,
+      "n_errors": 1935,
+      "error_rate": 0.0885056945524402
+    },
+    {
+      "name": "whisper-large-v3",
+      "params": "1.55B",
+      "n_sessions": 126,
+      "n_words": 21848,
+      "n_errors": 580,
+      "error_rate": 0.026547052361772246
+    }
+  ],
+  "auc_by_model": {
+    "whisper-tiny": {
+      "decoder_entropy": {
+        "auc": 0.532685,
+        "ci_low": 0.4544,
+        "ci_high": 0.6356487499999998
+      },
+      "neg_log_prob": {
+        "auc": 0.467285,
+        "ci_low": 0.38927125,
+        "ci_high": 0.5775374999999999
+      },
+      "attention_entropy": {
+        "auc": 0.306105,
+        "ci_low": 0.24572375,
+        "ci_high": 0.3886675
+      },
+      "sample_disagreement": {
+        "auc": 0.9305825,
+        "ci_low": 0.9073125,
+        "ci_high": 0.943163125
+      }
+    },
+    "whisper-base": {
+      "decoder_entropy": {
+        "auc": 0.618815,
+        "ci_low": 0.5597975,
+        "ci_high": 0.7231574999999999
+      },
+      "neg_log_prob": {
+        "auc": 0.53264,
+        "ci_low": 0.45657125,
+        "ci_high": 0.6682224999999999
+      },
+      "attention_entropy": {
+        "auc": 0.30998,
+        "ci_low": 0.2466175,
+        "ci_high": 0.35258999999999996
+      },
+      "sample_disagreement": {
+        "auc": 0.933535,
+        "ci_low": 0.8971868749999999,
+        "ci_high": 0.9504775
+      }
+    },
+    "whisper-small": {
+      "decoder_entropy": {
+        "auc": 0.7426,
+        "ci_low": 0.67522375,
+        "ci_high": 0.8185674999999998
+      },
+      "neg_log_prob": {
+        "auc": 0.68871,
+        "ci_low": 0.62185625,
+        "ci_high": 0.7823987499999997
+      },
+      "attention_entropy": {
+        "auc": 0.303305,
+        "ci_low": 0.2531425,
+        "ci_high": 0.36955874999999994
+      },
+      "sample_disagreement": {
+        "auc": 0.905105,
+        "ci_low": 0.861985625,
+        "ci_high": 0.9277799999999999
+      }
+    },
+    "whisper-medium": {
+      "decoder_entropy": {
+        "auc": 0.854565,
+        "ci_low": 0.812985,
+        "ci_high": 0.8975175
+      },
+      "neg_log_prob": {
+        "auc": 0.820655,
+        "ci_low": 0.7739437499999999,
+        "ci_high": 0.8606887499999999
+      },
+      "attention_entropy": {
+        "auc": 0.216325,
+        "ci_low": 0.166095,
+        "ci_high": 0.3204887499999997
+      },
+      "sample_disagreement": {
+        "auc": 0.9256675,
+        "ci_low": 0.8709562500000001,
+        "ci_high": 0.94718375
+      }
+    },
+    "whisper-large-v3": {
+      "decoder_entropy": {
+        "auc": 0.918175,
+        "ci_low": 0.89506375,
+        "ci_high": 0.93817625
+      },
+      "neg_log_prob": {
+        "auc": 0.90582,
+        "ci_low": 0.886045,
+        "ci_high": 0.92689375
+      },
+      "attention_entropy": {
+        "auc": 0.5793,
+        "ci_low": 0.5324681250000001,
+        "ci_high": 0.6320724999999998
+      },
+      "sample_disagreement": {
+        "auc": 0.7969125,
+        "ci_low": 0.76854375,
+        "ci_high": 0.8274131250000001
+      }
+    }
+  },
+  "inversion": [
+    {
+      "model": "whisper-tiny",
+      "winner": "sample_disagreement",
+      "ci_overlap": false,
+      "entropy": {
+        "auc": 0.532685,
+        "ci_low": 0.4544,
+        "ci_high": 0.6356487499999998
+      },
+      "disagreement": {
+        "auc": 0.9305825,
+        "ci_low": 0.9073125,
+        "ci_high": 0.943163125
+      }
+    },
+    {
+      "model": "whisper-base",
+      "winner": "sample_disagreement",
+      "ci_overlap": false,
+      "entropy": {
+        "auc": 0.618815,
+        "ci_low": 0.5597975,
+        "ci_high": 0.7231574999999999
+      },
+      "disagreement": {
+        "auc": 0.933535,
+        "ci_low": 0.8971868749999999,
+        "ci_high": 0.9504775
+      }
+    },
+    {
+      "model": "whisper-small",
+      "winner": "sample_disagreement",
+      "ci_overlap": false,
+      "entropy": {
+        "auc": 0.7426,
+        "ci_low": 0.67522375,
+        "ci_high": 0.8185674999999998
+      },
+      "disagreement": {
+        "auc": 0.905105,
+        "ci_low": 0.861985625,
+        "ci_high": 0.9277799999999999
+      }
+    },
+    {
+      "model": "whisper-medium",
+      "winner": "sample_disagreement",
+      "ci_overlap": true,
+      "entropy": {
+        "auc": 0.854565,
+        "ci_low": 0.812985,
+        "ci_high": 0.8975175
+      },
+      "disagreement": {
+        "auc": 0.9256675,
+        "ci_low": 0.8709562500000001,
+        "ci_high": 0.94718375
+      }
+    },
+    {
+      "model": "whisper-large-v3",
+      "winner": "decoder_entropy",
+      "ci_overlap": false,
+      "entropy": {
+        "auc": 0.918175,
+        "ci_low": 0.89506375,
+        "ci_high": 0.93817625
+      },
+      "disagreement": {
+        "auc": 0.7969125,
+        "ci_low": 0.76854375,
+        "ci_high": 0.8274131250000001
+      }
+    }
+  ],
+  "fusion_vs_best_single": {
+    "whisper-tiny": {
+      "best_signal": "sample_disagreement",
+      "best_auc": 0.9305825,
+      "fused_auc": 0.940035,
+      "gain": 0.009452499999999975
+    },
+    "whisper-base": {
+      "best_signal": "sample_disagreement",
+      "best_auc": 0.933535,
+      "fused_auc": 0.942585,
+      "gain": 0.009050000000000002
+    },
+    "whisper-small": {
+      "best_signal": "sample_disagreement",
+      "best_auc": 0.905105,
+      "fused_auc": 0.93927,
+      "gain": 0.034165
+    },
+    "whisper-medium": {
+      "best_signal": "sample_disagreement",
+      "best_auc": 0.9256675,
+      "fused_auc": 0.954475,
+      "gain": 0.028807499999999986
+    },
+    "whisper-large-v3": {
+      "best_signal": "decoder_entropy",
+      "best_auc": 0.918175,
+      "fused_auc": 0.908585,
+      "gain": -0.009589999999999987
+    }
+  },
+  "transfer": {
+    "raw": {
+      "whisper-tiny": {
+        "whisper-tiny": 0.940215,
+        "whisper-base": 0.946065,
+        "whisper-small": 0.9304,
+        "whisper-medium": 0.946565,
+        "whisper-large-v3": 0.7675
+      },
+      "whisper-base": {
+        "whisper-tiny": 0.94096,
+        "whisper-base": 0.942965,
+        "whisper-small": 0.932915,
+        "whisper-medium": 0.94801,
+        "whisper-large-v3": 0.766545
+      },
+      "whisper-small": {
+        "whisper-tiny": 0.92524,
+        "whisper-base": 0.93626,
+        "whisper-small": 0.93872,
+        "whisper-medium": 0.953805,
+        "whisper-large-v3": 0.74604
+      },
+      "whisper-medium": {
+        "whisper-tiny": 0.912025,
+        "whisper-base": 0.927005,
+        "whisper-small": 0.939465,
+        "whisper-medium": 0.95397,
+        "whisper-large-v3": 0.782935
+      },
+      "whisper-large-v3": {
+        "whisper-tiny": 0.69397,
+        "whisper-base": 0.782525,
+        "whisper-small": 0.8717925,
+        "whisper-medium": 0.9240625,
+        "whisper-large-v3": 0.907245
+      },
+      "_mean_off_diagonal": 0.8787042500000002
+    },
+    "rank-normalized": {
+      "whisper-tiny": {
+        "whisper-tiny": 0.9451,
+        "whisper-base": 0.95314,
+        "whisper-small": 0.92609,
+        "whisper-medium": 0.942905,
+        "whisper-large-v3": 0.836975
+      },
+      "whisper-base": {
+        "whisper-tiny": 0.94437,
+        "whisper-base": 0.949925,
+        "whisper-small": 0.931965,
+        "whisper-medium": 0.9473,
+        "whisper-large-v3": 0.85436
+      },
+      "whisper-small": {
+        "whisper-tiny": 0.920375,
+        "whisper-base": 0.94038,
+        "whisper-small": 0.937555,
+        "whisper-medium": 0.9565,
+        "whisper-large-v3": 0.873875
+      },
+      "whisper-medium": {
+        "whisper-tiny": 0.869615,
+        "whisper-base": 0.903155,
+        "whisper-small": 0.92508,
+        "whisper-medium": 0.95967,
+        "whisper-large-v3": 0.879085
+      },
+      "whisper-large-v3": {
+        "whisper-tiny": 0.74026,
+        "whisper-base": 0.839535,
+        "whisper-small": 0.866115,
+        "whisper-medium": 0.906645,
+        "whisper-large-v3": 0.9194
+      },
+      "_mean_off_diagonal": 0.8978862500000002
+    }
+  },
+  "n_bootstrap": 300,
+  "seed": 0
+}

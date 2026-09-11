@@ -1,0 +1,44 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-046-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Protection of animals",
+  "candidates": [
+    "el transporte",
+    "bienestar",
+    "Los animales",
+    "mercado",
+    "interior"
+  ],
+  "detail": [
+    {
+      "original": "transport",
+      "grounded": "el transporte",
+      "how": "translated"
+    },
+    {
+      "original": "wellbeing",
+      "grounded": "bienestar",
+      "how": "translated"
+    },
+    {
+      "original": "animals",
+      "grounded": "Los animales",
+      "how": "translated"
+    },
+    {
+      "original": "circulation",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "market",
+      "grounded": "mercado",
+      "how": "translated"
+    },
+    {
+      "original": "interior",
+      "grounded": "interior",
+      "how": "as-is"
+    }
+  ]
+}

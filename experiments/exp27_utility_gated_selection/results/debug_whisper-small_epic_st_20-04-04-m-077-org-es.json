@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_20-04-04-m-077-org-es",
+ "rows": [
+  {
+   "term": "contembre",
+   "D": 0.9999455728177282,
+   "R": 1.0,
+   "C": 0.20212778310556884,
+   "U": 0.20211678185987556,
+   "debug": {
+    "p_biased": 0.48184392298133144,
+    "p_unbiased": 0.2797161398757626,
+    "chunk": 13
+   }
+  },
+  {
+   "term": "Bárek",
+   "D": 0.9990132270244128,
+   "R": 1.0,
+   "C": 0.16900220926115822,
+   "U": 0.16883544244824478,
+   "debug": {
+    "p_biased": 0.5215645899111869,
+    "p_unbiased": 0.3525623806500287,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "discusiones",
+   "D": 0.7750889958285722,
+   "R": 1.0,
+   "C": 0.04866243771386447,
+   "U": 0.03771771998220965,
+   "debug": {
+    "p_biased": 0.9896358633596947,
+    "p_unbiased": 0.9409734256458302,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "pasada",
+   "D": 0.7894023097358367,
+   "R": 1.0,
+   "C": 0.00411813248700843,
+   "U": 0.00325086329704264,
+   "debug": {
+    "p_biased": 0.9538532087886658,
+    "p_unbiased": 0.9497350763016573,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "realidad",
+   "D": 0.9990342172899273,
+   "R": 1.0,
+   "C": 0.0006935000419616699,
+   "U": 0.0006928302716117086,
+   "debug": {
+    "p_biased": 0.9908876419067383,
+    "p_unbiased": 0.9901941418647766,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "accidentes",
+   "D": 0.7462181899397101,
+   "R": 1.0,
+   "C": 0.0005777008471367084,
+   "U": 0.00043109088047699174,
+   "debug": {
+    "p_biased": 0.9896309044501013,
+    "p_unbiased": 0.9890532036029646,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "aporte",
+   "D": 0.9999180668070875,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "anti-euroasiato",
+   "D": 0.9834610769817694,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 13
+   }
+  },
+  {
+   "term": "Europeas",
+   "D": 0.9576673326894999,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.4357030042468104,
+    "p_unbiased": 0.5722832919991894,
+    "chunk": 11
+   }
+  },
+  {
+   "term": "siempre",
+   "D": 0.9154464865125482,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Mediterránea",
+   "D": 0.8859311950746697,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 12
+   }
+  },
+  {
+   "term": "apuesta",
+   "D": 0.8338258881443811,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 9
+   }
+  },
+  {
+   "term": "tener",
+   "D": 0.8327187232635891,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "túnel",
+   "D": 0.795530831499286,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "mortal",
+   "D": 0.7273027463074245,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  }
+ ]
+}

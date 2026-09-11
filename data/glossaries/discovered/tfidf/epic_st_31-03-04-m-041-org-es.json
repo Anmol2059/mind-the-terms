@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-041-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "term": "clima",
+      "score": 0.1133041714740534
+    },
+    {
+      "term": "atentado",
+      "score": 0.1043854115779741
+    },
+    {
+      "term": "terrorista",
+      "score": 0.08281072997965315
+    },
+    {
+      "term": "prosperidad",
+      "score": 0.08191942089898717
+    },
+    {
+      "term": "ciudadano medio",
+      "score": 0.08039269656026136
+    },
+    {
+      "term": "nuevo clima",
+      "score": 0.08039269656026136
+    },
+    {
+      "term": "ciudadano",
+      "score": 0.07406456981354642
+    },
+    {
+      "term": "fenómeno",
+      "score": 0.07406456981354642
+    },
+    {
+      "term": "fenómeno terrorista",
+      "score": 0.07406456981354642
+    },
+    {
+      "term": "simple",
+      "score": 0.07406456981354642
+    },
+    {
+      "term": "españa",
+      "score": 0.06498385068408305
+    },
+    {
+      "term": "creado",
+      "score": 0.06324656568693408
+    },
+    {
+      "term": "ciudadanos",
+      "score": 0.06265566146902725
+    },
+    {
+      "term": "saben",
+      "score": 0.05875668830703669
+    },
+    {
+      "term": "donde",
+      "score": 0.054158321381238175
+    },
+    {
+      "term": "gobierno",
+      "score": 0.054158321381238175
+    },
+    {
+      "term": "europa",
+      "score": 0.05164042374457666
+    },
+    {
+      "term": "consecuencias",
+      "score": 0.05117932854574317
+    },
+    {
+      "term": "treinta",
+      "score": 0.05117932854574317
+    },
+    {
+      "term": "americano cuáles",
+      "score": 0.04748122164646931
+    }
+  ]
+}

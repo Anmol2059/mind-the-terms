@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_25-02-04-p-047-org-es",
+ "rows": [
+  {
+   "term": "quizá",
+   "D": 0.5753170175917831,
+   "R": 1.0,
+   "C": 0.03136204536370413,
+   "U": 0.018043118404224467,
+   "debug": {
+    "p_biased": 0.8775711155610154,
+    "p_unbiased": 0.8462090701973113,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "investigadores",
+   "D": 0.5575892251171315,
+   "R": 1.0,
+   "C": 2.515365092869981e-05,
+   "U": 1.4025404730200543e-05,
+   "debug": {
+    "p_biased": 0.9999727010607483,
+    "p_unbiased": 0.9999475474098196,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "Gómez",
+   "D": 0.9999999997493063,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "Wagner",
+   "D": 0.9999773043598548,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.35538148880004883,
+    "p_unbiased": 0.3687109053134918,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "eléctrica",
+   "D": 0.9945016211768456,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7939740349620482,
+    "p_unbiased": 0.8037685691607814,
+    "chunk": 6
+   }
+  },
+  {
+   "term": "bajar",
+   "D": 0.9812984887910927,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8453733997671964,
+    "p_unbiased": 0.8636020492949255,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "institución",
+   "D": 0.9311747255063391,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "económica",
+   "D": 0.9001456489760523,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Constitución",
+   "D": 0.7645545321037716,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "necesitaba",
+   "D": 0.7324920088664831,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  },
+  {
+   "term": "habla",
+   "D": 0.6822225496065891,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "concretarse",
+   "D": 0.6479645740812515,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Supone",
+   "D": 0.6397370040094145,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "visto",
+   "D": 0.6324021987147393,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7598843950874284,
+    "p_unbiased": 0.78185872360431,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "dificultad",
+   "D": 0.5460821976885688,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9975713159008835,
+    "p_unbiased": 0.9992991854769512,
+    "chunk": 6
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "conditions": [
+    {
+      "condition": "fused_sugd_llm (Ch.7 headline)",
+      "glossary": "fused_sugd_llm",
+      "result_file": "dynamic_fused_sugd_llm_tau0.01_beta100.0_2026-08-25_02-46-06.json",
+      "termacc_reported": 0.844364012409514,
+      "termacc_grounded": 0.8260504201680672,
+      "delta": -0.018313592241446797,
+      "hits_reported": 1633,
+      "total_reported": 1934,
+      "hits_grounded": 983,
+      "total_grounded": 1190,
+      "ungrounded_pct": 27.86272511043153
+    },
+    {
+      "condition": "fused_sugd_gemini (exp15 best)",
+      "glossary": "fused_sugd_gemini",
+      "result_file": "dynamic_fused_sugd_gemini_tau0.01_beta100.0_2026-08-28_11-07-04.json",
+      "termacc_reported": 0.8634735899731424,
+      "termacc_grounded": 0.8514180024660912,
+      "delta": -0.012055587507051158,
+      "hits_reported": 1929,
+      "total_reported": 2234,
+      "hits_grounded": 1381,
+      "total_grounded": 1622,
+      "ungrounded_pct": 13.648689364266344
+    },
+    {
+      "condition": "fused_sugd_claude (exp15)",
+      "glossary": "fused_sugd_claude",
+      "result_file": "dynamic_fused_sugd_claude_tau0.01_beta100.0_2026-08-28_11-07-04.json",
+      "termacc_reported": 0.8464611872146118,
+      "termacc_grounded": 0.8216168717047452,
+      "delta": -0.024844315509866655,
+      "hits_reported": 1483,
+      "total_reported": 1752,
+      "hits_grounded": 935,
+      "total_grounded": 1138,
+      "ungrounded_pct": 18.867924528301888
+    },
+    {
+      "condition": "fused_sugd_llm_roundtrip (exp09)",
+      "glossary": "fused_sugd_llm_roundtrip",
+      "result_file": "dynamic_fused_sugd_llm_roundtrip_tau0.01_beta100.0_2026-08-27_16-53-32.json",
+      "termacc_reported": 0.816871329418046,
+      "termacc_grounded": 0.7758318739054291,
+      "delta": -0.041039455512616896,
+      "hits_reported": 1530,
+      "total_reported": 1873,
+      "hits_grounded": 886,
+      "total_grounded": 1142,
+      "ungrounded_pct": 22.34965034965035
+    },
+    {
+      "condition": "ragm (exp07)",
+      "glossary": "ragm",
+      "result_file": "dynamic_ragm_tau0.01_beta100.0_2026-08-25_21-09-32.json",
+      "termacc_reported": 0.846906987093903,
+      "termacc_grounded": 0.8352027610008628,
+      "delta": -0.011704226093040226,
+      "hits_reported": 1903,
+      "total_reported": 2247,
+      "hits_grounded": 968,
+      "total_grounded": 1159,
+      "ungrounded_pct": 53.111702127659576
+    },
+    {
+      "condition": "sugd alone (exp04b)",
+      "glossary": "sugd",
+      "result_file": "dynamic_sugd_tau0.01_beta100.0_2026-08-24_08-02-36.json",
+      "termacc_reported": 0.8523573200992556,
+      "termacc_grounded": 0.8276553106212425,
+      "delta": -0.024702009478013043,
+      "hits_reported": 1374,
+      "total_reported": 1612,
+      "hits_grounded": 826,
+      "total_grounded": 998,
+      "ungrounded_pct": 20.008084074373482
+    },
+    {
+      "condition": "fused 3-method (exp04)",
+      "glossary": "fused",
+      "result_file": "dynamic_tau0.01_beta100.0_2026-08-24_02-28-51.json",
+      "termacc_reported": 0.8087367178276269,
+      "termacc_grounded": 0.7809626825310979,
+      "delta": -0.027774035296529,
+      "hits_reported": 2055,
+      "total_reported": 2541,
+      "hits_grounded": 1444,
+      "total_grounded": 1849,
+      "ungrounded_pct": 20.8067940552017
+    }
+  ]
+}

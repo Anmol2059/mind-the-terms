@@ -1,0 +1,176 @@
+{
+ "source_text_id": "epic_st_30-03-04-m-008-org-es",
+ "rows": [
+  {
+   "term": "Oaxara",
+   "D": 0.9997537350241598,
+   "R": 1.0,
+   "C": 0.6054997185360564,
+   "U": 0.6053506051624999,
+   "debug": {
+    "p_biased": 0.9675486683203095,
+    "p_unbiased": 0.3620489497842531,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "tanden",
+   "D": 0.9588602877050652,
+   "R": 1.0,
+   "C": 0.35106678684679554,
+   "U": 0.33662400023961114,
+   "debug": {
+    "p_biased": 0.7853869108253029,
+    "p_unbiased": 0.43432012397850733,
+    "chunk": 14
+   }
+  },
+  {
+   "term": "balcones",
+   "D": 0.9389213783325886,
+   "R": 1.0,
+   "C": 0.2767768486693234,
+   "U": 0.2598717002431514,
+   "debug": {
+    "p_biased": 0.9619571832183724,
+    "p_unbiased": 0.685180334549049,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "hecho",
+   "D": 0.9998911941622479,
+   "R": 1.0,
+   "C": 0.04278618097305298,
+   "U": 0.042781525586787994,
+   "debug": {
+    "p_biased": 0.7457320690155029,
+    "p_unbiased": 0.70294588804245,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "proposiciones",
+   "D": 0.9682210539099537,
+   "R": 1.0,
+   "C": 0.003957205750009241,
+   "U": 0.003831449921812476,
+   "debug": {
+    "p_biased": 0.7638390002378072,
+    "p_unbiased": 0.7598817944877979,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "concuerdos",
+   "D": 0.9999562686026641,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Oviolz",
+   "D": 0.9998293523181387,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "Oviol",
+   "D": 0.9983898041945047,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "Biregional",
+   "D": 0.9933471459253043,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 12
+   }
+  },
+  {
+   "term": "regional",
+   "D": 0.9910659512433178,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "Bánco",
+   "D": 0.9835255172933879,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.3937132336473605,
+    "p_unbiased": 0.90736868481305,
+    "chunk": 13
+   }
+  },
+  {
+   "term": "viriginal",
+   "D": 0.9774501456484639,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": null
+   }
+  },
+  {
+   "term": "disposibilidades",
+   "D": 0.9769940923718743,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 13
+   }
+  },
+  {
+   "term": "Solidar",
+   "D": 0.937092282120467,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 12
+   }
+  },
+  {
+   "term": "Merco",
+   "D": 0.9187277268885263,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  }
+ ]
+}

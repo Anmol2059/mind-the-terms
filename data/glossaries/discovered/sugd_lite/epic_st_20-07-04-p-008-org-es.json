@@ -1,0 +1,55 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-008-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "movimiento",
+      "score": 0.02905113622546196
+    },
+    {
+      "word": "cerrado",
+      "score": 0.021854321957410622
+    },
+    {
+      "word": "urnas",
+      "score": 0.00423791614593938
+    },
+    {
+      "word": "declaro",
+      "score": 0.002351654999074526
+    },
+    {
+      "word": "observo",
+      "score": 0.0018489102367311716
+    },
+    {
+      "word": "voto",
+      "score": 0.0007824714878855351
+    },
+    {
+      "word": "haya",
+      "score": 0.00047298832214437425
+    },
+    {
+      "word": "ningún",
+      "score": 0.00037743576103821397
+    },
+    {
+      "word": "espero",
+      "score": 0.00030813433113507926
+    },
+    {
+      "word": "hacia",
+      "score": 0.00014701104373671114
+    },
+    {
+      "word": "mundo",
+      "score": 0.00011959391122218221
+    },
+    {
+      "word": "votado",
+      "score": 0.00010861349437618628
+    }
+  ]
+}

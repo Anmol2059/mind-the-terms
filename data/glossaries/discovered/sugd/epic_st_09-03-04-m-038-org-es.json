@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_09-03-04-m-038-org-es",
+  "event_id": "epic_09-03-04-m",
+  "specific_topic": "Intellectual property",
+  "candidates": [
+    {
+      "word": "van",
+      "score": 0.5828119464935206,
+      "entropy": 0.5344880223274231,
+      "disagreement": 0.6
+    },
+    {
+      "word": "juríd",
+      "score": 0.5035286368436906,
+      "entropy": 0.006677485071122646,
+      "disagreement": 1.0
+    },
+    {
+      "word": "enorm",
+      "score": 0.500090571546139,
+      "entropy": 0.000179971510078758,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señora",
+      "score": 0.4266305644608355,
+      "entropy": 0.8062872290611267,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sólo",
+      "score": 0.4222437843879743,
+      "entropy": 0.6090092658996582,
+      "disagreement": 0.2
+    },
+    {
+      "word": "penales",
+      "score": 0.40930716564392505,
+      "entropy": 0.017598182030875858,
+      "disagreement": 0.8
+    },
+    {
+      "word": "opinión",
+      "score": 0.40258129272291143,
+      "entropy": 0.004887123126536608,
+      "disagreement": 0.8
+    },
+    {
+      "word": "letre",
+      "score": 0.4001191890278534,
+      "entropy": 0.18922155226270357,
+      "disagreement": 0.6
+    },
+    {
+      "word": "conciliación",
+      "score": 0.39934877554544407,
+      "entropy": 0.7547280589739481,
+      "disagreement": 0.0
+    },
+    {
+      "word": "grupos",
+      "score": 0.39764019576945514,
+      "entropy": 0.7514990568161011,
+      "disagreement": 0.0
+    },
+    {
+      "word": "seguir",
+      "score": 0.3836731782062472,
+      "entropy": 0.7251031398773193,
+      "disagreement": 0.0
+    },
+    {
+      "word": "lectura",
+      "score": 0.35850574335484625,
+      "entropy": 0.29956484003923833,
+      "disagreement": 0.4
+    },
+    {
+      "word": "segunda",
+      "score": 0.3414690048080313,
+      "entropy": 0.6453425288200378,
+      "disagreement": 0.0
+    },
+    {
+      "word": "señor",
+      "score": 0.32912862560758455,
+      "entropy": 0.4330332577228546,
+      "disagreement": 0.2
+    },
+    {
+      "word": "adoptados",
+      "score": 0.3288558417938018,
+      "entropy": 0.054542735839883484,
+      "disagreement": 0.6
+    },
+    {
+      "word": "directiva",
+      "score": 0.326224314259461,
+      "entropy": 0.04956947781223183,
+      "disagreement": 0.6
+    },
+    {
+      "word": "comisión",
+      "score": 0.3059294220869883,
+      "entropy": 0.011214669017742077,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tranquilizar",
+      "score": 0.3048946896011534,
+      "entropy": 0.3872341485694051,
+      "disagreement": 0.2
+    },
+    {
+      "word": "señor",
+      "score": 0.30158620124104196,
+      "entropy": 0.0030065246392041445,
+      "disagreement": 0.6
+    },
+    {
+      "word": "mañana",
+      "score": 0.30068652526441736,
+      "entropy": 0.0013062495272606611,
+      "disagreement": 0.6
+    }
+  ]
+}

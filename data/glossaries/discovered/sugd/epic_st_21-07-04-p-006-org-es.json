@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-006-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Election of Quaestors",
+  "candidates": [
+    {
+      "word": "pint",
+      "score": 0.500097378438136,
+      "entropy": 0.00035244127502664924,
+      "disagreement": 1.0
+    },
+    {
+      "word": "contrario",
+      "score": 0.4220984709952069,
+      "entropy": 0.06721369922161102,
+      "disagreement": 0.8
+    },
+    {
+      "word": "nos",
+      "score": 0.36934602612670586,
+      "entropy": 1.1224980354309082,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ningún",
+      "score": 0.3059642665153517,
+      "entropy": 0.625981330871582,
+      "disagreement": 0.2
+    },
+    {
+      "word": "ocupa",
+      "score": 0.20893859891974442,
+      "entropy": 0.027220885269343853,
+      "disagreement": 0.4
+    },
+    {
+      "word": "nuevo",
+      "score": 0.20693777129473476,
+      "entropy": 0.021140375785762444,
+      "disagreement": 0.4
+    },
+    {
+      "word": "realmente",
+      "score": 0.20349360308004646,
+      "entropy": 0.010673558339476585,
+      "disagreement": 0.4
+    },
+    {
+      "word": "ver",
+      "score": 0.20339375932299122,
+      "entropy": 0.010370133444666862,
+      "disagreement": 0.4
+    },
+    {
+      "word": "hacer",
+      "score": 0.20099181821369894,
+      "entropy": 0.30697035789489746,
+      "disagreement": 0.2
+    },
+    {
+      "word": "sistema",
+      "score": 0.20002748415345567,
+      "entropy": 0.00014003274191054516,
+      "disagreement": 0.4
+    },
+    {
+      "word": "proceso",
+      "score": 0.18728879392496736,
+      "entropy": 0.5692266225814819,
+      "disagreement": 0.0
+    },
+    {
+      "word": "cosa",
+      "score": 0.18026146055546627,
+      "entropy": 0.5478705763816833,
+      "disagreement": 0.0
+    },
+    {
+      "word": "simplemente",
+      "score": 0.14184855906207933,
+      "entropy": 0.12723416090011597,
+      "disagreement": 0.2
+    },
+    {
+      "word": "virus",
+      "score": 0.12863006448161116,
+      "entropy": 0.08706319332122803,
+      "disagreement": 0.2
+    },
+    {
+      "word": "trata",
+      "score": 0.10578098800514694,
+      "entropy": 0.01762491464614868,
+      "disagreement": 0.2
+    },
+    {
+      "word": "candidatos",
+      "score": 0.10295026269867232,
+      "entropy": 0.009022348459893692,
+      "disagreement": 0.2
+    },
+    {
+      "word": "trata",
+      "score": 0.10143591840209927,
+      "entropy": 0.0044202604331076145,
+      "disagreement": 0.2
+    },
+    {
+      "word": "vamos",
+      "score": 0.10058379460979824,
+      "entropy": 0.0018306586425751448,
+      "disagreement": 0.2
+    },
+    {
+      "word": "reales",
+      "score": 0.10016157621131469,
+      "entropy": 0.0005475381258293055,
+      "disagreement": 0.2
+    },
+    {
+      "word": "prueba",
+      "score": 0.10015031836466903,
+      "entropy": 0.0005133255617693067,
+      "disagreement": 0.2
+    }
+  ]
+}

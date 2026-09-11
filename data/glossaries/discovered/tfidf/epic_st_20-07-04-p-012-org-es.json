@@ -1,0 +1,87 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-012-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "term": "leído",
+      "score": 0.1545585818076594
+    },
+    {
+      "term": "ochenta nueve",
+      "score": 0.135351076973182
+    },
+    {
+      "term": "ciento",
+      "score": 0.12797744260054653
+    },
+    {
+      "term": "ciento ochenta",
+      "score": 0.12469689062245261
+    },
+    {
+      "term": "nueve",
+      "score": 0.1186975406749874
+    },
+    {
+      "term": "ochenta",
+      "score": 0.09892417323971313
+    },
+    {
+      "term": "cero",
+      "score": 0.09582925240498878
+    },
+    {
+      "term": "sesión",
+      "score": 0.09444186935399068
+    },
+    {
+      "term": "siete",
+      "score": 0.08616674814780131
+    },
+    {
+      "term": "ahora leído",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "aprobará",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "aprobará inicio",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "cero ciento",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "continuación voy",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "diecisiete treinta",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "diputados levanta",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "disculpe",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "disculpe ciento",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "discúlpeme",
+      "score": 0.07994052645111434
+    },
+    {
+      "term": "discúlpeme leído",
+      "score": 0.07994052645111434
+    }
+  ]
+}

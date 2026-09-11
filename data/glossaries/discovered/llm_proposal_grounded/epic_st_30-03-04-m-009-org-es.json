@@ -1,0 +1,30 @@
+{
+  "source_text_id": "epic_st_30-03-04-m-009-org-es",
+  "event_id": "epic_30-03-04-m",
+  "specific_topic": "Political Dialogue and Cooperation Agreements with Central America and the Andean Community",
+  "candidates": [
+    "unión europea"
+  ],
+  "detail": [
+    {
+      "original": "americana",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "unión europea",
+      "grounded": "unión europea",
+      "how": "as-is"
+    },
+    {
+      "original": "centroamerica",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "andean community",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

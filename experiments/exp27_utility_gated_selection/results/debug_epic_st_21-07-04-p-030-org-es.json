@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_21-07-04-p-030-org-es",
+ "rows": [
+  {
+   "term": "intercalando",
+   "D": 0.8082721631210326,
+   "R": 1.0,
+   "C": 0.13073525668558006,
+   "U": 0.10566966871743723,
+   "debug": {
+    "p_biased": 0.9303989138758957,
+    "p_unbiased": 0.7996636571903156,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "diputado",
+   "D": 0.8240795329520634,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.8938712183389038,
+    "p_unbiased": 0.9473666620250283,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Cámara",
+   "D": 0.7036111492149388,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7668366241206037,
+    "p_unbiased": 0.9967276767946459,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Figueiredo",
+   "D": 0.6938834091231129,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "prefiera",
+   "D": 0.6390460730112567,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "preferido",
+   "D": 0.5077750669078688,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.998023718169915,
+    "p_unbiased": 0.9993887199559728,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "acuerda",
+   "D": 0.4976363627873764,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "reglamento",
+   "D": 0.44170812930251263,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "frases",
+   "D": 0.34994086726552814,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "catalán",
+   "D": 0.3417223176176666,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9994029843481739,
+    "p_unbiased": 0.9995868930111214,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "traducidas",
+   "D": 0.30052138587819505,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "artículo",
+   "D": 0.2769974031775252,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "lengua",
+   "D": 0.25058297271844887,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "observar",
+   "D": 0.23206442730901644,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9998268377640042,
+    "p_unbiased": 0.9999821781517226,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "continuación",
+   "D": 0.20257077427677592,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9999018579477297,
+    "p_unbiased": 0.9999876022225179,
+    "chunk": 1
+   }
+  }
+ ]
+}

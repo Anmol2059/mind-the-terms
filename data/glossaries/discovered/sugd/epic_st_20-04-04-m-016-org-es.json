@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-016-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "word": "consec",
+      "score": 0.6451024858890648,
+      "entropy": 1.0557845830917358,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5784509830301371,
+      "entropy": 0.5708199739456177,
+      "disagreement": 1.0
+    },
+    {
+      "word": "gue",
+      "score": 0.5261223623543757,
+      "entropy": 1.645295262336731,
+      "disagreement": 0.6
+    },
+    {
+      "word": "apart",
+      "score": 0.5001114235707973,
+      "entropy": 0.0008116139797493815,
+      "disagreement": 1.0
+    },
+    {
+      "word": "fijamos",
+      "score": 0.34977764454209725,
+      "entropy": 0.3621892035007477,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.33853693887869196,
+      "entropy": 1.0080128479748964,
+      "disagreement": 0.4
+    },
+    {
+      "word": "informe",
+      "score": 0.33486838654726087,
+      "entropy": 0.2537075914442539,
+      "disagreement": 0.6
+    },
+    {
+      "word": "algunos",
+      "score": 0.3245780543882881,
+      "entropy": 0.17883385717868805,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señor",
+      "score": 0.32265363993752016,
+      "entropy": 0.16483157873153687,
+      "disagreement": 0.6
+    },
+    {
+      "word": "aunque",
+      "score": 0.3014376348970002,
+      "entropy": 0.0104612922295928,
+      "disagreement": 0.6
+    },
+    {
+      "word": "falta",
+      "score": 0.30086523954975714,
+      "entropy": 0.0062964726239442825,
+      "disagreement": 0.6
+    },
+    {
+      "word": "costes",
+      "score": 0.30071931969484605,
+      "entropy": 0.005234741644623379,
+      "disagreement": 0.6
+    },
+    {
+      "word": "positivo",
+      "score": 0.3003553973468226,
+      "entropy": 0.0025867974618449807,
+      "disagreement": 0.6
+    },
+    {
+      "word": "seguridad",
+      "score": 0.3001441149345703,
+      "entropy": 0.0010494804009795189,
+      "disagreement": 0.6
+    },
+    {
+      "word": "apartado",
+      "score": 0.2827114286227539,
+      "entropy": 0.6018195049837232,
+      "disagreement": 0.4
+    },
+    {
+      "word": "verdaderamente",
+      "score": 0.23497322134517706,
+      "entropy": 0.25447038244844106,
+      "disagreement": 0.4
+    },
+    {
+      "word": "avanzar",
+      "score": 0.23374972389476648,
+      "entropy": 0.24556806311011314,
+      "disagreement": 0.4
+    },
+    {
+      "word": "mar",
+      "score": 0.23356858679256037,
+      "entropy": 0.24425008706748486,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gue",
+      "score": 0.22107402309916174,
+      "entropy": 0.15333809051662683,
+      "disagreement": 0.4
+    },
+    {
+      "word": "100",
+      "score": 0.2141040080340927,
+      "entropy": 0.10262339562177658,
+      "disagreement": 0.4
+    }
+  ]
+}

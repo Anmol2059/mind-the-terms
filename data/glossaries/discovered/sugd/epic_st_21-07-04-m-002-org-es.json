@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_21-07-04-m-002-org-es",
+  "event_id": "epic_21-07-04-m",
+  "specific_topic": "European Council/Irish presidency",
+  "candidates": [
+    {
+      "word": "sper",
+      "score": 0.6959558371768992,
+      "entropy": 0.9974502921104431,
+      "disagreement": 1.0
+    },
+    {
+      "word": "inalter",
+      "score": 0.532184821223542,
+      "entropy": 0.16383512178435922,
+      "disagreement": 1.0
+    },
+    {
+      "word": "borghezio",
+      "score": 0.4620248328790432,
+      "entropy": 0.31572455260902643,
+      "disagreement": 0.8
+    },
+    {
+      "word": "diputados",
+      "score": 0.3375078428370919,
+      "entropy": 0.699942613641421,
+      "disagreement": 0.4
+    },
+    {
+      "word": "2004",
+      "score": 0.30162491084542975,
+      "entropy": 0.008281315473141149,
+      "disagreement": 0.6
+    },
+    {
+      "word": "consejo",
+      "score": 0.30102111060254605,
+      "entropy": 0.0052078959221641226,
+      "disagreement": 0.6
+    },
+    {
+      "word": "queda",
+      "score": 0.3007540114199266,
+      "entropy": 0.003848327323794365,
+      "disagreement": 0.6
+    },
+    {
+      "word": "aprobada",
+      "score": 0.3007230847613343,
+      "entropy": 0.0036909067227194705,
+      "disagreement": 0.6
+    },
+    {
+      "word": "procedido",
+      "score": 0.3001175524127794,
+      "entropy": 0.0006086705349540958,
+      "disagreement": 0.6
+    },
+    {
+      "word": "tanto",
+      "score": 0.30007317273730894,
+      "entropy": 0.00038277237763395533,
+      "disagreement": 0.6
+    },
+    {
+      "word": "parlamento",
+      "score": 0.2918434949978256,
+      "entropy": 0.46750531159341335,
+      "disagreement": 0.4
+    },
+    {
+      "word": "mario",
+      "score": 0.2630687546086745,
+      "entropy": 0.32103824615478516,
+      "disagreement": 0.4
+    },
+    {
+      "word": "abril",
+      "score": 0.2575208014278757,
+      "entropy": 0.292798463255167,
+      "disagreement": 0.4
+    },
+    {
+      "word": "comunicarles",
+      "score": 0.2501416076096523,
+      "entropy": 0.2552374340593815,
+      "disagreement": 0.4
+    },
+    {
+      "word": "hans",
+      "score": 0.23632736741979674,
+      "entropy": 0.6939338445663452,
+      "disagreement": 0.2
+    },
+    {
+      "word": "enrico",
+      "score": 0.22133060801871773,
+      "entropy": 0.10858580470085144,
+      "disagreement": 0.4
+    },
+    {
+      "word": "medianas",
+      "score": 0.21373733471138373,
+      "entropy": 0.5789477229118347,
+      "disagreement": 0.2
+    },
+    {
+      "word": "primera",
+      "score": 0.20920574201245384,
+      "entropy": 0.0468687042593956,
+      "disagreement": 0.4
+    },
+    {
+      "word": "debo",
+      "score": 0.20911973140811416,
+      "entropy": 0.04643089941237122,
+      "disagreement": 0.4
+    },
+    {
+      "word": "grupo",
+      "score": 0.2030675765019848,
+      "entropy": 0.015624666004441679,
+      "disagreement": 0.4
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_31-03-04-m-012-org-es",
+  "event_id": "epic_31-03-04-m",
+  "specific_topic": "European Council / Security",
+  "candidates": [
+    {
+      "word": "cualific",
+      "score": 1.0,
+      "entropy": 1.7142648100852966,
+      "disagreement": 1.0
+    },
+    {
+      "word": "trabajando",
+      "score": 0.869584853918917,
+      "entropy": 1.6099865436553955,
+      "disagreement": 0.8
+    },
+    {
+      "word": "relación",
+      "score": 0.6310197526362868,
+      "entropy": 0.4492167830467224,
+      "disagreement": 1.0
+    },
+    {
+      "word": "colega",
+      "score": 0.6203980531216331,
+      "entropy": 0.7556501043339571,
+      "disagreement": 0.8
+    },
+    {
+      "word": "amenaz",
+      "score": 0.6118364639806395,
+      "entropy": 0.38344691693782806,
+      "disagreement": 1.0
+    },
+    {
+      "word": "presidente",
+      "score": 0.596224282503256,
+      "entropy": 0.6727703809738159,
+      "disagreement": 0.8
+    },
+    {
+      "word": "desgr",
+      "score": 0.5952820019671992,
+      "entropy": 0.32668997762084473,
+      "disagreement": 1.0
+    },
+    {
+      "word": "invas",
+      "score": 0.5950566762472043,
+      "entropy": 0.32591744884848595,
+      "disagreement": 1.0
+    },
+    {
+      "word": "roma",
+      "score": 0.566261703602885,
+      "entropy": 0.22719394374871626,
+      "disagreement": 1.0
+    },
+    {
+      "word": "constitución",
+      "score": 0.5626447630583097,
+      "entropy": 0.2147932704538107,
+      "disagreement": 1.0
+    },
+    {
+      "word": "apruebe",
+      "score": 0.5450984179317738,
+      "entropy": 0.154635661902527,
+      "disagreement": 1.0
+    },
+    {
+      "word": "constitución",
+      "score": 0.5250063943902784,
+      "entropy": 0.08575020008720458,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europea",
+      "score": 0.5108269154628279,
+      "entropy": 0.037135885446332395,
+      "disagreement": 1.0
+    },
+    {
+      "word": "parlamento",
+      "score": 0.5081788462848899,
+      "entropy": 0.028056985659835238,
+      "disagreement": 1.0
+    },
+    {
+      "word": "permitirá",
+      "score": 0.5069309151381154,
+      "entropy": 0.023778456263244152,
+      "disagreement": 1.0
+    },
+    {
+      "word": "haga",
+      "score": 0.5058345385171776,
+      "entropy": 0.02001953125,
+      "disagreement": 1.0
+    },
+    {
+      "word": "aprobar",
+      "score": 0.5042527798165162,
+      "entropy": 0.014596474764402956,
+      "disagreement": 1.0
+    },
+    {
+      "word": "solidaridad",
+      "score": 0.5035759024108976,
+      "entropy": 0.012275801957002841,
+      "disagreement": 1.0
+    },
+    {
+      "word": "señor",
+      "score": 0.5029384365216386,
+      "entropy": 0.010090251453220844,
+      "disagreement": 1.0
+    },
+    {
+      "word": "rutelli",
+      "score": 0.501910737104812,
+      "entropy": 0.006566786094481358,
+      "disagreement": 1.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_text_id": "epic_st_21-07-04-p-006-org-es",
+  "event_id": "epic_21-07-04-p",
+  "specific_topic": "Election of Quaestors",
+  "candidates": [
+    {
+      "term": "quizá",
+      "score": 1.0
+    },
+    {
+      "term": "alguna",
+      "score": 1.0
+    },
+    {
+      "term": "cosa",
+      "score": 1.0
+    },
+    {
+      "term": "aquí",
+      "score": 1.0
+    }
+  ]
+}

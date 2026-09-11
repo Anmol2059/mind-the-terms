@@ -1,0 +1,173 @@
+{
+ "source_text_id": "epic_st_01-04-04-m-028-org-es",
+ "rows": [
+  {
+   "term": "avance",
+   "D": 0.25602155656666153,
+   "R": 1.0,
+   "C": 0.06681677539802433,
+   "U": 0.017106534842167204,
+   "debug": {
+    "p_biased": 0.9332857557424071,
+    "p_unbiased": 0.8664689803443828,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "provector",
+   "D": 0.9999996619891635,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Roslander",
+   "D": 0.9962769248904977,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "penagre",
+   "D": 0.8730462912986006,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": null
+   }
+  },
+  {
+   "term": "sociedad",
+   "D": 0.8675948541246788,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "ejército",
+   "D": 0.6118678206788748,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "respectuosa",
+   "D": 0.40356682935419175,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "quería",
+   "D": 0.2614373756800146,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "pleno",
+   "D": 0.22459661422506516,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "respeto",
+   "D": 0.1404055840487051,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "ausentarse",
+   "D": 0.1383601683911446,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "reunión",
+   "D": 0.1323947769685543,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "organismo",
+   "D": 0.10761551128470095,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "precisamente",
+   "D": 0.08276268724166189,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.5866357334867129,
+    "p_unbiased": 0.7204626857031213,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "asistir",
+   "D": 0.06713192220337794,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9675557297210468,
+    "p_unbiased": 0.9722604960839758,
+    "chunk": 0
+   }
+  }
+ ]
+}

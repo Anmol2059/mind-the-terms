@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-07-04-m-002-org-es",
+  "event_id": "epic_20-07-04-m",
+  "specific_topic": "Election of the President of the European Parliament",
+  "candidates": [
+    {
+      "word": "europe",
+      "score": 0.730429926329003,
+      "entropy": 0.6946010589599609,
+      "disagreement": 1.0
+    },
+    {
+      "word": "partid",
+      "score": 0.5976185261619732,
+      "entropy": 0.2942596604116261,
+      "disagreement": 1.0
+    },
+    {
+      "word": "comple",
+      "score": 0.5555485603209169,
+      "entropy": 0.16744562983512878,
+      "disagreement": 1.0
+    },
+    {
+      "word": "ciudadan",
+      "score": 0.508620233319438,
+      "entropy": 0.0259867487475276,
+      "disagreement": 1.0
+    },
+    {
+      "word": "europe",
+      "score": 0.5001645731809734,
+      "entropy": 0.0004983433755114675,
+      "disagreement": 1.0
+    },
+    {
+      "word": "convención",
+      "score": 0.41563338920372483,
+      "entropy": 0.3485629465430975,
+      "disagreement": 0.6
+    },
+    {
+      "word": "estado",
+      "score": 0.4000376177798778,
+      "entropy": 0.00011565406748559326,
+      "disagreement": 0.8
+    },
+    {
+      "word": "gotemborg",
+      "score": 0.38984310239022657,
+      "entropy": 0.27082173246890306,
+      "disagreement": 0.6
+    },
+    {
+      "word": "pueblos",
+      "score": 0.32839500343100936,
+      "entropy": 0.38703104853630066,
+      "disagreement": 0.4
+    },
+    {
+      "word": "español",
+      "score": 0.31784915007254416,
+      "entropy": 0.9581140875816345,
+      "disagreement": 0.0
+    },
+    {
+      "word": "historia",
+      "score": 0.31137927942735544,
+      "entropy": 0.9386115670204163,
+      "disagreement": 0.0
+    },
+    {
+      "word": "ambiental",
+      "score": 0.296841320040388,
+      "entropy": 0.894788920879364,
+      "disagreement": 0.0
+    },
+    {
+      "word": "movilizar",
+      "score": 0.26723812872812036,
+      "entropy": 0.20268219957749048,
+      "disagreement": 0.4
+    },
+    {
+      "word": "mucho",
+      "score": 0.23158843967942375,
+      "entropy": 0.6980932354927063,
+      "disagreement": 0.0
+    },
+    {
+      "word": "soy",
+      "score": 0.2288518772678537,
+      "entropy": 0.6898442506790161,
+      "disagreement": 0.0
+    },
+    {
+      "word": "secretario",
+      "score": 0.2219120226038223,
+      "entropy": 0.36748900916427374,
+      "disagreement": 0.2
+    },
+    {
+      "word": "lisboa",
+      "score": 0.20904718388343513,
+      "entropy": 0.32870975136756897,
+      "disagreement": 0.2
+    },
+    {
+      "word": "inteligible",
+      "score": 0.20852624481146645,
+      "entropy": 0.02570343352999771,
+      "disagreement": 0.4
+    },
+    {
+      "word": "todos",
+      "score": 0.2050117214529129,
+      "entropy": 0.6179814338684082,
+      "disagreement": 0.0
+    },
+    {
+      "word": "afín",
+      "score": 0.2015213744746198,
+      "entropy": 0.004588231192125629,
+      "disagreement": 0.4
+    }
+  ]
+}

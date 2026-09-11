@@ -1,0 +1,43 @@
+{
+  "source_text_id": "epic_st_08-03-04-p-072-org-es",
+  "event_id": "epic_08-03-04-p",
+  "specific_topic": null,
+  "candidates": [
+    "la violencia",
+    "el programa Daphne",
+    "sensibilidad",
+    "igualdad"
+  ],
+  "detail": [
+    {
+      "original": "violence",
+      "grounded": "la violencia",
+      "how": "translated"
+    },
+    {
+      "original": "programme_daphne",
+      "grounded": "el programa Daphne",
+      "how": "translated"
+    },
+    {
+      "original": "united_earl_union",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "sensibility",
+      "grounded": "sensibilidad",
+      "how": "translated"
+    },
+    {
+      "original": "prevention",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "equality",
+      "grounded": "igualdad",
+      "how": "translated"
+    }
+  ]
+}

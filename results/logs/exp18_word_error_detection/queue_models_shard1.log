@@ -1,0 +1,1189 @@
+=== openai/whisper-tiny on cuda:1 shard 1/2 Sat Aug 29 16:58:45 CEST 2026 ===
+[16:58:45] exp18 signal extraction [openai/whisper-tiny]: shard 1/2, 63 sessions
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+The following generation flags are not valid and may be ignored: ['output_attentions', 'output_scores']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:00:15]   [5/63] epic_st_09-02-04-p-060-org-es words=64 (7.8s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:01:27]   [10/63] epic_st_10-02-04-p-170-org-es words=623 (11.2s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:03:20]   [15/63] epic_st_11-02-04-m-035-org-es words=943 (14.9s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:04:12]   [20/63] epic_st_12-02-04-p-109-org-es words=524 (13.8s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:06:24]   [25/63] epic_st_20-04-04-m-046-org-es words=768 (16.3s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:07:49]   [30/63] epic_st_20-07-04-m-008-org-es words=1343 (16.5s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:08:01]   [35/63] epic_st_20-07-04-p-012-org-es words=149 (14.4s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:08:29]   [40/63] epic_st_21-07-04-p-006-org-es words=401 (13.3s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:09:13]   [45/63] epic_st_22-07-04-m-006-org-es words=37 (12.8s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:09:45]   [50/63] epic_st_25-02-04-p-034-org-es words=710 (12.2s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:11:58]   [55/63] epic_st_30-03-04-m-011-org-es words=325 (13.5s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:13:15]   [60/63] epic_st_31-03-04-m-023-org-es words=670 (13.7s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:13:55]   [63/63] epic_st_31-03-04-m-054-org-es words=249 (13.6s/session)
+[17:13:55] Shard 1 complete: 63 sessions
+=== openai/whisper-base on cuda:1 shard 1/2 Sat Aug 29 17:13:56 CEST 2026 ===
+[17:13:56] exp18 signal extraction [openai/whisper-base]: shard 1/2, 63 sessions
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+The following generation flags are not valid and may be ignored: ['output_attentions', 'output_scores']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:16:08]   [5/63] epic_st_09-02-04-p-060-org-es words=66 (9.5s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:17:39]   [10/63] epic_st_10-02-04-p-170-org-es words=444 (13.9s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:20:15]   [15/63] epic_st_11-02-04-m-035-org-es words=1358 (19.7s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:21:22]   [20/63] epic_st_12-02-04-p-109-org-es words=757 (18.1s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:24:07]   [25/63] epic_st_20-04-04-m-046-org-es words=776 (21.1s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:25:52]   [30/63] epic_st_20-07-04-m-008-org-es words=970 (21.1s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:26:08]   [35/63] epic_st_20-07-04-p-012-org-es words=85 (18.5s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:26:44]   [40/63] epic_st_21-07-04-p-006-org-es words=100 (17.1s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:27:37]   [45/63] epic_st_22-07-04-m-006-org-es words=36 (16.4s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:28:22]   [50/63] epic_st_25-02-04-p-034-org-es words=483 (15.6s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:31:14]   [55/63] epic_st_30-03-04-m-011-org-es words=322 (17.3s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:32:42]   [60/63] epic_st_31-03-04-m-023-org-es words=647 (17.4s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:33:25]   [63/63] epic_st_31-03-04-m-054-org-es words=246 (17.2s/session)
+[17:33:25] Shard 1 complete: 63 sessions
+=== openai/whisper-medium on cuda:1 shard 1/2 Sat Aug 29 17:33:26 CEST 2026 ===
+[17:33:26] exp18 signal extraction [openai/whisper-medium]: shard 1/2, 63 sessions
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+The following generation flags are not valid and may be ignored: ['output_attentions', 'output_scores']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:47:15]   [5/63] epic_st_09-02-04-p-060-org-es words=60 (26.9s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:51:06]   [10/63] epic_st_10-02-04-p-170-org-es words=446 (36.6s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[17:57:13]   [15/63] epic_st_11-02-04-m-035-org-es words=371 (48.8s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:00:07]   [20/63] epic_st_12-02-04-p-109-org-es words=518 (45.3s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:06:01]   [25/63] epic_st_20-04-04-m-046-org-es words=692 (50.4s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:10:25]   [30/63] epic_st_20-07-04-m-008-org-es words=970 (50.8s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:10:57]   [35/63] epic_st_20-07-04-p-012-org-es words=83 (44.5s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:12:25]   [40/63] epic_st_21-07-04-p-006-org-es words=96 (41.1s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:14:44]   [45/63] epic_st_22-07-04-m-006-org-es words=37 (39.6s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:16:43]   [50/63] epic_st_25-02-04-p-034-org-es words=335 (38.0s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:23:28]   [55/63] epic_st_30-03-04-m-011-org-es words=357 (41.9s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:26:40]   [60/63] epic_st_31-03-04-m-023-org-es words=334 (41.7s/session)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/experiments/exp18_word_error_detection/extract_signals.py:109: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _ = librosa.load(p, sr=sr, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[18:28:31]   [63/63] epic_st_31-03-04-m-054-org-es words=239 (41.4s/session)
+[18:28:31] Shard 1 complete: 63 sessions
+=== queue done on cuda:1 ===

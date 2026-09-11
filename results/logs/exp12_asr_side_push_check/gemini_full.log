@@ -1,0 +1,772 @@
+[19:45:51] exp12 ASR-side push check: glossary=fused_sugd_gemini shard 0/1, 126/126 sessions
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[19:47:20]   [10/126] epic_st_09-02-04-p-060-org-es (8.9s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[19:52:34]   [20/126] epic_st_10-02-04-p-170-org-es (20.2s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[19:56:20]   [30/126] epic_st_11-02-04-m-035-org-es (21.0s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[19:57:55]   [40/126] epic_st_12-02-04-p-109-org-es (18.1s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:03:19]   [50/126] epic_st_20-04-04-m-046-org-es (21.0s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:05:46]   [60/126] epic_st_20-07-04-m-008-org-es (19.9s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:06:45]   [70/126] epic_st_20-07-04-p-012-org-es (17.9s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:08:04]   [80/126] epic_st_21-07-04-p-006-org-es (16.7s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:10:20]   [90/126] epic_st_22-07-04-m-006-org-es (16.3s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:12:48]   [100/126] epic_st_25-02-04-p-034-org-es (16.2s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:18:22]   [110/126] epic_st_30-03-04-m-011-org-es (17.7s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:21:53]   [120/126] epic_st_31-03-04-m-023-org-es (18.0s/session)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+/mnt/thau08a/aguragain/TFM/methods/injection/logit_biasing.py:43: UserWarning: PySoundFile failed. Trying audioread instead.
+  y, _sr = librosa.load(audio_path, sr=sample_rate, mono=True)
+/mnt/thau08a/aguragain/TFM/venv/lib/python3.12/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+[20:23:44]   [126/126] epic_st_31-03-04-m-054-org-es (18.0s/session)
+[20:23:44] Written: /mnt/thau08a/aguragain/TFM/experiments/exp12_asr_side_push_check/results/asr_side_push_check_fused_sugd_gemini_2026-08-28_19-45-47.json

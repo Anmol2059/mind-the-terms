@@ -1,0 +1,37 @@
+{
+  "source_text_id": "epic_st_22-07-04-m-050-org-es",
+  "event_id": "epic_22-07-04-m",
+  "specific_topic": "Announcement of the Conference of Presidents' proposals, Appointments to committees",
+  "candidates": [
+    "diputados",
+    "grupos políticos",
+    "presidente"
+  ],
+  "detail": [
+    {
+      "original": "diputados",
+      "grounded": "diputados",
+      "how": "as-is"
+    },
+    {
+      "original": "comisiones",
+      "grounded": null,
+      "how": "dropped"
+    },
+    {
+      "original": "grupos políticos",
+      "grounded": "grupos políticos",
+      "how": "as-is"
+    },
+    {
+      "original": "presidente",
+      "grounded": "presidente",
+      "how": "as-is"
+    },
+    {
+      "original": "cortar el micrófono",
+      "grounded": null,
+      "how": "dropped"
+    }
+  ]
+}

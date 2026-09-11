@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_30-03-04-p-187-org-es",
+ "rows": [
+  {
+   "term": "refrendada",
+   "D": 0.9070986532889574,
+   "R": 1.0,
+   "C": 0.10533100833889664,
+   "U": 0.09554561581378108,
+   "debug": {
+    "p_biased": 0.8891120416824988,
+    "p_unbiased": 0.7837810333436022,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "hacer",
+   "D": 0.9975692510998315,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.0770299881696701,
+    "p_unbiased": 0.1291680932044983,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Refiéndose",
+   "D": 0.9947859313045389,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "todos",
+   "D": 0.9919593162744349,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "Lachette",
+   "D": 0.9913007560540295,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 5
+   }
+  },
+  {
+   "term": "asesinados",
+   "D": 0.95163128366767,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "envergadura",
+   "D": 0.9351183814941375,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "sutil",
+   "D": 0.9349504440956792,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Beirut",
+   "D": 0.8083101534170709,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "diálogo",
+   "D": 0.6871168115602163,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "saudí",
+   "D": 0.6499498855623708,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7011561964114166,
+    "p_unbiased": 0.8384085014682157,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "cumbre",
+   "D": 0.5966264569294564,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "pleno",
+   "D": 0.45774690378063576,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.7347496219416149,
+    "p_unbiased": 0.8397082097485399,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "siguiente",
+   "D": 0.42519366091580674,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  },
+  {
+   "term": "engañarnos",
+   "D": 0.41899720977378296,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9584450184578982,
+    "p_unbiased": 0.9609579806937752,
+    "chunk": 2
+   }
+  }
+ ]
+}

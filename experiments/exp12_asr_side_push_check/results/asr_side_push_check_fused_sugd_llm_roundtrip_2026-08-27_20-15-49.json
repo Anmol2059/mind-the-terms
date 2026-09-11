@@ -1,0 +1,6151 @@
+{
+  "glossary": "fused_sugd_llm_roundtrip",
+  "n_sessions": 126,
+  "records": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "terms_grounded": [
+        "señora",
+        "proceder",
+        "vía",
+        "señor"
+      ],
+      "terms_ungrounded": [
+        "osland",
+        "turkey"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "terms_grounded": [
+        "precisamente",
+        "presidente",
+        "referencia",
+        "organismo",
+        "bien"
+      ],
+      "terms_ungrounded": [
+        "respectuosa"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-014-org-es",
+      "terms_grounded": [
+        "demostrando",
+        "conseguir",
+        "esa",
+        "hombre",
+        "cosas",
+        "hay"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-020-org-es",
+      "terms_grounded": [
+        "solucionar",
+        "muertas",
+        "llevan",
+        "mundo",
+        "gracias"
+      ],
+      "terms_ungrounded": [
+        "violence"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-031-org-es",
+      "terms_grounded": [
+        "señor",
+        "comisario",
+        "pediría",
+        "ulterior",
+        "ser"
+      ],
+      "terms_ungrounded": [
+        "paten"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 11,
+          "score": 0.9090909090909091
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-054-org-es",
+      "terms_grounded": [
+        "agua",
+        "debidamente",
+        "concretamente",
+        "proyecta",
+        "señor",
+        "obra"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-057-org-es",
+      "terms_grounded": [
+        "escucharlos",
+        "insolidarias",
+        "menosprecian",
+        "señor",
+        "presidente"
+      ],
+      "terms_ungrounded": [
+        "parliament"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-072-org-es",
+      "terms_grounded": [
+        "modificaciones",
+        "multidisciplinar"
+      ],
+      "terms_ungrounded": [
+        "responsabil",
+        "violence",
+        "discapacit",
+        "programme_daphne"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-007-org-es",
+      "terms_grounded": [
+        "señor",
+        "gracias",
+        "solicitarle",
+        "solicito",
+        "presidente"
+      ],
+      "terms_ungrounded": [
+        "orden_de_bono"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 14,
+          "score": 0.7857142857142857
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 14,
+          "score": 0.6428571428571429
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 14,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-060-org-es",
+      "terms_grounded": [
+        "partir",
+        "procederá",
+        "señor",
+        "palabra"
+      ],
+      "terms_ungrounded": [
+        "cerc",
+        "credit_rating_agencies"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-02-04-p-063-org-es",
+      "terms_grounded": [
+        "opt-out",
+        "directiva n.o.",
+        "argumentación"
+      ],
+      "terms_ungrounded": [
+        "trabaj",
+        "interrogaciones",
+        "lar"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-029-org-es",
+      "terms_grounded": [
+        "consejo",
+        "directiva",
+        "desvirtuado",
+        "procedimiento",
+        "codecisión"
+      ],
+      "terms_ungrounded": [
+        "inten"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 11,
+          "score": 0.9090909090909091
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 11,
+          "score": 0.9090909090909091
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_09-03-04-m-038-org-es",
+      "terms_grounded": [
+        "adoptados",
+        "señor",
+        "administrativos"
+      ],
+      "terms_ungrounded": [
+        "van",
+        "intellectual_property",
+        "juríd"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-058-org-es",
+      "terms_grounded": [
+        "comisión",
+        "negativo",
+        "neutraliza",
+        "pac",
+        "impacto",
+        "deshacen"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-m-074-org-es",
+      "terms_grounded": [
+        "terror",
+        "definitivamente"
+      ],
+      "terms_ungrounded": [
+        "humanitar",
+        "mur",
+        "parliament",
+        "inac"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-156-org-es",
+      "terms_grounded": [
+        "agrícola",
+        "teniendo",
+        "comisario",
+        "consecuentemente"
+      ],
+      "terms_ungrounded": [
+        "zibar",
+        "agricultural"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 11,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-159-org-es",
+      "terms_grounded": [
+        "señor",
+        "comisario",
+        "mañana",
+        "votará",
+        "informe"
+      ],
+      "terms_ungrounded": [
+        "fisch"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-164-org-es",
+      "terms_grounded": [
+        "norte",
+        "merluza",
+        "pesca",
+        "evidentemente",
+        "señor",
+        "fundamentalmente"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 22,
+          "total": 23,
+          "score": 0.9565217391304348
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 22,
+          "total": 23,
+          "score": 0.9565217391304348
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 23,
+          "total": 23,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-165-org-es",
+      "terms_grounded": [
+        "señor",
+        "técnicas",
+        "medidas",
+        "norte"
+      ],
+      "terms_ungrounded": [
+        "sousé",
+        "mer"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-170-org-es",
+      "terms_grounded": [
+        "gracias",
+        "socioeconómico",
+        "evidentemente",
+        "presidente",
+        "reglamento"
+      ],
+      "terms_ungrounded": [
+        "pes"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-173-org-es",
+      "terms_grounded": [
+        "salmón",
+        "comisión",
+        "interrumpimos",
+        "cuatro",
+        "durante"
+      ],
+      "terms_ungrounded": [
+        "comission"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 13,
+          "score": 0.9230769230769231
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-183-org-es",
+      "terms_grounded": [
+        "presupuesto",
+        "multiplicamos",
+        "unión europea",
+        "negociadora"
+      ],
+      "terms_ungrounded": [
+        "flex",
+        "financi"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 5,
+          "score": 0.8
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-191-org-es",
+      "terms_grounded": [
+        "comisión",
+        "próximas",
+        "elección",
+        "elevado",
+        "realidades"
+      ],
+      "terms_ungrounded": [
+        "dogma"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-194-org-es",
+      "terms_grounded": [
+        "descendiendo",
+        "incorporación",
+        "bruta",
+        "renta",
+        "gasto",
+        "pago"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-02-04-p-202-org-es",
+      "terms_grounded": [
+        "comisión",
+        "visualiza",
+        "saludamos",
+        "señorías",
+        "gracias"
+      ],
+      "terms_ungrounded": [
+        "financier"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_10-03-04-m-008-org-es",
+      "terms_grounded": [
+        "británicos",
+        "incluidos",
+        "ampliación",
+        "consejo europeo",
+        "perfectamente",
+        "funcion"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-017-org-es",
+      "terms_grounded": [
+        "criminalidad",
+        "acompañamiento"
+      ],
+      "terms_ungrounded": [
+        "miem",
+        "afsj",
+        "leg",
+        "freedom"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 1,
+          "total": 2,
+          "score": 0.5
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-022-org-es",
+      "terms_grounded": [
+        "miembros",
+        "libertades",
+        "desgraciadamente",
+        "asilo",
+        "transmitiéndole"
+      ],
+      "terms_ungrounded": [
+        "deb"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 13,
+          "total": 14,
+          "score": 0.9285714285714286
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-032-org-es",
+      "terms_grounded": [
+        "justicia",
+        "incorporadas",
+        "además",
+        "libertad",
+        "cit"
+      ],
+      "terms_ungrounded": [
+        "freedom"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 23,
+          "total": 24,
+          "score": 0.9583333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 23,
+          "total": 24,
+          "score": 0.9583333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 22,
+          "total": 24,
+          "score": 0.9166666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-035-org-es",
+      "terms_grounded": [
+        "comisión",
+        "reforzamiento",
+        "gracias",
+        "conseguiremos"
+      ],
+      "terms_ungrounded": [
+        "freedom",
+        "security"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-041-org-es",
+      "terms_grounded": [
+        "progresión",
+        "favor",
+        "examen",
+        "desarme nuclear",
+        "conformidad"
+      ],
+      "terms_ungrounded": [
+        "virsma"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 5,
+          "score": 0.8
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-m-054-org-es",
+      "terms_grounded": [
+        "momentos",
+        "tribuna",
+        "hacerles",
+        "pues",
+        "don"
+      ],
+      "terms_ungrounded": [
+        "comun"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_11-02-04-p-123-org-es",
+      "terms_grounded": [
+        "presidenta",
+        "sharón",
+        "cisjordanas"
+      ],
+      "terms_ungrounded": [
+        "hum",
+        "israel",
+        "israelopalestino"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-010-org-es",
+      "terms_grounded": [
+        "presidente",
+        "criminalidad"
+      ],
+      "terms_ungrounded": [
+        "comport",
+        "afghanistan",
+        "criminal",
+        "taliban"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-028-org-es",
+      "terms_grounded": [
+        "conformidad",
+        "señorías",
+        "señor",
+        "patten",
+        "comisión",
+        "queda"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-m-038-org-es",
+      "terms_grounded": [
+        "terrorismos",
+        "debería",
+        "pór",
+        "consideración"
+      ],
+      "terms_ungrounded": [
+        "democratization",
+        "agromediterrá"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-086-org-es",
+      "terms_grounded": [
+        "alguna",
+        "observación",
+        "acta",
+        "señor",
+        "sido"
+      ],
+      "terms_ungrounded": [
+        "sitting"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-089-org-es",
+      "terms_grounded": [
+        "aprobada",
+        "señor",
+        "unitaria",
+        "autor",
+        "lugar"
+      ],
+      "terms_ungrounded": [
+        "señores"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-104-org-es",
+      "terms_grounded": [
+        "señor",
+        "comisión",
+        "conformidad",
+        "seis"
+      ],
+      "terms_ungrounded": [
+        "commission",
+        "services_of_general_interest"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-109-org-es",
+      "terms_grounded": [
+        "concretamente",
+        "remitiría",
+        "perry",
+        "responsabilidad"
+      ],
+      "terms_ungrounded": [
+        "jurispr",
+        "directive"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_12-02-04-p-112-org-es",
+      "terms_grounded": [
+        "señor",
+        "dar",
+        "debate",
+        "procedemos",
+        "resolución"
+      ],
+      "terms_ungrounded": [
+        "gall"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-012-org-es",
+      "terms_grounded": [
+        "concretamente",
+        "semana",
+        "seguridad marítima",
+        "anticontaminación",
+        "legislatura"
+      ],
+      "terms_ungrounded": [
+        "introdu"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 18,
+          "total": 18,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 17,
+          "total": 18,
+          "score": 0.9444444444444444
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 18,
+          "total": 18,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-013-org-es",
+      "terms_grounded": [
+        "investigaciones",
+        "significativos"
+      ],
+      "terms_ungrounded": [
+        "pes",
+        "vascopasura",
+        "seguridad_maritima",
+        "pesca_en_galicia"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-016-org-es",
+      "terms_grounded": [
+        "gue",
+        "catástrofe",
+        "verdaderamente",
+        "medioambientales"
+      ],
+      "terms_ungrounded": [
+        "consec",
+        "europe"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-021-org-es",
+      "terms_grounded": [
+        "audiciones",
+        "catástrofe",
+        "gubernamentales",
+        "pre petróleo prestige"
+      ],
+      "terms_ungrounded": [
+        "pregunt",
+        "españ"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-024-org-es",
+      "terms_grounded": [
+        "adecuadamente",
+        "entonces",
+        "instando",
+        "armador"
+      ],
+      "terms_ungrounded": [
+        "refug",
+        "inapropi"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-032-org-es",
+      "terms_grounded": [
+        "medioambiente",
+        "señor",
+        "gobierno",
+        "gracias",
+        "refuerzo",
+        "felicitaciones"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 15,
+          "total": 15,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 15,
+          "total": 15,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 15,
+          "total": 15,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-033-org-es",
+      "terms_grounded": [
+        "investigación",
+        "ninguneados",
+        "contaminar",
+        "hundirse",
+        "prestige"
+      ],
+      "terms_ungrounded": [
+        "ester"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 7,
+          "score": 0.7142857142857143
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-040-org-es",
+      "terms_grounded": [
+        "seguridad",
+        "tercer",
+        "anticontaminación",
+        "contaminaciones"
+      ],
+      "terms_ungrounded": [
+        "costa",
+        "europe"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-046-org-es",
+      "terms_grounded": [
+        "competencia",
+        "ingresos",
+        "estrangulamiento"
+      ],
+      "terms_ungrounded": [
+        "equilib",
+        "iniciat",
+        "tarifa"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-062-org-es",
+      "terms_grounded": [
+        "queda",
+        "publicada",
+        "partir",
+        "procederá",
+        "será",
+        "parlamento"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-064-org-es",
+      "terms_grounded": [
+        "tiene",
+        "señor",
+        "conformidad",
+        "procedemos",
+        "señora"
+      ],
+      "terms_ungrounded": [
+        "pal"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-065-org-es",
+      "terms_grounded": [
+        "gracias",
+        "señor",
+        "estados",
+        "control",
+        "tiempo",
+        "normativa"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 13,
+          "score": 0.9230769230769231
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-073-org-es",
+      "terms_grounded": [
+        "señor",
+        "procederá",
+        "traslada",
+        "señora",
+        "queda",
+        "disposición"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-075-org-es",
+      "terms_grounded": [
+        "señor",
+        "procedemos",
+        "lugar",
+        "carretera",
+        "relativa",
+        "mínimos"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-077-org-es",
+      "terms_grounded": [
+        "ferroviario",
+        "integrando",
+        "espacio",
+        "establecimiento",
+        "túnel"
+      ],
+      "terms_ungrounded": [
+        "tunnel"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-078-org-es",
+      "terms_grounded": [
+        "aplicar",
+        "hemiciclo",
+        "horas",
+        "señor",
+        "europea"
+      ],
+      "terms_ungrounded": [
+        "tunnel"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-04-04-m-081-org-es",
+      "terms_grounded": [
+        "señor",
+        "procederemos",
+        "presidirá",
+        "amplia",
+        "partir"
+      ],
+      "terms_ungrounded": [
+        "esbóboda"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-002-org-es",
+      "terms_grounded": [
+        "enfrentamiento",
+        "parlamento",
+        "constitucional"
+      ],
+      "terms_ungrounded": [
+        "europe",
+        "president",
+        "partid"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-008-org-es",
+      "terms_grounded": [
+        "parlamento",
+        "europarlamentarios",
+        "legislatura",
+        "permanentemente"
+      ],
+      "terms_ungrounded": [
+        "inc",
+        "just"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 17,
+          "total": 17,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 17,
+          "total": 17,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 17,
+          "total": 17,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-013-org-es",
+      "terms_grounded": [
+        "señor",
+        "señora",
+        "seguridad",
+        "tenga",
+        "plenitud"
+      ],
+      "terms_ungrounded": [
+        "frass"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-m-018-org-es",
+      "terms_grounded": [
+        "sesión",
+        "tenga",
+        "termine",
+        "presentarse",
+        "señor"
+      ],
+      "terms_ungrounded": [
+        "gómez"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-001-org-es",
+      "terms_grounded": [
+        "candidaturas",
+        "señora",
+        "señor"
+      ],
+      "terms_ungrounded": [
+        "ele",
+        "vice-presidents",
+        "ses"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 25,
+          "total": 36,
+          "score": 0.6944444444444444
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 25,
+          "total": 36,
+          "score": 0.6944444444444444
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 35,
+          "total": 36,
+          "score": 0.9722222222222222
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-003-org-es",
+      "terms_grounded": [
+        "señora",
+        "ningún",
+        "hay",
+        "cuestión",
+        "número",
+        "mínimo"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-005-org-es",
+      "terms_grounded": [
+        "razón",
+        "puesta",
+        "señora",
+        "atendamos",
+        "formular"
+      ],
+      "terms_ungrounded": [
+        "declaré"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-007-org-es",
+      "terms_grounded": [
+        "diputados",
+        "acudiendo",
+        "votar",
+        "compañero",
+        "trance",
+        "alguien"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 8,
+          "score": 0.875
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-008-org-es",
+      "terms_grounded": [
+        "voto",
+        "haya",
+        "todo",
+        "cerrado",
+        "mundo"
+      ],
+      "terms_ungrounded": [
+        "cer"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-009-org-es",
+      "terms_grounded": [
+        "recuento",
+        "reanudará",
+        "anunciada",
+        "timbre",
+        "medio",
+        "monitores"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 8,
+          "score": 0.875
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-010-org-es",
+      "terms_grounded": [
+        "determinado",
+        "cuestión"
+      ],
+      "terms_ungrounded": [
+        "rochberndt",
+        "vice-presidents",
+        "saryuszwolski",
+        "regl"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_20-07-04-p-012-org-es",
+      "terms_grounded": [
+        "kaufmann",
+        "recuento",
+        "despacho",
+        "miroslav"
+      ],
+      "terms_ungrounded": [
+        "gerardo",
+        "vice-presidents"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-04-04-m-055-org-es",
+      "terms_grounded": [
+        "continúan",
+        "rantisi",
+        "gobierno",
+        "asimismo",
+        "dispone"
+      ],
+      "terms_ungrounded": [
+        "cin"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 9,
+          "score": 0.7777777777777778
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-002-org-es",
+      "terms_grounded": [
+        "consejo",
+        "diputados",
+        "comunicarles",
+        "procedido",
+        "aprobada"
+      ],
+      "terms_ungrounded": [
+        "sper"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-004-org-es",
+      "terms_grounded": [
+        "diputado",
+        "señor",
+        "presidencia",
+        "efectos",
+        "actividad",
+        "tales"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 8,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-031-org-es",
+      "terms_grounded": [
+        "designar",
+        "sobre",
+        "conmemoramos"
+      ],
+      "terms_ungrounded": [
+        "moné",
+        "peque",
+        "presidency"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 8,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-035-org-es",
+      "terms_grounded": [
+        "señor",
+        "cerrado",
+        "acoger",
+        "queda"
+      ],
+      "terms_ungrounded": [
+        "valken",
+        "presidency"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-m-039-org-es",
+      "terms_grounded": [
+        "consejo",
+        "presidencia",
+        "diputados",
+        "actividad",
+        "señor",
+        "programa"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-001-org-es",
+      "terms_grounded": [
+        "observación",
+        "cuestores",
+        "hacer",
+        "diputados"
+      ],
+      "terms_ungrounded": [
+        "aprobado",
+        "reúna"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-003-org-es",
+      "terms_grounded": [
+        "señor",
+        "diputados",
+        "acta",
+        "permítase",
+        "constará"
+      ],
+      "terms_ungrounded": [
+        "bradburn"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 7,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-005-org-es",
+      "terms_grounded": [
+        "perfectamente",
+        "utilizarlo",
+        "convierta",
+        "conocido"
+      ],
+      "terms_ungrounded": [
+        "vot",
+        "gracias"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-006-org-es",
+      "terms_grounded": [
+        "trata",
+        "ningún",
+        "simplemente",
+        "virus",
+        "ocupa",
+        "nos"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-007-org-es",
+      "terms_grounded": [
+        "piloto",
+        "adecuadamente"
+      ],
+      "terms_ungrounded": [
+        "359",
+        "quorum",
+        "sign",
+        "candidatura"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-008-org-es",
+      "terms_grounded": [
+        "escrutadores",
+        "patrick",
+        "bersani",
+        "daniel",
+        "justas"
+      ],
+      "terms_ungrounded": [
+        "palekis"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 7,
+          "score": 0.2857142857142857
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-030-org-es",
+      "terms_grounded": [
+        "continuación",
+        "figueiredo",
+        "constarán",
+        "señora",
+        "cámara",
+        "ser"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 10,
+          "score": 0.9
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 10,
+          "score": 0.9
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-042-org-es",
+      "terms_grounded": [
+        "parlamento",
+        "agramante",
+        "fase",
+        "permitido",
+        "gracias",
+        "candidato"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-044-org-es",
+      "terms_grounded": [
+        "candidato",
+        "competencias",
+        "abstención",
+        "designación",
+        "pediría"
+      ],
+      "terms_ungrounded": [
+        "europe"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_21-07-04-p-056-org-es",
+      "terms_grounded": [
+        "mañana",
+        "casillas",
+        "página",
+        "jornada",
+        "gracias",
+        "web"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-04-04-m-039-org-es",
+      "terms_grounded": [
+        "empleo",
+        "gracias",
+        "instrumento",
+        "horizontalización"
+      ],
+      "terms_ungrounded": [
+        "escéticos",
+        "específic"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-001-org-es",
+      "terms_grounded": [
+        "tres",
+        "abogado",
+        "continuaremos",
+        "señor bossi",
+        "modificación"
+      ],
+      "terms_ungrounded": [
+        "ámb"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 10,
+          "score": 0.6
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 10,
+          "score": 0.6
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 10,
+          "score": 0.7
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-004-org-es",
+      "terms_grounded": [
+        "comisión",
+        "instituciones",
+        "consideraciones",
+        "presidente"
+      ],
+      "terms_ungrounded": [
+        "pregunt",
+        "design"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 16,
+          "total": 16,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 16,
+          "total": 16,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 16,
+          "total": 16,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-006-org-es",
+      "terms_grounded": [
+        "diputados",
+        "señores",
+        "utilizando",
+        "interrumpan",
+        "visto",
+        "puedo"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-023-org-es",
+      "terms_grounded": [
+        "comisión",
+        "intervención",
+        "mediateur"
+      ],
+      "terms_ungrounded": [
+        "tab",
+        "bureau",
+        "rect"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 14,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-045-org-es",
+      "terms_grounded": [
+        "ciertamente",
+        "muchas",
+        "decir",
+        "gracias",
+        "estaba",
+        "menos"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-046-org-es",
+      "terms_grounded": [
+        "diputados",
+        "comprendo",
+        "señoras",
+        "miembro",
+        "puestos",
+        "fijado"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-048-org-es",
+      "terms_grounded": [
+        "cuestión",
+        "orden",
+        "señor",
+        "expresara",
+        "obstante",
+        "adelante"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-050-org-es",
+      "terms_grounded": [
+        "comisión",
+        "diputadas",
+        "jefe",
+        "breves",
+        "estar"
+      ],
+      "terms_ungrounded": [
+        "intervin"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_22-07-04-m-061-org-es",
+      "terms_grounded": [
+        "madame",
+        "escrutadores",
+        "señora"
+      ],
+      "terms_ungrounded": [
+        "luling",
+        "luli",
+        "vot"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 12,
+          "score": 0.8333333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 12,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 11,
+          "total": 12,
+          "score": 0.9166666666666666
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-024-org-es",
+      "terms_grounded": [
+        "gracias",
+        "comisión",
+        "especificidades",
+        "parlamento europeo"
+      ],
+      "terms_ungrounded": [
+        "president",
+        "financi"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 20,
+          "total": 20,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 20,
+          "total": 20,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 15,
+          "total": 20,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-027-org-es",
+      "terms_grounded": [
+        "comisaria",
+        "vicepresidenta",
+        "comisión",
+        "comprendemos",
+        "vamos"
+      ],
+      "terms_ungrounded": [
+        "signatorios"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-030-org-es",
+      "terms_grounded": [
+        "señor",
+        "corresponderá",
+        "manifestar",
+        "parlamento",
+        "competitividad",
+        "lamentablemente"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-034-org-es",
+      "terms_grounded": [
+        "obligatoriamente",
+        "concentrar",
+        "distintas",
+        "contrario",
+        "cuantos",
+        "pensionistas"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-037-org-es",
+      "terms_grounded": [
+        "comunitario",
+        "recorrido",
+        "estado",
+        "gender balance",
+        "infraestructuras"
+      ],
+      "terms_ungrounded": [
+        "afghanistan"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 6,
+          "score": 0.8333333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 6,
+          "score": 0.8333333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 6,
+          "score": 0.8333333333333334
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-043-org-es",
+      "terms_grounded": [
+        "gracias",
+        "fundamentalmente",
+        "transfronterizo"
+      ],
+      "terms_ungrounded": [
+        "economic",
+        "arrancio",
+        "financial"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 4,
+          "score": 0.75
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-047-org-es",
+      "terms_grounded": [
+        "especialmente",
+        "tanto",
+        "estrategia de lisboa",
+        "fehacientemente"
+      ],
+      "terms_ungrounded": [
+        "gobierno",
+        "comunidad euroasiática"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-072-org-es",
+      "terms_grounded": [
+        "definitiva",
+        "gustaría",
+        "puedan",
+        "señor",
+        "objetivos"
+      ],
+      "terms_ungrounded": [
+        "investigation_and_development"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-081-org-es",
+      "terms_grounded": [
+        "desgraciadamente",
+        "intervinientes"
+      ],
+      "terms_ungrounded": [
+        "sobre",
+        "economic",
+        "impulsor",
+        "financial"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 2,
+          "total": 2,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_25-02-04-p-096-org-es",
+      "terms_grounded": [
+        "realización",
+        "considero",
+        "habilitar",
+        "cuanto"
+      ],
+      "terms_ungrounded": [
+        "vitoriad",
+        "quick_start_list"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 5,
+          "total": 5,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-007-org-es",
+      "terms_grounded": [
+        "gracias",
+        "señor",
+        "implementación",
+        "esperanzadora"
+      ],
+      "terms_ungrounded": [
+        "dialogue",
+        "cooperation"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-008-org-es",
+      "terms_grounded": [
+        "fundamentalmente"
+      ],
+      "terms_ungrounded": [
+        "obiol",
+        "solid",
+        "dialogue",
+        "cará",
+        "cooperation"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 1,
+          "total": 1,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 1,
+          "total": 1,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 1,
+          "total": 1,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-009-org-es",
+      "terms_grounded": [
+        "parlamentaria",
+        "introducirnos",
+        "bilaterales",
+        "unión europea"
+      ],
+      "terms_ungrounded": [
+        "general",
+        "americana"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-011-org-es",
+      "terms_grounded": [
+        "gracias",
+        "mercosur",
+        "previsiones",
+        "diálogo político",
+        "insatisfactoria"
+      ],
+      "terms_ungrounded": [
+        "com"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 9,
+          "score": 0.8888888888888888
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-012-org-es",
+      "terms_grounded": [
+        "américa",
+        "característico"
+      ],
+      "terms_ungrounded": [
+        "intercamb",
+        "americana_latina",
+        "president",
+        "andean_community"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 8,
+          "total": 8,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-040-org-es",
+      "terms_grounded": [
+        "reconocerle",
+        "animal",
+        "inaplicables"
+      ],
+      "terms_ungrounded": [
+        "batadero",
+        "rep",
+        "próxim"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-046-org-es",
+      "terms_grounded": [
+        "todo",
+        "transporte",
+        "centrar",
+        "interior",
+        "sobre"
+      ],
+      "terms_ungrounded": [
+        "leg"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 18,
+          "total": 20,
+          "score": 0.9
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 18,
+          "total": 20,
+          "score": 0.9
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 20,
+          "total": 20,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-062-org-es",
+      "terms_grounded": [
+        "grandemente",
+        "animales",
+        "transportistas"
+      ],
+      "terms_ungrounded": [
+        "frot",
+        "protection",
+        "europe"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 6,
+          "total": 6,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-065-org-es",
+      "terms_grounded": [
+        "investigando",
+        "determinados",
+        "perjudicar"
+      ],
+      "terms_ungrounded": [
+        "avanzada",
+        "prote",
+        "document"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 3,
+          "total": 3,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-m-066-org-es",
+      "terms_grounded": [
+        "debate",
+        "contempla",
+        "comportamientos"
+      ],
+      "terms_ungrounded": [
+        "despropor",
+        "transport",
+        "incongru"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-p-172-org-es",
+      "terms_grounded": [
+        "gracias",
+        "señor",
+        "justicia",
+        "asesinato",
+        "interposición"
+      ],
+      "terms_ungrounded": [
+        "europe"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_30-03-04-p-187-org-es",
+      "terms_grounded": [
+        "textualmente",
+        "asesinatos",
+        "marruecos",
+        "definitivamente"
+      ],
+      "terms_ungrounded": [
+        "moder",
+        "asesin"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 7,
+          "total": 7,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-012-org-es",
+      "terms_grounded": [
+        "parlamento",
+        "trabajando",
+        "constitución",
+        "desgraciadamente",
+        "comunidad europea"
+      ],
+      "terms_ungrounded": [
+        "cualific"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-023-org-es",
+      "terms_grounded": [
+        "gracias",
+        "desigualdades",
+        "señor",
+        "terrorismo",
+        "estadounidense"
+      ],
+      "terms_ungrounded": [
+        "policí"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 12,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-024-org-es",
+      "terms_grounded": [
+        "eta",
+        "batasuna",
+        "parlamento"
+      ],
+      "terms_ungrounded": [
+        "terrorist",
+        "ultraradicales",
+        "engañ"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-027-org-es",
+      "terms_grounded": [
+        "eurodiputados",
+        "gracias",
+        "familiares",
+        "terrorismo",
+        "desgraciadamente"
+      ],
+      "terms_ungrounded": [
+        "aprob"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 10,
+          "total": 10,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-028-org-es",
+      "terms_grounded": [
+        "escenificamos",
+        "sobre",
+        "comun",
+        "terrorismo",
+        "oportunidades",
+        "había"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 9,
+          "total": 9,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-041-org-es",
+      "terms_grounded": [
+        "recalcitrantes",
+        "incluidos",
+        "cumbre",
+        "particularmente"
+      ],
+      "terms_ungrounded": [
+        "amer",
+        "vas"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 4,
+          "total": 4,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-044-org-es",
+      "terms_grounded": [
+        "señorías",
+        "constitución",
+        "terrorismo",
+        "desgraciadamente",
+        "libertades públicas"
+      ],
+      "terms_ungrounded": [
+        "porque"
+      ],
+      "baseline": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 13,
+          "total": 13,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": 0.0
+        }
+      }
+    },
+    {
+      "source_text_id": "epic_st_31-03-04-m-054-org-es",
+      "terms_grounded": [
+        "negativamente",
+        "determinados",
+        "terrorismo",
+        "identidad",
+        "clave",
+        "día internacional contra el terrorismo"
+      ],
+      "terms_ungrounded": [],
+      "baseline": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "prompt_only": {
+        "grounded": {
+          "hits": 14,
+          "total": 14,
+          "score": 1.0
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      },
+      "logit_only": {
+        "grounded": {
+          "hits": 12,
+          "total": 14,
+          "score": 0.8571428571428571
+        },
+        "ungrounded": {
+          "hits": 0,
+          "total": 0,
+          "score": null
+        }
+      }
+    }
+  ]
+}

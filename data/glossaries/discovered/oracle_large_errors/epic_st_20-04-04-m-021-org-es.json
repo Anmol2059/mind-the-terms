@@ -1,0 +1,19 @@
+{
+  "source_text_id": "epic_st_20-04-04-m-021-org-es",
+  "event_id": "epic_20-04-04-m",
+  "specific_topic": "Safety at sea",
+  "candidates": [
+    {
+      "term": "práctica",
+      "score": 1.0
+    },
+    {
+      "term": "habitual",
+      "score": 1.0
+    },
+    {
+      "term": "movió",
+      "score": 1.0
+    }
+  ]
+}

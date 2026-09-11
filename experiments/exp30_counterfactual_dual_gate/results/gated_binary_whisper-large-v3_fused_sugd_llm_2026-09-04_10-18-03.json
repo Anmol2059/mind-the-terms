@@ -1,0 +1,11 @@
+{
+ "model_tag": "whisper-large-v3",
+ "glossary": "fused_sugd_llm",
+ "mode": "binary",
+ "n_sessions": 126,
+ "gated_term_acc": 0.8764805414551607,
+ "gated_hits": 518,
+ "gated_total": 591,
+ "avg_terms_gated_in": 1.3,
+ "avg_terms_available": 6.0
+}

@@ -1,0 +1,175 @@
+{
+ "source_text_id": "epic_st_20-04-04-m-013-org-es",
+ "rows": [
+  {
+   "term": "final",
+   "D": 0.8074763160445305,
+   "R": 1.0,
+   "C": 0.2172343134880066,
+   "U": 0.17541156317375822,
+   "debug": {
+    "p_biased": 0.9827384352684021,
+    "p_unbiased": 0.7655041217803955,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "ciudad",
+   "D": 0.9884764648985379,
+   "R": 1.0,
+   "C": 0.043177127838134766,
+   "U": 0.0426795746899117,
+   "debug": {
+    "p_biased": 0.842494547367096,
+    "p_unbiased": 0.7993174195289612,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "discrepemos",
+   "D": 0.5906546469083058,
+   "R": 1.0,
+   "C": 0.005788876852663494,
+   "U": 0.0034192270134056207,
+   "debug": {
+    "p_biased": 0.9392448769773905,
+    "p_unbiased": 0.933456000124727,
+    "chunk": 2
+   }
+  },
+  {
+   "term": "Pestige",
+   "D": 0.999898473760653,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "STERX",
+   "D": 0.9991858642183075,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "apoyada",
+   "D": 0.9942794584722642,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "prestigio",
+   "D": 0.9938802215253347,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "exija",
+   "D": 0.9309622014906106,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 8
+   }
+  },
+  {
+   "term": "Sterks",
+   "D": 0.9902101786005593,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.773086981502878,
+    "p_unbiased": 0.7935355023851783,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "vasco-pasura",
+   "D": 0.8776841744426794,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "subestándar",
+   "D": 0.8308043287519524,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "Junta",
+   "D": 0.808788896289066,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 6
+   }
+  },
+  {
+   "term": "mundo",
+   "D": 0.7984524744085895,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "marítima",
+   "D": 0.783280350968118,
+   "R": 0.9375,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9997575757833633,
+    "p_unbiased": 0.9998595626631758,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Prestige",
+   "D": 0.8825292939051621,
+   "R": 0.75,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 3
+   }
+  }
+ ]
+}

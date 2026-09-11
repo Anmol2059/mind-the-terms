@@ -1,0 +1,43 @@
+{
+  "condition": "dynamic",
+  "glossary": "fused_sugd_llm_roundtrip",
+  "tau": 0.01,
+  "beta": 100.0,
+  "top_n": 6,
+  "n_sessions": 2,
+  "term_acc": 0.8461538461538461,
+  "term_hits": 11,
+  "term_total": 13,
+  "comet_kiwi": 0.7632546722888947,
+  "bleu": 16.395280263829846,
+  "chrf": 55.311897463655576,
+  "vs_baseline_comet_kiwi": {
+    "delta": -0.022874444723129272,
+    "ci_low": -0.026644647121429443,
+    "ci_high": -0.0191042423248291,
+    "p_value": 0.0,
+    "n": 2
+  },
+  "avg_prompt_tier": 28.0,
+  "avg_logit_tier": 0.0,
+  "per_utterance": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "mt_output": "Thank you very much, Mrs Gebhardt, I will convey your request to the President of this House and we will simply proceed with the agenda, with Mr Oslander's report on the progress made by Turkey in 2003 on the road to accession, please, Mr Oslander.",
+      "n_prompt_tier": 26,
+      "n_logit_tier": 0,
+      "term_acc_score": 1.0,
+      "term_hits": 2,
+      "term_total": 2
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "mt_output": "Well, thank you, Mr President, I am sorry that the Commissioner has had to be absent to attend another meeting, and in that sense, he is not present at what is a discussion of the highest organ of Parliament, which is the plenary, precisely, is he not? I wanted to say and congratulate the President, Mr Oslander, because I think he has made a good report. Progress has been made in Turkey, but there are still many gaps, particularly with regard to the role of the army and also with regard to respect for minorities in Turkey. The European Union must deepen and move forward. I think there is a considerable risk from those who want a European Union which is not much more than a free trade union and therefore see in enlargement and the incorporation of other countries the possibility that the European Union will not move towards political unity. Therefore, in this sense, I believe that Turkey should be required to meet the Copenhagen criteria exactly and to move towards a more democratic society that is more respectful of minorities. Thank you, Mr President.",
+      "n_prompt_tier": 30,
+      "n_logit_tier": 0,
+      "term_acc_score": 0.8181818181818182,
+      "term_hits": 9,
+      "term_total": 11
+    }
+  ]
+}

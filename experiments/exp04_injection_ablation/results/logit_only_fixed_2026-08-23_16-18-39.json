@@ -1,0 +1,41 @@
+{
+  "condition": "logit_only_fixed",
+  "weight": 1.5,
+  "n_sessions": 3,
+  "term_acc": 0.7619047619047619,
+  "term_hits": 16,
+  "term_total": 21,
+  "comet_kiwi": 0.6242786844571432,
+  "bleu": 6.321665328036848,
+  "chrf": 39.61494684250164,
+  "vs_baseline_comet_kiwi": {
+    "delta": -0.16920989751815796,
+    "ci_low": -0.46106064319610596,
+    "ci_high": -0.002685725688934326,
+    "p_value": 0.0,
+    "n": 3
+  },
+  "per_utterance": [
+    {
+      "source_text_id": "epic_st_01-04-04-m-006-org-es",
+      "mt_output": "Thank you very much Mrs. Gebhardt. I will convey your request to the President of this House and we will simply proceed with the agenda with Mr Oslander's report on the progress made by Turkey in 2003 on the road to accession. Please, Mr. Oslander, please.",
+      "term_acc_score": 1.0,
+      "term_hits": 2,
+      "term_total": 2
+    },
+    {
+      "source_text_id": "epic_st_01-04-04-m-028-org-es",
+      "mt_output": "Well, thank you, Mr. Chairman. I regret that the Commissioner has had to be absent for another meeting and is therefore not present at what is a discussion of the highest organ of Parliament, which is the Plenary. I wanted to say and congratulate the President Mr Oslander because I think he has made a good report. Progress has been made in Turkey, but there are still many gaps, particularly as regards the role of the army and also as regards respect, thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Mr President. Thank you, Chairman. Thank you, Mr President. Thank you and may I move towards a more democratic society and one that is more respectful of minorities. Thank you, Mr President.",
+      "term_acc_score": 0.6,
+      "term_hits": 6,
+      "term_total": 10
+    },
+    {
+      "source_text_id": "epic_st_08-03-04-p-014-org-es",
+      "mt_output": "Mr President, I should like to begin by thanking you for including in the agenda, as a prelude to the start of this part-session, this mini-debate on the occasion of Working Women's Day. It is a tradition that in all countries this day is dedicated to some act, to some declaration, to remember the work of women, to remember the equality between men and women and that there is still much to be done to make that equality real. That is what we are going to see in the following debates, so I simply want to make this call for this line of Parliament to be maintained as an example of an institution that is moving forward on the path of defending women's rights and we will see in the debates of the following reports how there is still much to be done to achieve that equality and to ensure that women and men have a recognition be always demonstrating, Mrs Napolitano, that we work better than men, they simply have to recognize our work in the same way that the work done by male colleagues is recognized. Thank you. Thank you so much.",
+      "term_acc_score": 0.8888888888888888,
+      "term_hits": 8,
+      "term_total": 9
+    }
+  ]
+}

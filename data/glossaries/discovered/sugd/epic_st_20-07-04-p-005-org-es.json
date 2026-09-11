@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_20-07-04-p-005-org-es",
+  "event_id": "epic_20-07-04-p",
+  "specific_topic": "Election of the Vice-Presidents of the European Parliament",
+  "candidates": [
+    {
+      "word": "vot",
+      "score": 0.500835872333846,
+      "entropy": 0.009770218282938004,
+      "disagreement": 1.0
+    },
+    {
+      "word": "declaré",
+      "score": 0.4099417624138041,
+      "entropy": 0.11596514363773167,
+      "disagreement": 0.8
+    },
+    {
+      "word": "políticos",
+      "score": 0.3000747770739969,
+      "entropy": 0.0008941552514443174,
+      "disagreement": 0.6
+    },
+    {
+      "word": "razón",
+      "score": 0.30001474713449083,
+      "entropy": 0.0001940726797329262,
+      "disagreement": 0.6
+    },
+    {
+      "word": "voto",
+      "score": 0.24088038316801508,
+      "entropy": 0.4767782539129257,
+      "disagreement": 0.4
+    },
+    {
+      "word": "señora",
+      "score": 0.20194152213358124,
+      "entropy": 0.022664553369395435,
+      "disagreement": 0.4
+    },
+    {
+      "word": "puesta",
+      "score": 0.20056135868154368,
+      "entropy": 0.00656877871369943,
+      "disagreement": 0.4
+    },
+    {
+      "word": "parece",
+      "score": 0.20008671887772722,
+      "entropy": 0.0010334232356399298,
+      "disagreement": 0.4
+    },
+    {
+      "word": "gil",
+      "score": 0.20004227252290438,
+      "entropy": 0.0005150799115654081,
+      "disagreement": 0.4
+    },
+    {
+      "word": "razón",
+      "score": 0.13151720421392765,
+      "entropy": 0.367582768201828,
+      "disagreement": 0.2
+    },
+    {
+      "word": "audiencia",
+      "score": 0.1011840901714418,
+      "entropy": 0.013831212534569204,
+      "disagreement": 0.2
+    },
+    {
+      "word": "transmitiré",
+      "score": 0.10004371851508541,
+      "entropy": 0.0005319433955719433,
+      "disagreement": 0.2
+    },
+    {
+      "word": "interrumpirla",
+      "score": 0.08364768487921789,
+      "entropy": 0.9755400853173342,
+      "disagreement": 0.0
+    },
+    {
+      "word": "grupos",
+      "score": 0.07920437344610824,
+      "entropy": 0.923721194267273,
+      "disagreement": 0.0
+    },
+    {
+      "word": "puesta",
+      "score": 0.04838291035372697,
+      "entropy": 0.5642744028300513,
+      "disagreement": 0.0
+    },
+    {
+      "word": "sugerencia",
+      "score": 0.013565334218966977,
+      "entropy": 0.1582240479280396,
+      "disagreement": 0.0
+    },
+    {
+      "word": "está",
+      "score": 0.0064003754255364115,
+      "entropy": 0.07466469705104828,
+      "disagreement": 0.0
+    },
+    {
+      "word": "nos",
+      "score": 0.00042056153535587775,
+      "entropy": 0.004926770925521851,
+      "disagreement": 0.0
+    },
+    {
+      "word": "atendamos",
+      "score": 0.00039822348004182304,
+      "entropy": 0.004666259531707813,
+      "disagreement": 0.0
+    },
+    {
+      "word": "formular",
+      "score": 0.00033227161433100786,
+      "entropy": 0.0038971141329966486,
+      "disagreement": 0.0
+    }
+  ]
+}

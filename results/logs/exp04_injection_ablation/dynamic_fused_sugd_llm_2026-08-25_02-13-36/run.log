@@ -1,0 +1,5 @@
+[02:13:36] exp04 dynamic policy (glossary=fused_sugd_llm, tau=0.01, beta=100.0, top_n=6): shard 0/2, 63/126 sessions
+[02:13:41] Resuming from checkpoint /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/.checkpoint_dynamic_fused_sugd_llm_tau0.01_beta100.0_shard0of2.json: 59/63 sessions already done
+[02:16:46]   [60/63] epic_st_31-03-04-m-012-org-es termacc=0.942 prompt_tier=22 logit_tier=0 (3.1s/session avg)
+[02:22:33]   [63/63] epic_st_31-03-04-m-044-org-es termacc=0.800 prompt_tier=23 logit_tier=0 (8.4s/session avg)
+[02:22:33] Shard 0/2 complete: 63 sessions written to /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/.checkpoint_dynamic_fused_sugd_llm_tau0.01_beta100.0_shard0of2.json. Run --num-shards 1 with a combined checkpoint (or the finalize step) to score the full corpus.

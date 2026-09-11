@@ -1,0 +1,173 @@
+{
+ "source_text_id": "epic_st_11-02-04-m-035-org-es",
+ "rows": [
+  {
+   "term": "co-desarrollo",
+   "D": 0.6238016164321545,
+   "R": 1.0,
+   "C": 0.17229225263342574,
+   "U": 0.10747618569146809,
+   "debug": {
+    "p_biased": 0.9652543213096189,
+    "p_unbiased": 0.7929620686761931,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "Sevilla",
+   "D": 0.7052991908205741,
+   "R": 1.0,
+   "C": 0.10864322556691841,
+   "U": 0.07662597908048467,
+   "debug": {
+    "p_biased": 0.9510902261126767,
+    "p_unbiased": 0.8424470005457583,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "Iniciación",
+   "D": 0.9980243545020596,
+   "R": 1.0,
+   "C": 0.0023097612050175798,
+   "U": 0.0023051979356915695,
+   "debug": {
+    "p_biased": 0.9852467817149657,
+    "p_unbiased": 0.9829370205099481,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "hecho",
+   "D": 0.9999898513511308,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "cometidión",
+   "D": 0.9991190073038511,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "seguiremos",
+   "D": 0.9820612714328566,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "recíproca",
+   "D": 0.777119217566343,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "terceros",
+   "D": 0.7739999626020339,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 2
+   }
+  },
+  {
+   "term": "notaridad",
+   "D": 0.7378980209236766,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "financieros",
+   "D": 0.6552989825371058,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "flujos",
+   "D": 0.6526818852810485,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "señalar",
+   "D": 0.6480575218301863,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "niveles",
+   "D": 0.6275518810013508,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "origen",
+   "D": 0.5945509333051764,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 1
+   }
+  },
+  {
+   "term": "cobrado",
+   "D": 0.5883955882159856,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  }
+ ]
+}

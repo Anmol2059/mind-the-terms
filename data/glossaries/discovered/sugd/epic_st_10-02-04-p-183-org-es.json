@@ -1,0 +1,127 @@
+{
+  "source_text_id": "epic_st_10-02-04-p-183-org-es",
+  "event_id": "epic_10-02-04-p",
+  "specific_topic": "Broad political framework for the next financial perspective: Making Europe prosper - policy agenda and budgetary means for an enlarged Union 2007-2013",
+  "candidates": [
+    {
+      "word": "flex",
+      "score": 0.6692835830504675,
+      "entropy": 1.040794849395752,
+      "disagreement": 1.0
+    },
+    {
+      "word": "financi",
+      "score": 0.6149679504254083,
+      "entropy": 0.7068513631820679,
+      "disagreement": 1.0
+    },
+    {
+      "word": "din",
+      "score": 0.5694437914762405,
+      "entropy": 0.4269596338272095,
+      "disagreement": 1.0
+    },
+    {
+      "word": "colegas",
+      "score": 0.5117785343066203,
+      "entropy": 0.6872421883235802,
+      "disagreement": 0.8
+    },
+    {
+      "word": "antifasc",
+      "score": 0.5085223332134896,
+      "entropy": 0.05240219659875341,
+      "disagreement": 1.0
+    },
+    {
+      "word": "comisión",
+      "score": 0.500122455871248,
+      "entropy": 0.0007580531382700428,
+      "disagreement": 1.0
+    },
+    {
+      "word": "porque",
+      "score": 0.4633318210956231,
+      "entropy": 0.389382004737854,
+      "disagreement": 0.8
+    },
+    {
+      "word": "parte",
+      "score": 0.41666203700552257,
+      "entropy": 0.10244674049317837,
+      "disagreement": 0.8
+    },
+    {
+      "word": "consejo",
+      "score": 0.4107469535117342,
+      "entropy": 0.06607961177360266,
+      "disagreement": 0.8
+    },
+    {
+      "word": "han",
+      "score": 0.401583371608541,
+      "entropy": 0.009740058332681656,
+      "disagreement": 0.8
+    },
+    {
+      "word": "ello",
+      "score": 0.4003696262826086,
+      "entropy": 0.002277706778841093,
+      "disagreement": 0.8
+    },
+    {
+      "word": "convención",
+      "score": 0.4001475101296267,
+      "entropy": 0.0009120917820837349,
+      "disagreement": 0.8
+    },
+    {
+      "word": "cosa",
+      "score": 0.3799312417313264,
+      "entropy": 0.4914385974407196,
+      "disagreement": 0.6
+    },
+    {
+      "word": "prioritarias",
+      "score": 0.37802551723767785,
+      "entropy": 0.4797218181192875,
+      "disagreement": 0.6
+    },
+    {
+      "word": "a15",
+      "score": 0.36012400746869083,
+      "entropy": 0.369659718281279,
+      "disagreement": 0.6
+    },
+    {
+      "word": "hacienda",
+      "score": 0.3381942755876477,
+      "entropy": 0.2348312948209544,
+      "disagreement": 0.6
+    },
+    {
+      "word": "señorías",
+      "score": 0.332282472362016,
+      "entropy": 0.19848433385292688,
+      "disagreement": 0.6
+    },
+    {
+      "word": "permítanme",
+      "score": 0.32800694815456494,
+      "entropy": 0.1721975469699828,
+      "disagreement": 0.6
+    },
+    {
+      "word": "vigo",
+      "score": 0.3256083427037654,
+      "entropy": 0.15745043591596186,
+      "disagreement": 0.6
+    },
+    {
+      "word": "gracias",
+      "score": 0.320375106991673,
+      "entropy": 0.740095654502511,
+      "disagreement": 0.4
+    }
+  ]
+}

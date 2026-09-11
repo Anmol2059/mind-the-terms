@@ -1,0 +1,177 @@
+{
+ "source_text_id": "epic_st_09-02-04-p-063-org-es",
+ "rows": [
+  {
+   "term": "optau",
+   "D": 0.9801008853067307,
+   "R": 1.0,
+   "C": 0.7119060437106195,
+   "U": 0.6977397436959902,
+   "debug": {
+    "p_biased": 0.9808572155383848,
+    "p_unbiased": 0.2689511718277653,
+    "chunk": 8
+   }
+  },
+  {
+   "term": "derogaciones",
+   "D": 0.9975454900102589,
+   "R": 1.0,
+   "C": 0.555080350292823,
+   "U": 0.5537179000279203,
+   "debug": {
+    "p_biased": 0.8866601322438696,
+    "p_unbiased": 0.3315797819510467,
+    "chunk": 5
+   }
+  },
+  {
+   "term": "optout",
+   "D": 0.942109441073295,
+   "R": 1.0,
+   "C": 0.43376309215091824,
+   "U": 0.4086523043045257,
+   "debug": {
+    "p_biased": 0.9108790729262068,
+    "p_unbiased": 0.4771159807752886,
+    "chunk": 3
+   }
+  },
+  {
+   "term": "opt-out",
+   "D": 0.55784178490326,
+   "R": 1.0,
+   "C": 0.24700262016625207,
+   "U": 0.13778838250932401,
+   "debug": {
+    "p_biased": 0.9858259445189765,
+    "p_unbiased": 0.7388233243527245,
+    "chunk": 9
+   }
+  },
+  {
+   "term": "señalada",
+   "D": 0.8407356807684713,
+   "R": 1.0,
+   "C": 0.037469659335497285,
+   "U": 0.03150207954959201,
+   "debug": {
+    "p_biased": 0.6373887535334382,
+    "p_unbiased": 0.5999190941979409,
+    "chunk": 1
+   }
+  },
+  {
+   "term": "colegas",
+   "D": 0.45463628858230754,
+   "R": 1.0,
+   "C": 0.014724739956559874,
+   "U": 0.006694401124189989,
+   "debug": {
+    "p_biased": 0.939166858116461,
+    "p_unbiased": 0.9244421181599011,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "aglomeración",
+   "D": 0.9997045002736504,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "diciendo",
+   "D": 0.9995139062421577,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 11
+   }
+  },
+  {
+   "term": "opting",
+   "D": 0.9981886268003266,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 4
+   }
+  },
+  {
+   "term": "concilié",
+   "D": 0.9756953632711799,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 7
+   }
+  },
+  {
+   "term": "importante",
+   "D": 0.9711844073506615,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "p_biased": 0.9912574291229248,
+    "p_unbiased": 0.9915885329246521,
+    "chunk": 0
+   }
+  },
+  {
+   "term": "hagan",
+   "D": 0.8590256245167031,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "larga",
+   "D": 0.6944202225373839,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "Termino",
+   "D": 0.5856234580259371,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 10
+   }
+  },
+  {
+   "term": "93-104",
+   "D": 0.44656604029731434,
+   "R": 1.0,
+   "C": 0.0,
+   "U": 0.0,
+   "debug": {
+    "reason": "term_not_in_biased_output_either",
+    "chunk": 0
+   }
+  }
+ ]
+}
