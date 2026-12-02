@@ -135,12 +135,45 @@ pre.bib{font:13px/1.55 var(--mono);padding:20px;margin:0;overflow-x:auto;white-s
 .copy{position:absolute;top:12px;right:12px}
 footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink3)}
 
+/* walkthrough */
+.walk{padding:22px 24px 20px}
+.rail{list-style:none;margin:0 0 22px;padding:0;display:flex;gap:6px;overflow-x:auto}
+.rail li{flex:1;min-width:84px;font:500 12px var(--sans);color:var(--ink3);padding:8px 6px 0;border-top:3px solid var(--rule);cursor:pointer;white-space:nowrap;transition:color .2s,border-color .2s}
+.rail li.done{border-color:var(--mt-soft);color:var(--ink2)}
+.rail li.on{border-color:var(--mt);color:var(--ink);font-weight:600}
+.wstage{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;min-height:330px;align-items:start}
+.wno{font:600 12px var(--sans);letter-spacing:.1em;color:var(--mt);margin-bottom:6px}
+.wbody{color:var(--ink2);font-size:15px} .wbody p{margin:0 0 10px} .wbody b{color:var(--ink)}
+.wvis{animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wnav{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
+.dots{display:flex;gap:7px} .dots i{width:8px;height:8px;border-radius:50%;background:var(--rule);transition:all .2s}
+.dots i.on{background:var(--mt);width:22px;border-radius:4px}
+.wnav .btn:disabled{opacity:.4;cursor:default}
+.player{display:flex;align-items:center;gap:14px;padding:16px;border-radius:12px;background:var(--base-soft)}
+.play{width:44px;height:44px;border-radius:50%;border:0;background:var(--mt);color:#fff;cursor:pointer;flex:none;display:grid;place-items:center}
+.play svg{width:18px;height:18px}
+.wave{flex:1;height:56px}
+.line{font:18px/1.55 var(--serif);padding:14px 16px;border-radius:10px;background:var(--base-soft);margin:10px 0}
+.tag{display:inline-block;font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{font:15px var(--serif);padding:6px 11px;border-radius:999px;border:1px solid var(--rule);background:var(--card)}
+.chip.hi{border-color:var(--mt);background:var(--mt-soft)}
+.chip small{font:11px var(--sans);color:var(--ink3);margin-left:6px}
+.samples{font:13px/1.5 var(--mono);color:var(--ink2)}
+.tbl6{width:100%;font-size:14px} .tbl6 td{padding:7px 8px} .tbl6 td:first-child{font-family:var(--serif);font-size:15px}
+.dec{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dec div{padding:16px;border-radius:12px;font-size:14px}
+.dec .big{font:600 26px var(--serif);margin:4px 0}
+.score{display:flex;gap:18px;align-items:center;margin-top:12px;font-size:15px}
+.score .n{font:600 30px var(--serif)}
 .two>*,.stats>*,.steps>*,.meters>*,.transfer>*,.gate>*{min-width:0}
 .panel,.chartcard,.demo{overflow:hidden}
 @media (max-width:760px){
   .wrap{padding:0 16px} section{padding:52px 0} .eq{white-space:normal;font-size:13px}
   .cand{grid-template-columns:78px 1fr 1fr 38px;gap:8px}
-  .stats,.steps,.meters,.transfer,.two,.gate{grid-template-columns:1fr}
+  .stats,.steps,.meters,.transfer,.two,.gate,.wstage,.dec{grid-template-columns:1fr}
+  .wstage{min-height:0;gap:16px}
   .flow{grid-template-columns:1fr;gap:2px} .flow .txt{margin-bottom:12px}
   .finding{grid-template-columns:1fr}
 }
@@ -161,8 +194,10 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
     <div class="btns">
       <a class="btn" aria-disabled="true" title="Available after the review period">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Paper (soon)</a>
-      <a class="btn primary" href="https://github.com/Anmol2059/mind-the-terms">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Code</a>
+      <a class="btn" aria-disabled="true" title="Released after the review period">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Code (after review)</a>
+      <a class="btn primary" href="#walkthrough">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>See how it works</a>
       <a class="btn" href="#bibtex">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>BibTeX</a>
     </div>
@@ -174,23 +209,26 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
   </div>
 </header>
 
-<section id="example">
+<section id="walkthrough">
   <div class="wrap">
-    <div class="kicker">A real example</div>
-    <h2>One term, through the cascade</h2>
-    <p class="lede">A European Parliament speech on safety at sea. Switch between the plain cascade and our bias to see what changes.</p>
-    <div class="card demo">
-      <div class="toggle" role="group" aria-label="System">
-        <button aria-pressed="true" data-mode="base">Plain cascade</button>
-        <button aria-pressed="false" data-mode="ours">With our bias</button>
+    <div class="kicker">Step by step</div>
+    <h2>Follow one speech through the pipeline</h2>
+    <p class="lede">A real European Parliament speech on safety at sea (EPIC v2.0, session 20-04-04-m-016, Whisper base). Use <b>Next</b> or the arrow keys.</p>
+    <div class="card walk">
+      <ol class="rail" id="rail"></ol>
+      <div class="wstage">
+        <div class="wtext">
+          <div class="wno" id="wno"></div>
+          <h3 id="wtitle"></h3>
+          <div id="wbody" class="wbody"></div>
+        </div>
+        <div class="wvis" id="wvis"></div>
       </div>
-      <div class="flow">
-        <div class="lab">Speaker said</div><div class="txt">… la decisión de alejar el <mark>Prestige</mark> fue un error …</div>
-        <div class="lab">Whisper heard</div><div class="txt">… la decisión de alejar el <mark class="bad">prestick</mark> fue un error …</div>
-        <div class="lab">Translation</div><div class="txt" id="mtline">It is clear that the decision to remove the <mark class="bad">prestick</mark> was a mistake …</div>
-        <div class="lab">Interpreter</div><div class="txt">… look into greater depth in the Prestige, into the <mark class="good">Prestige</mark> disaster …</div>
+      <div class="wnav">
+        <button class="btn" id="wprev">← Back</button>
+        <div class="dots" id="dots"></div>
+        <button class="btn primary" id="wnext">Next →</button>
       </div>
-      <p class="note">Real system output, EPIC v2.0 session 20-04-04-m-016, Whisper base + NLLB-200-3.3B, bias weight <span class="mono">w=2</span>. This case is one of the minority where the bias also repairs a recognition error. In most added hits (71–93%, depending on the Whisper size), Whisper already had the right Spanish word.</p>
     </div>
   </div>
 </section>
@@ -367,12 +405,60 @@ const NS="http://www.w3.org/2000/svg";
 const el=(t,a={},txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;};
 function seg(group,cb){$$(group+" button").forEach(b=>b.addEventListener("click",()=>{$$(group+" button").forEach(x=>x.setAttribute("aria-pressed",x===b));cb(b.dataset.k||b.dataset.mode);}));}
 
-/* example toggle */
-seg(".demo .toggle",m=>{
-  $("#mtline").innerHTML = m==="ours"
-    ? 'It is clear that the decision to move away from the <mark class="good">Prestige</mark> was a mistake …'
-    : 'It is clear that the decision to remove the <mark class="bad">prestick</mark> was a mistake …';
-});
+/* step-by-step walkthrough: real data, EPIC session 20-04-04-m-016 */
+const WAVE={es:[0.14,0.63,0.54,0.23,0.07,0.05,0.04,0.03,0.04,0.05,0.05,0.05,0.06,0.04,0.04,0.2,1.0,0.41,0.37,0.55,0.44,0.63,0.52,0.35,0.55,0.73,0.41,0.65,0.61,0.4,0.39,0.33,0.27,0.37,0.09,0.6,0.48,0.41,0.65,0.61,0.34,0.8,0.74,0.6,0.28,0.11,0.35,0.62,0.11,0.09,0.22,0.49,0.46,0.09,0.07,0.24,0.58,0.6,0.67,0.63,0.21,0.39,0.4,0.36,0.07,0.07,0.05,0.04,0.05,0.03,0.03,0.74,0.81,0.38,0.61,0.23,0.54,0.45,0.45,0.38,0.27,0.55,0.68,0.34,0.51,0.57,0.29,0.4,0.6,0.63],
+ en:[0.08,0.07,0.04,0.06,0.05,0.04,0.04,0.03,0.04,0.03,0.03,0.03,0.47,0.98,0.97,0.55,0.14,0.14,0.07,0.03,0.36,0.97,0.92,0.83,0.63,0.27,0.08,0.07,0.04,0.78,0.2,0.86,0.96,0.79,0.87,0.3,0.97,0.99,0.76,0.48,0.47,0.39,0.47,0.46,0.05,0.72,0.97,0.56,0.21,0.23,0.07,0.37,0.97,0.9,0.97,0.6,0.75,0.79,1.0,0.58,0.11,0.12,0.07,0.04,0.38,0.97,0.7,0.75,0.57,0.14,0.26,0.1,0.1,0.06,0.07,0.05,0.05,0.05,0.05,0.04,0.04,0.06,0.04,0.03,0.04,0.03,0.1,0.09,0.09,0.07]};
+const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20"/></svg>', PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>';
+const player=(k,src,label)=>`<div class="player"><button class="play" data-k="${k}" aria-label="Play ${label}">${PLAY}</button><svg class="wave" id="wave_${k}" viewBox="0 0 450 56" preserveAspectRatio="none"></svg><audio id="aud_${k}" src="${src}" preload="none"></audio></div><p class="caption">${label}</p>`;
+const bad=w=>`<mark class="bad">${w}</mark>`, good=w=>`<mark class="good">${w}</mark>`;
+const SUGD=[["consec",1.06,1.0,.645],["europe",.57,1.0,.578],["gue",1.65,.6,.526],["apart",0,1.0,.5],["fijamos",.36,.6,.35],["gracias",1.01,.4,.339],["informe",.25,.6,.335]];
+const STEPS=[
+ {rail:"Audio",title:"It starts as audio",
+  body:`<p>A Spanish MEP speaks for 3 min 16 s in a debate titled <b>Safety at sea</b>. There is no glossary, no transcript and no translation, only the sound.</p><p>A professional interpreter renders the speech live into English. We use that interpretation only at the very end, to score the output.</p>`,
+  vis:()=>player("es","assets/speaker_es.mp3","Speaker, 40.6–46.4 s of the speech (Spanish)")},
+ {rail:"Whisper",title:"Whisper transcribes",
+  body:`<p>Whisper (here the base size) turns the audio into Spanish text. It gets nearly everything right, but the name of the oil tanker <b>Prestige</b> comes out as <i>prestick</i>.</p><p>Earlier in the same speech, Whisper heard the name correctly.</p>`,
+  vis:()=>`<span class="tag">Whisper base, 43 s</span><div class="line">Queda patente que la decisión de alejar el ${bad("prestick")} fue un error, por lo que urge a hacer una relación de puertos refugios…</div><span class="tag">Same speech, 27 s</span><div class="line">…profundizar sobre la catástrofe del ${good("prestige")} y otras sus consecuencias.</div>`},
+ {rail:"SUGD",title:"SUGD: where is Whisper unsure?",
+  body:`<p>Whisper decodes the speech once greedily and five more times with sampling (T = 0.7). A word scores high when its tokens have high <b>entropy</b>, or when the five samples <b>disagree</b> on it. No glossary or extra model is needed.</p><p>The most uncertain words are often mishearings (<i>gue</i> for the GUE/NGL group) or fillers, so SUGD alone is noisy. The next step adds a second opinion.</p>`,
+  vis:()=>`<div class="cand hdr"><span>word</span><span>entropy</span><span>disagreement</span><span>u</span></div><div class="cands">${SUGD.map(([w,e,d,u])=>`<div class="cand"><span class="w">${w}</span><span class="mini"><b style="width:${e/1.65*100}%;background:var(--asr)"></b></span><span class="mini"><b style="width:${d*100}%;background:var(--mt)"></b></span><span class="mono">${u.toFixed(2)}</span></div>`).join("")}</div><p class="caption">Real SUGD scores for this speech, top seven of twenty.</p>`},
+ {rail:"LLM",title:"A small LLM reads the agenda",
+  body:`<p>Qwen2.5-1.5B-Instruct gets the agenda title and the transcript and lists the domain terms it expects. Because it sees the title, it can propose a term before the speaker says it.</p>`,
+  vis:()=>`<span class="tag">Agenda title</span><div class="line">Safety at sea</div><span class="tag">Proposed terms</span><div class="chips">${["catástrofe","prestige","comisión mare","colega sterckx","puertos refugios","compensaciones económicas","directivas","seguridad marítima","costas europeas","acogida de buques","materias peligrosas"].map(t=>`<span class="chip${t==="prestige"?" hi":""}">${t}</span>`).join("")}</div>`},
+ {rail:"Fuse",title:"Fuse, then keep what Whisper heard",
+  body:`<p>Reciprocal rank fusion merges the two lists so that neither proposer dominates. The six highest candidates that occur in Whisper's own transcript are kept. Each gets its English target from one isolated NLLB translation.</p><p>Isolated translation can miss, most often on names: <i>gue</i> and <i>comisión mare</i> get wrong targets here. None of the other five terms appears in the interpretation, and across all 126 speeches untargeted terms stay unchanged.</p>`,
+  vis:()=>`<table class="tbl6"><thead><tr><th>term</th><th>English target</th><th>from</th></tr></thead><tbody>${[["gue","it 's me","both"],["catástrofe","catastrophe","LLM"],["prestige","prestige","LLM"],["comisión mare","committee of the regions","LLM"],["fijamos","fixed","SUGD"],["puertos refugios","harbours and shelters","LLM"]].map(([a,b,c])=>`<tr${a==="prestige"?' style="background:var(--mt-soft)"':""}><td>${a}</td><td>${b}</td><td class="muted">${c}</td></tr>`).join("")}</tbody></table>`},
+ {rail:"Where",title:"Bias the translator, not the recognizer",
+  body:`<p>The same logit bonus can go to Whisper's decoder or to NLLB's. Across 126 speeches, only the translation side moves terminology accuracy.</p><p>In 71–93% of the hits the bias adds (depending on Whisper size), Whisper had already heard the Spanish word. NLLB had chosen a different English one.</p>`,
+  vis:()=>`<div class="dec"><div style="background:var(--asr-soft)"><span class="tag">Bias Whisper's decoder</span><div class="big">n.s.</div>at every Whisper size</div><div style="background:var(--mt-soft)"><span class="tag">Bias NLLB's decoder</span><div class="big" style="color:var(--mt)">+5.2 to 7.4</div>TermAcc points, p&lt;0.001</div></div><div class="eq">ℓ′<sub>t</sub>(v) = ℓ<sub>t</sub>(v) + w · 𝟙[v ∈ g]&nbsp;&nbsp; w = 2</div>`},
+ {rail:"NLLB",title:"NLLB translates, with a small push",
+  body:`<p>At every decoding step, the tokens of the six English targets get +2 on their logits. Nothing else changes: same model, same beam search, same sentence.</p><p>Here NLLB had copied Whisper's <i>prestick</i>. The bias pulls it to <b>Prestige</b>, so it also repairs a recognition error, which happens in the minority of cases.</p>`,
+  vis:()=>`<span class="tag">NLLB, no bias</span><div class="line">It is clear that the decision to remove the ${bad("prestick")} was a mistake, so it is urgent to draw up a list of safe havens…</div><span class="tag">NLLB, bias w = 2</span><div class="line">It is clear that the decision to move away from the ${good("Prestige")} was a mistake, so it is urgent to draw up a list of safe havens…</div>`},
+ {rail:"Check",title:"Check against the interpreter",
+  body:`<p>The interpreter said <b>Prestige</b> three times in this speech. The plain cascade matched one of those occurrences, and with the bias it matches two.</p><p>Across all 126 speeches this adds 5.8 to 7.0 points of terminology accuracy at every Whisper size, with untargeted terms unchanged and COMET-Kiwi within 0.003.</p>`,
+  vis:()=>player("en","assets/interpreter_en.mp3","Interpreter, same moment (English)")+`<div class="line">it's clear that the decisions surrounding the ${good("Prestige")} were a mistake</div><div class="score"><span class="muted">Prestige matched</span><span class="n">1/3</span><span>→</span><span class="n" style="color:var(--mt)">2/3</span></div>`}
+];
+let cur=0;
+function drawWave(k){const svg=$("#wave_"+k); if(!svg)return; svg.innerHTML=""; const d=WAVE[k], bw=450/d.length;
+  d.forEach((v,i)=>{const h=Math.max(2,v*52); svg.append(el("rect",{x:i*bw+1,width:bw-2,y:28-h/2,height:h,rx:1.5,fill:css("--ink3"),"data-i":i}));});}
+function wirePlayer(k){const b=document.querySelector(`.play[data-k="${k}"]`), a=$("#aud_"+k); if(!b)return; drawWave(k);
+  b.onclick=()=>{ if(a.paused){$$("audio").forEach(x=>{if(x!==a)x.pause();}); a.play();} else a.pause(); };
+  a.onplay=()=>b.innerHTML=PAUSE; a.onpause=a.onended=()=>b.innerHTML=PLAY;
+  a.ontimeupdate=()=>{const f=a.currentTime/(a.duration||1); $$(`#wave_${k} rect`).forEach(r=>r.setAttribute("fill", +r.dataset.i/WAVE[k].length<=f?css("--mt"):css("--ink3")));};}
+function show(i){ cur=Math.max(0,Math.min(STEPS.length-1,i)); const s=STEPS[cur];
+  $$("audio").forEach(a=>a.pause());
+  $("#wno").textContent=`STEP ${cur+1} OF ${STEPS.length}`; $("#wtitle").textContent=s.title; $("#wbody").innerHTML=s.body;
+  const v=$("#wvis"); v.style.animation="none"; v.offsetHeight; v.style.animation=""; v.innerHTML=s.vis();
+  ["es","en"].forEach(wirePlayer);
+  $$("#rail li").forEach((li,j)=>{li.className=j<cur?"done":j===cur?"on":"";});
+  $$("#dots i").forEach((d,j)=>d.className=j===cur?"on":"");
+  $("#wprev").disabled=cur===0; $("#wnext").textContent=cur===STEPS.length-1?"Start over ↺":"Next →"; }
+$("#rail").innerHTML=STEPS.map((s,i)=>`<li data-i="${i}">${i+1}. ${s.rail}</li>`).join("");
+$("#dots").innerHTML=STEPS.map(()=>"<i></i>").join("");
+$$("#rail li").forEach(li=>li.addEventListener("click",()=>show(+li.dataset.i)));
+$("#wprev").onclick=()=>show(cur-1); $("#wnext").onclick=()=>show(cur===STEPS.length-1?0:cur+1);
+document.addEventListener("keydown",e=>{const r=$("#walkthrough").getBoundingClientRect(); if(r.top<innerHeight*.6&&r.bottom>innerHeight*.3){if(e.key==="ArrowRight")show(cur+1); if(e.key==="ArrowLeft")show(cur-1);}});
+{const m=location.hash.match(/step=(\d+)/); show(m?+m[1]-1:0);}
 
 /* Fig. 3: targeted TermAcc by biased decoder (exp34, w=4) */
 const WHERE={large:{none:.8511,asr:.8579,mt:.9036,both:.9154,s:["n.s.","***","***"]},
@@ -450,7 +536,7 @@ io2.observe($("#ftChart"));
 
 /* copy bibtex */
 $("#copy").addEventListener("click",()=>{navigator.clipboard.writeText($("#bib").textContent).then(()=>{$("#copy").textContent="Copied";setTimeout(()=>$("#copy").textContent="Copy",1500);});});
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{drawWhere($("#sizeA [aria-pressed=true]").dataset.k);drawFT();upd();});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{show(cur);drawWhere($("#sizeA [aria-pressed=true]").dataset.k);drawFT();upd();});
 </script>
 </body>
 </html>
