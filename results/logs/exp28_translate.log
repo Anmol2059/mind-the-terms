@@ -1,16 +1,0 @@
-`torch_dtype` is deprecated! Use `dtype` instead!
-588 oracle terms need translation (cache has 2637)
-Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.89it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.69it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.64it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.33it/s]
-  50/588 translated, cache saved
-  100/588 translated, cache saved
-  150/588 translated, cache saved
-  200/588 translated, cache saved
-  250/588 translated, cache saved
-  300/588 translated, cache saved
-  350/588 translated, cache saved
-  400/588 translated, cache saved
-  450/588 translated, cache saved
-  500/588 translated, cache saved
-  550/588 translated, cache saved
-  588/588 translated, cache saved
-done; cache now 3225 terms

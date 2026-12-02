@@ -1,4 +1,0 @@
-[16:42:14] exp04 dynamic policy (glossary=ragm, tau=0.01, beta=100.0, top_n=6): shard 0/1, 2/2 sessions
-[17:19:10]   [2/2] epic_st_01-04-04-m-028-org-es termacc=0.923 prompt_tier=30 logit_tier=0 (1081.9s/session avg)
-[17:19:13] RESULT [dynamic glossary=ragm tau=0.01 beta=100.0]: TermAcc=0.9333 (14/15) COMET-Kiwi=0.7773 BLEU=15.54 chrF=54.30 vs-baseline-delta=-0.0088 p=0.0000 avg_prompt_tier=30.0 avg_logit_tier=0.0 [2166s]
-[17:19:13] Written: /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/dynamic_ragm_tau0.01_beta100.0_2026-08-25_16-42-14.json

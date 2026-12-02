@@ -1,0 +1,104 @@
+{
+ "generated": "2026-09-15T23:32:45",
+ "model": "whisper-large-v3",
+ "mt": "facebook/seamless-m4t-v2-large",
+ "selection": "six highest-fused SUGD+LLM candidates present in the Whisper transcript (as exp37)",
+ "results": {
+  "n_sessions": 126,
+  "conditions": {
+   "seamless": {
+    "termacc_glossary": 0.8069815195071869,
+    "termacc_oracle": 0.7078651685393258,
+    "bleu": 15.937611786989514,
+    "chrf": 57.15164574699857,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5219372219982601,
+    "comet_da": 0.7068272467170443
+   },
+   "seamless+bias(w=2)": {
+    "termacc_glossary": 0.8685831622176592,
+    "termacc_oracle": 0.7116104868913857,
+    "bleu": 15.93403336714085,
+    "chrf": 57.21985930992215,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5198436772066449,
+    "comet_da": 0.7077912962625897,
+    "glossary_delta": 0.061601642710472304,
+    "glossary_p": 0.0,
+    "oracle_delta": 0.0037453183520599342,
+    "oracle_p": 0.7426,
+    "oracle_ci": [
+     0.0,
+     0.013215859030836996
+    ],
+    "kiwi_delta": -0.002093544791615165,
+    "kiwi_p": 0.158,
+    "da_delta": 0.000964049545545409,
+    "da_p": 0.0582,
+    "oracle_clean": {
+     "n": 125,
+     "base": 0.706766917293233,
+     "cond": 0.7105263157894737,
+     "delta": 0.003759398496240629,
+     "p": 0.7476
+    }
+   },
+   "seamless+bias(w=4)": {
+    "termacc_glossary": 0.9034907597535934,
+    "termacc_oracle": 0.7153558052434457,
+    "bleu": 15.800717583790776,
+    "chrf": 57.14287528547064,
+    "collapsed_sessions": 2,
+    "comet_kiwi": 0.5157287449590744,
+    "comet_da": 0.7062178814694995,
+    "glossary_delta": 0.0965092402464065,
+    "glossary_p": 0.0,
+    "oracle_delta": 0.0074906367041198685,
+    "oracle_p": 0.2728,
+    "oracle_ci": [
+     0.0,
+     0.020242914979757165
+    ],
+    "kiwi_delta": -0.0062084770391857,
+    "kiwi_p": 0.0042,
+    "da_delta": -0.0006093652475448463,
+    "da_p": 0.8838,
+    "oracle_clean": {
+     "n": 124,
+     "base": 0.7056603773584905,
+     "cond": 0.7132075471698113,
+     "delta": 0.007547169811320753,
+     "p": 0.2804
+    }
+   },
+   "seamless+bias(w=8)": {
+    "termacc_glossary": 0.839835728952772,
+    "termacc_oracle": 0.40823970037453183,
+    "bleu": 2.259154139024226,
+    "chrf": 22.47310872612095,
+    "collapsed_sessions": 100,
+    "comet_kiwi": 0.32834828095067115,
+    "comet_da": 0.32495964460429694,
+    "glossary_delta": 0.03285420944558515,
+    "glossary_p": 0.2554,
+    "oracle_delta": -0.29962546816479396,
+    "oracle_p": 0.0,
+    "oracle_ci": [
+     -0.39170506912442393,
+     -0.21978021978021978
+    ],
+    "kiwi_delta": -0.19358894104758895,
+    "kiwi_p": 0.0,
+    "da_delta": -0.3818676021127474,
+    "da_p": 0.0,
+    "oracle_clean": {
+     "n": 26,
+     "base": 0.640625,
+     "cond": 0.609375,
+     "delta": -0.03125,
+     "p": 0.5704
+    }
+   }
+  }
+ }
+}

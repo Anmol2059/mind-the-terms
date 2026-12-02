@@ -1,0 +1,123 @@
+{
+ "generated": "2026-09-13T23:33:11",
+ "mt_weight": 2.0,
+ "asr_model": "whisper-small",
+ "term_pool": "six highest-fused candidates present in the Whisper transcript (deployable)",
+ "train_stats": {
+  "base_model": "facebook/nllb-200-3.3B",
+  "train_pairs": 100000,
+  "steps": 3125,
+  "batch": 16,
+  "grad_accum": 2,
+  "lr": 0.0001,
+  "max_len": 128,
+  "epochs": 1,
+  "lora": {
+   "r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "targets": "q,k,v,out_proj"
+  },
+  "val_loss_before": 0.9168200828355354,
+  "val_loss_after": 0.7538282008651385,
+  "minutes": 25.210453021526337
+ },
+ "results": {
+  "n_sessions": 126,
+  "conditions": {
+   "nllb": {
+    "termacc_glossary": 0.8275862068965517,
+    "termacc_oracle": 0.7490636704119851,
+    "bleu": 15.608473154591467,
+    "chrf": 58.06604144654754,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5039067511993741,
+    "comet_da": 0.6977036294956056
+   },
+   "nllb+bias(w=2)": {
+    "termacc_glossary": 0.8850574712643678,
+    "termacc_oracle": 0.7490636704119851,
+    "bleu": 15.607910452228943,
+    "chrf": 58.00887792304532,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5030528207619985,
+    "comet_da": 0.6949019299613105,
+    "glossary_delta": 0.05747126436781613,
+    "glossary_p": 0.0,
+    "oracle_delta": 0.0,
+    "oracle_p": 1.0,
+    "oracle_ci": [
+     -0.01132075471698113,
+     0.010526315789473717
+    ],
+    "kiwi_delta": -0.0008539304373755829,
+    "kiwi_p": 0.4678,
+    "da_delta": -0.002801699534295099,
+    "da_p": 0.1146,
+    "oracle_clean": {
+     "n": 125,
+     "base": 0.7490636704119851,
+     "cond": 0.7490636704119851,
+     "delta": 0.0,
+     "p": 1.0
+    }
+   },
+   "nllb-lora": {
+    "termacc_glossary": 0.8314176245210728,
+    "termacc_oracle": 0.7490636704119851,
+    "bleu": 16.020575668249233,
+    "chrf": 58.24574393903331,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5087869576518498,
+    "comet_da": 0.7023256309921779,
+    "glossary_delta": 0.003831417624521105,
+    "glossary_p": 0.7388,
+    "oracle_delta": 0.0,
+    "oracle_p": 1.0,
+    "oracle_ci": [
+     -0.025270758122743597,
+     0.026431718061673992
+    ],
+    "kiwi_delta": 0.004880206452475666,
+    "kiwi_p": 0.102,
+    "da_delta": 0.0046220014965723255,
+    "da_p": 0.0108,
+    "oracle_clean": {
+     "n": 125,
+     "base": 0.7490636704119851,
+     "cond": 0.7490636704119851,
+     "delta": 0.0,
+     "p": 1.0
+    }
+   },
+   "nllb-lora+bias(w=2)": {
+    "termacc_glossary": 0.8659003831417624,
+    "termacc_oracle": 0.7490636704119851,
+    "bleu": 15.942630920743708,
+    "chrf": 58.18954587152945,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.509010519063662,
+    "comet_da": 0.7025517095176,
+    "glossary_delta": 0.03831417624521072,
+    "glossary_p": 0.0014,
+    "oracle_delta": 0.0,
+    "oracle_p": 1.0,
+    "oracle_ci": [
+     -0.025210084033613467,
+     0.026119402985074647
+    ],
+    "kiwi_delta": 0.0051037678642879,
+    "kiwi_p": 0.0848,
+    "da_delta": 0.004848080021994439,
+    "da_p": 0.0076,
+    "oracle_clean": {
+     "n": 125,
+     "base": 0.7490636704119851,
+     "cond": 0.7490636704119851,
+     "delta": 0.0,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}

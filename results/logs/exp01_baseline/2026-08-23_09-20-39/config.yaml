@@ -1,4 +1,0 @@
-manifest: /mnt/thau08a/aguragain/TFM/data/eval_subset/es_en_pairs.jsonl
-limit: None
-device: cuda
-run_comet: True

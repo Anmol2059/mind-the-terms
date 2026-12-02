@@ -1,4 +1,0 @@
-[16:18:39] exp04 logit-only fixed (weight=1.5): 3 sessions
-[16:56:21] [3/3] epic_st_08-03-04-p-014-org-es termacc=0.889 (2262s elapsed)
-[17:00:01] RESULT [logit_only_fixed]: TermAcc=0.7619 (16/21) COMET-Kiwi=0.6243 BLEU=6.32 chrF=39.61 vs-baseline-delta=-0.1692 p=0.0000
-[17:00:01] Written: /mnt/thau08a/aguragain/TFM/experiments/exp04_injection_ablation/results/logit_only_fixed_2026-08-23_16-18-39.json

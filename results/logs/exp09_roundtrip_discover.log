@@ -1,16 +1,0 @@
-`torch_dtype` is deprecated! Use `dtype` instead!
-Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.15it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.70it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.56it/s]
-[10/126] epic_st_09-02-04-p-060-org-es: 12 candidates (49s elapsed)
-[20/126] epic_st_10-02-04-p-170-org-es: 20 candidates (168s elapsed)
-[30/126] epic_st_11-02-04-m-035-org-es: 20 candidates (254s elapsed)
-[40/126] epic_st_12-02-04-p-109-org-es: 20 candidates (290s elapsed)
-[50/126] epic_st_20-04-04-m-046-org-es: 20 candidates (412s elapsed)
-[60/126] epic_st_20-07-04-m-008-org-es: 20 candidates (472s elapsed)
-[70/126] epic_st_20-07-04-p-012-org-es: 20 candidates (497s elapsed)
-[80/126] epic_st_21-07-04-p-006-org-es: 18 candidates (526s elapsed)
-[90/126] epic_st_22-07-04-m-006-org-es: 7 candidates (579s elapsed)
-[100/126] epic_st_25-02-04-p-034-org-es: 20 candidates (636s elapsed)
-[110/126] epic_st_30-03-04-m-011-org-es: 20 candidates (758s elapsed)
-[120/126] epic_st_31-03-04-m-023-org-es: 20 candidates (837s elapsed)
-[126/126] epic_st_31-03-04-m-054-org-es: 20 candidates (890s elapsed)
-Done. 126 sessions, glossaries in /mnt/thau08a/aguragain/TFM/data/glossaries/discovered/roundtrip

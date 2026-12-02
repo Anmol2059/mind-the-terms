@@ -1,2 +1,0 @@
-[13:29:22] exp11 Stage A: glossary=fused_sugd_llm top_n=6 logit_w=1.5 shard 0/1, 2/2 sessions
-[13:33:56]   [1/2] epic_st_01-04-04-m-006-org-es n_terms=6 dp_mean=+0.0030 dl_mean=+0.0030 rt_ratio=0.733 (274s/session)

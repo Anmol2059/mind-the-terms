@@ -1,23 +1,0 @@
-[08:13:05] shard 0/2: 63 sessions
-`torch_dtype` is deprecated! Use `dtype` instead!
-Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.29it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.15it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.84it/s]
-The following generation flags are not valid and may be ignored: ['output_scores']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
-The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
-[08:14:15] [5/63] epic_st_09-02-04-p-007-org-es: 1/10 overlap (chance 1.74), 12s
-[08:21:47] [10/63] epic_st_10-02-04-p-165-org-es: 1/10 overlap (chance 0.96), 42s
-[08:24:30] [15/63] epic_st_11-02-04-m-032-org-es: 2/10 overlap (chance 0.70), 49s
-[08:25:33] [20/63] epic_st_12-02-04-p-104-org-es: 2/10 overlap (chance 3.72), 7s
-[08:30:39] [25/63] epic_st_20-04-04-m-040-org-es: 0/10 overlap (chance 0.39), 164s
-[08:32:44] [30/63] epic_st_20-07-04-m-002-org-es: 2/10 overlap (chance 0.90), 71s
-[08:34:02] [35/63] epic_st_20-07-04-p-010-org-es: 1/10 overlap (chance 0.94), 20s
-[08:35:27] [40/63] epic_st_21-07-04-p-005-org-es: 0/10 overlap (chance 0.85), 29s
-[08:38:03] [45/63] epic_st_22-07-04-m-004-org-es: 0/10 overlap (chance 1.04), 40s
-[08:40:19] [50/63] epic_st_25-02-04-p-030-org-es: 0/10 overlap (chance 0.56), 34s
-[08:45:30] [55/63] epic_st_30-03-04-m-009-org-es: 0/10 overlap (chance 1.23), 43s
-[08:49:07] [60/63] epic_st_31-03-04-m-012-org-es: 1/10 overlap (chance 0.41), 70s
-[08:51:00] [63/63] epic_st_31-03-04-m-044-org-es: 0/10 overlap (chance 1.37), 35s
-[08:51:00] 
-=== RESULT (shard 0/2, 63 sessions) ===
-[08:51:00] Real overlap: 79/711 (0.111)
-[08:51:00] Chance-baseline overlap (expected): 150.1/711 (0.211)
-[08:51:00] Written: /mnt/thau08a/aguragain/TFM/experiments/exp06_interpreter_discovery/results/interpreter_discovery_shard0of2_2026-08-25_08-51-00.json

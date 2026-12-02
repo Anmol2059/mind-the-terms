@@ -1,100 +1,135 @@
-# Glossary Adaptation
+# Mind the Terms
 
-[![MSc Thesis](https://img.shields.io/badge/MSc%20Thesis-UPM%20ETSIT-6d1a36)](https://github.com/Anmol2059/Glossary_Adaptation)
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/status-experiments%20complete-brightgreen)](#experiments)
+**Training-free glossary adaptation for interpreted speech.**
+Code for *Mind the Terms: Training-Free Glossary Adaptation for Interpreted Speech*
+(Guragain, Dahal, Giri, de Córdoba, D'Haro; submitted to ICASSP 2027).
 
-Training-free glossary adaptation for cascaded speech translation
-(Spanish → English), evaluated on the EPIC v2.0 professional-interpreting
-corpus. Part of Anmol Guragain's MSc thesis (Master en Ingeniería de
-Telecomunicación, SSR) at ETSIT, Universidad Politécnica de Madrid.
+[Project page](https://anmol2059.github.io/mind-the-terms/) · Paper (after review) · [BibTeX](#citation)
 
-Two systems under test, neither fine-tuned:
+---
 
-- **Cascade** — Whisper large-v3 (ASR) → NLLB-200-3.3B (MT)
-- **SeamlessM4T v2** — end-to-end comparison system
+A Whisper + NLLB cascade still misses about one in five domain-term occurrences
+that professional interpreters render. In most cases Whisper heard the Spanish
+term correctly, and the miss happens when NLLB picks a different English word.
+This repository adapts the frozen cascade to each session's terminology with no
+glossary, no gold translation and no training:
 
-Both score plausibly on general translation quality but miss a large share
-of domain terminology (TermAcc 0.7828 cascade / 0.4944 end-to-end against
-an independent, discovery-blind term list). This repo implements and
-evaluates a three-stage architecture that closes part of that gap without
-training either model:
+1. **Discover**: Self-Uncertainty Glossary Discovery (SUGD) scores every word of
+   Whisper's transcript by its token entropy and its disagreement across five
+   sampled decodes. The candidates are fused with a small LLM proposer by
+   reciprocal rank fusion.
+2. **Rank**: each candidate is ranked by its measured effect on reference-free
+   translation quality (COMET-Kiwi delta), not by recognition confidence.
+3. **Inject**: a logit-level bias toward the ranked terms. On Whisper, a gate
+   chooses per term between a decoding prompt and a logit bias. On NLLB, which
+   is the recommended setting, the six fused terms are biased uniformly at `w=2`.
 
-1. **Discovery fusion** — three independent, training-free methods
-   (Self-Uncertainty Glossary Discovery — this thesis's own method, based
-   on Whisper's token-level entropy and multi-sample disagreement —
-   TF-IDF extraction, and LLM-based term proposal) rank-fused into one
-   candidate glossary.
-2. **Ranking** — candidates ranked by their *measured* COMET-Kiwi delta
-   when injected, instead of a discovery-time or ASR-side proxy.
-3. **Dynamic, confidence-gated injection** — each candidate routed to
-   prompt-based biasing (Whisper `initial_prompt`) or logit-level biasing
-   (`sequence_bias`), at a strength set by its measured impact.
+## Main results
 
-Injecting the resulting glossary into NLLB's decoding raises terminology
-accuracy by 5.3–7.5 points, consistently and significantly, across three
-Whisper scales (large-v3, small, base) — without touching either model's
-weights. The same glossary injected into Whisper's own decoding gives no
-measurable gain, which is itself one of the thesis's findings.
+126 Spanish-to-English sessions of EPIC v2.0, scored against professional
+simultaneous interpretation. NLLB is biased at `w=2` with the six candidates
+taken from the system's own ASR transcript.
+
+| Whisper | Targeted ΔTermAcc | Independent ΔTermAcc | ΔCOMET-Kiwi |
+|---|---|---|---|
+| large-v3 | **+0.070** (p<.001) | −0.004 (p=.80) | −0.003 (p=.01) |
+| small | **+0.058** (p<.001) | 0.000 (p=1.0) | −0.001 (p=.47) |
+| base | **+0.067** (p<.001) | 0.000 (p=1.0) | 0.000 (p=.95) |
+
+- Biasing the recognizer has no significant effect at any Whisper size, while
+  biasing the translator raises TermAcc by 5.2 to 7.4 points (`w=4`).
+- LaBSE and two LLM judges (Claude Sonnet 5, Gemini 2.5 Flash), which credit
+  paraphrase, agree with the exact-match gain.
+- The gain transfers to SeamlessM4T v2 as translator (+6.2, +4.4, +4.7 points)
+  and to CoVoST 2 (0.893 → 0.951).
+- LoRA fine-tuning NLLB on 100k in-domain Europarl pairs does not reach it.
 
 ## Repository layout
 
 ```
-experiments/    one folder per experiment: config, run script, cached results
-methods/        shared code: discovery, ranking, injection, evaluation
-models/         model wrappers (gitignored — weights are downloaded, not committed)
-scripts/        figure generation, one-off analysis
-data/           evaluation manifest and derived glossaries (raw EPIC v2.0 audio/text is not redistributed — see Dataset)
-results/        aggregated tables, figures, and run logs
-docs/           architecture notes, prior-art survey, experiment status
-configs/        shared run configuration
+methods/
+  cascade/        Whisper ASR (faster-whisper) and NLLB-200-3.3B MT wrappers
+  discovery/      SUGD, LLM proposer, TF-IDF baseline, reciprocal rank fusion
+  ranking/        COMET-Kiwi impact ranking (and the ASR-side WER baseline)
+  injection/      prompt biasing, Whisper/NLLB/SeamlessM4T logit biasing, gate
+  eval/           TermAcc, COMET-Kiwi, COMET-DA, BLEU/chrF, LaBSE, bootstrap
+scripts/
+  preprocessing/  builds the EPIC v2.0 Spanish-English session list
+  common/         isolated term-translation cache, text normalization
+experiments/      one folder per experiment, each with run.py and results/
+docs/             project page (GitHub Pages)
 ```
 
 ## Setup
 
 ```bash
-python3 -m venv venv
-source venv/bin/activate
+python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Experiments
+Every experiment ran on one NVIDIA RTX 6000 Ada (48 GB). Models are downloaded
+from the Hugging Face Hub on first use. Set `HF_HUB_CACHE` to choose where.
 
-One folder per experiment under [`experiments/`](experiments/), with a
-corresponding write-up in [`results/tables/`](results/tables/). The core
-pipeline, in the order the thesis presents it:
+**Data.** Download the EPIC v2.0 release (CC BY-NC 4.0) into `datasets/` and
+extract the transcripts, recordings and metadata into `datasets/extracted/`.
+Then build the session list:
 
-| Experiment | Tests |
-| --- | --- |
-| [`exp01_baseline`](experiments/exp01_baseline/) | Cascade vs. SeamlessM4T v2, no adaptation |
-| [`exp02_discovery_fusion`](experiments/exp02_discovery_fusion/) | Fused discovery (SUGD + TF-IDF + LLM) vs. each method alone |
-| [`exp03_ranking`](experiments/exp03_ranking/) | COMET-Kiwi-delta ranking vs. unranked vs. ASR-side (WER) ranking |
-| [`exp04_injection_ablation`](experiments/exp04_injection_ablation/) | Dynamic confidence-gated policy vs. fixed mechanisms |
-| [`exp05_coldstart_analysis`](experiments/exp05_coldstart_analysis/) | First- vs. repeat-occurrence TermAcc (SUGD's cold-start limitation) |
-| [`exp19_statistical_rigor`](experiments/exp19_statistical_rigor/) | Benjamini–Hochberg correction across all 39 significance tests reported |
-| [`exp22_grounded_rescore`](experiments/exp22_grounded_rescore/) | Restricting TermAcc to candidates grounded in the source transcript |
-| [`exp23_weak_asr_headroom`](experiments/exp23_weak_asr_headroom/) | Oracle-glossary ceiling vs. a deployable error detector |
-| [`exp26_type_failure_detection`](experiments/exp26_type_failure_detection/) | Type-level ASR failure detection across the Whisper scale ladder |
-| [`exp_finetune_baseline`](experiments/exp_finetune_baseline/) | LoRA fine-tuning check, at a small data budget, against the training-free result |
+```bash
+python scripts/preprocessing/identify_es_en_pairs.py --require-files
+```
 
-The remaining experiments (`exp06`–`exp33`) are follow-up checks, ablations,
-and dead ends worth keeping a record of — see [`results/tables/`](results/tables/)
-and [`docs/plan.md`](docs/plan.md) for the full list and status of each.
+This writes `data/eval_subset/es_en_pairs.jsonl` (126 sessions, 6.11 h).
 
-## Dataset
+## Reproducing the paper
 
-[EPIC v2.0](https://zenodo.org/records/13856205) (European Parliament
-Interpreting Corpus), distributed under CC BY-NC 4.0 and not redistributed
-here. Download it separately into `datasets/` (gitignored). Only the
-Spanish→English pairs are used: **126 sessions, 6.11 hours**. The
-evaluation manifest is [`data/eval_subset/es_en_pairs.jsonl`](data/eval_subset/es_en_pairs.jsonl);
-see [`docs/dataset.md`](docs/dataset.md) for the full breakdown.
+Run the experiments in this order. Later ones reuse the transcripts, glossaries
+and translations that earlier ones save.
 
-## Documentation
+| Paper | Experiment |
+|---|---|
+| Table 1, unadapted systems | `exp01_baseline`, `exp28_fair_comparison` (independent term list) |
+| SUGD as a word-error detector (AUC) | `exp18_word_error_detection` |
+| Table 2, discovery ablation | `exp02_discovery_fusion` |
+| Ranking ablation | `exp03_ranking` |
+| Gating, τ calibration | `exp04_injection_ablation`, `exp33_disjoint_calibration` |
+| Gate on NLLB's side | `exp30_counterfactual_dual_gate` |
+| Fig. 3, where to inject | `exp29_nllb_side_injection`, `exp34_headline_quality_oracle` |
+| Term budget and weight sweep | `exp32_mt_sweep`, `exp36_operating_points` |
+| Table 3, recommended setting | `exp37_asr_grounded_w2` |
+| Where the added hits come from | `exp39_error_origin` |
+| LLM judges, LaBSE | `exp40_llm_judge_w2`, `exp41_labse_semantic` |
+| Fig. 4, LoRA fine-tuning | `exp35_nllb_lora_europarl` |
+| SeamlessM4T v2 as translator | `exp47_seamless_mt_bias` |
+| CoVoST 2 | `exp42_covost2_generalization`, `exp42b_covost2_sugd_llm` |
 
-- [`docs/architecture.md`](docs/architecture.md) — full system design
-- [`docs/existing_methods_survey.md`](docs/existing_methods_survey.md) — prior-art survey behind the injection mechanisms
-- [`docs/plan.md`](docs/plan.md) — experiment status and scope decisions
-- [`docs/dataset.md`](docs/dataset.md) — corpus and evaluation-subset detail
+Each `run.py` documents its inputs, outputs and command line in its docstring,
+for example:
 
-The full thesis write-up is not included in this repository.
+```bash
+CUDA_VISIBLE_DEVICES=0 python experiments/exp37_asr_grounded_w2/run.py
+```
+
+Additional analyses run after submission: runtime (`exp64_runtime`), added
+noise (`exp65_noise_robustness`), Italian→English on EPIC
+(`exp66_italian_english`), SUGD sample count and temperature
+(`exp67_sugd_sensitivity`), and discovery from the first half of a session only
+(`exp68_causal_prefix`).
+
+## Citation
+
+```bibtex
+@inproceedings{guragain2027mindtheterms,
+  title     = {Mind the Terms: Training-Free Glossary Adaptation for Interpreted Speech},
+  author    = {Guragain, Anmol and Dahal, Santosh and Giri, Sarthak and
+               de C{\'o}rdoba, Ricardo and D'Haro, Luis Fernando},
+  booktitle = {Submitted to ICASSP 2027},
+  year      = {2027}
+}
+```
+
+## Acknowledgments
+
+Supported by INNOVATRAD-CM (PHS-2024/PH-HUM-52), funded by the Comunidad de
+Madrid, and BRAINS (PID2024-155948OB-C52), funded by MCIN/AEI/10.13039/501100011033
+and ERDF. We thank the GVIS group at the University of León for GPU access.
+EPIC v2.0 is used under CC BY-NC 4.0.

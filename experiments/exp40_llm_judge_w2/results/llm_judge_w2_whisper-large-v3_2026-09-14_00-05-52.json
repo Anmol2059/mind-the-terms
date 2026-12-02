@@ -1,0 +1,158 @@
+{
+ "generated": "2026-09-14T00:05:52",
+ "model": "whisper-large-v3",
+ "windowed": true,
+ "n_cases": 227,
+ "n_occurrences": 487,
+ "exact_before": 401,
+ "exact_after": 435,
+ "semantic_before": 425,
+ "semantic_after": 452,
+ "n_judged": 36,
+ "judged": {
+  "epic_st_09-02-04-p-063-org-es|to do|before": {
+   "verdict": true,
+   "quote": "to curb"
+  },
+  "epic_st_10-02-04-p-156-org-es|up to|before": {
+   "verdict": true,
+   "quote": "hitherto been taken"
+  },
+  "epic_st_10-02-04-p-194-org-es|of the community|before": {
+   "verdict": true,
+   "quote": "Community development"
+  },
+  "epic_st_10-02-04-p-194-org-es|of the community|after": {
+   "verdict": true,
+   "quote": "Community development"
+  },
+  "epic_st_11-02-04-m-032-org-es|in addition|before": {
+   "verdict": true,
+   "quote": "Moreover"
+  },
+  "epic_st_12-02-04-m-010-org-es|the world|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_12-02-04-p-086-org-es|i have to|before": {
+   "verdict": true,
+   "quote": "I must ask you"
+  },
+  "epic_st_20-04-04-m-033-org-es|to be|before": {
+   "verdict": true,
+   "quote": "am"
+  },
+  "epic_st_20-04-04-m-040-org-es|safety and security|before": {
+   "verdict": true,
+   "quote": "safety. Security"
+  },
+  "epic_st_20-04-04-m-040-org-es|safety and security|after": {
+   "verdict": true,
+   "quote": "safety. Security in the sense of security sûreté and in the sense of sécurité"
+  },
+  "epic_st_20-04-04-m-046-org-es|competition|before": {
+   "verdict": true,
+   "quote": "level playing field between carriers"
+  },
+  "epic_st_20-04-04-m-046-org-es|competition|after": {
+   "verdict": true,
+   "quote": "a level playing field between carriers"
+  },
+  "epic_st_20-04-04-m-065-org-es|work|before": {
+   "verdict": true,
+   "quote": "working"
+  },
+  "epic_st_20-04-04-m-065-org-es|work|after": {
+   "verdict": true,
+   "quote": "working time"
+  },
+  "epic_st_20-04-04-m-075-org-es|the trans-european|before": {
+   "verdict": true,
+   "quote": "the transEuropean road network"
+  },
+  "epic_st_20-04-04-m-075-org-es|the trans-european|after": {
+   "verdict": true,
+   "quote": "transEuropean"
+  },
+  "epic_st_20-07-04-p-003-org-es|there is |before": {
+   "verdict": true,
+   "quote": "There's"
+  },
+  "epic_st_20-07-04-p-003-org-es|there is |after": {
+   "verdict": true,
+   "quote": "There's"
+  },
+  "epic_st_21-07-04-m-035-org-es|the debate|before": {
+   "verdict": true,
+   "quote": "the closed debate"
+  },
+  "epic_st_21-07-04-m-035-org-es|the debate|after": {
+   "verdict": true,
+   "quote": "the closed debate"
+  },
+  "epic_st_21-07-04-p-003-org-es|minutes|before": {
+   "verdict": true,
+   "quote": "on the record"
+  },
+  "epic_st_22-07-04-m-061-org-es|lulling|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_22-07-04-m-061-org-es|lulling|after": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_25-02-04-p-024-org-es|chairman|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_25-02-04-p-030-org-es|sir |before": {
+   "verdict": true,
+   "quote": "Mr. President"
+  },
+  "epic_st_25-02-04-p-030-org-es|sir |after": {
+   "verdict": true,
+   "quote": "Mr. President"
+  },
+  "epic_st_25-02-04-p-047-org-es|you can|before": {
+   "verdict": true,
+   "quote": "it is possible to have"
+  },
+  "epic_st_25-02-04-p-047-org-es|you can|after": {
+   "verdict": true,
+   "quote": "it is possible to"
+  },
+  "epic_st_30-03-04-m-040-org-es|problems|before": {
+   "verdict": true,
+   "quote": "nervous state would suffer a serious deterioration"
+  },
+  "epic_st_30-03-04-m-040-org-es|problems|after": {
+   "verdict": true,
+   "quote": "nervous state would suffer a serious deterioration"
+  },
+  "epic_st_30-03-04-m-062-org-es|alone|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_30-03-04-m-062-org-es|alone|after": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_31-03-04-m-027-org-es|members of the european parliament|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_31-03-04-m-027-org-es|members of the european parliament|after": {
+   "verdict": true,
+   "quote": "Members of the European People's Party"
+  },
+  "epic_st_31-03-04-m-054-org-es|international day against terrorism|before": {
+   "verdict": true,
+   "quote": "European Day against Terrorism"
+  },
+  "epic_st_31-03-04-m-054-org-es|international day against terrorism|after": {
+   "verdict": true,
+   "quote": "European International Day, as the European Day against Terrorism"
+  }
+ }
+}

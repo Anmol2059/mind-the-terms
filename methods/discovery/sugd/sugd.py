@@ -226,6 +226,7 @@ class SUGDCandidate:
     entropy: float
     disagreement: float
     score: float
+    count: int = 1  # occurrences aggregated into this candidate (session-history mode only)
 
 
 def discover(
@@ -235,6 +236,7 @@ def discover(
     temperature: float = SAMPLE_TEMPERATURE,
     top_n: int = 20,
     language: str = "es",
+    aggregate: str = "occurrence",
 ) -> list[SUGDCandidate]:
     """Run SUGD on one audio file, return candidates ranked by combined score.
 
@@ -249,6 +251,20 @@ def discover(
     own decoding behavior, not gold text), so pointing it at the human
     interpreter's English audio (`language="en"`) instead of the Spanish
     source works with the same signal, just a different stopword list.
+
+    `aggregate` ("occurrence", default, or "type"): the original scoring
+    treats every occurrence of a word as its own candidate, so a term
+    spoken five times can occupy five of the `top_n` slots at whatever
+    score its single least-favorable occurrence happened to get, and a
+    term the model is *consistently* unsure of across repeats gets no
+    credit for that consistency. "type" instead groups occurrences by
+    surface form within this one session's own audio (a session-history
+    signal, not cross-session state -- SUGD's cold-start property from
+    the docstring above still holds) and scores each type by its mean
+    entropy/disagreement across all its occurrences, so a genuinely
+    recurring, persistently-uncertain term is distinguished from a term
+    that was merely unlucky once. `count` on the returned candidate is
+    the number of occurrences aggregated (1 in "occurrence" mode).
     """
     processor, model = _load_model(device=device)
     audio = _load_audio(audio_path)
@@ -278,13 +294,30 @@ def discover(
     norm_ent = _min_max_normalize(entropies)
     norm_dis = _min_max_normalize(disagreements)
 
-    candidates = []
-    for word, ent, dis, ne, nd in zip(greedy_words, entropies, disagreements, norm_ent, norm_dis):
-        clean = re.sub(r"[^\wáéíóúñÁÉÍÓÚÑüÜ]", "", word).lower()
-        if len(clean) < 3 or clean in stopwords:
-            continue
-        score = 0.5 * ne + 0.5 * nd
-        candidates.append(SUGDCandidate(word=clean, entropy=ent, disagreement=dis, score=score))
+    if aggregate == "type":
+        groups: dict[str, list[tuple[float, float, float, float]]] = {}
+        for word, ent, dis, ne, nd in zip(greedy_words, entropies, disagreements, norm_ent, norm_dis):
+            clean = re.sub(r"[^\wáéíóúñÁÉÍÓÚÑüÜ]", "", word).lower()
+            if len(clean) < 3 or clean in stopwords:
+                continue
+            groups.setdefault(clean, []).append((ent, dis, ne, nd))
+        candidates = []
+        for clean, occs in groups.items():
+            mean_ent = sum(e for e, _, _, _ in occs) / len(occs)
+            mean_dis = sum(d for _, d, _, _ in occs) / len(occs)
+            mean_ne = sum(ne for _, _, ne, _ in occs) / len(occs)
+            mean_nd = sum(nd for _, _, _, nd in occs) / len(occs)
+            score = 0.5 * mean_ne + 0.5 * mean_nd
+            candidates.append(SUGDCandidate(word=clean, entropy=mean_ent, disagreement=mean_dis,
+                                             score=score, count=len(occs)))
+    else:
+        candidates = []
+        for word, ent, dis, ne, nd in zip(greedy_words, entropies, disagreements, norm_ent, norm_dis):
+            clean = re.sub(r"[^\wáéíóúñÁÉÍÓÚÑüÜ]", "", word).lower()
+            if len(clean) < 3 or clean in stopwords:
+                continue
+            score = 0.5 * ne + 0.5 * nd
+            candidates.append(SUGDCandidate(word=clean, entropy=ent, disagreement=dis, score=score))
 
     candidates.sort(key=lambda c: c.score, reverse=True)
     return candidates[:top_n]

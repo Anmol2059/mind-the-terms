@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mind the Terms: Training-Free Glossary Adaptation for Interpreted Speech</title>
+<meta name="description" content="A training-free pipeline that finds hard domain terms from Whisper's own uncertainty and biases the translation decoder toward them. Evaluated against professional interpretation on EPIC v2.0.">
+<meta property="og:title" content="Mind the Terms">
+<meta property="og:description" content="The recognizer usually hears the term. Terminology is lost in the translation decoder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbfaf7; --card:#ffffff; --ink:#1c1f23; --ink2:#4a5058; --ink3:#7c838c; --rule:#e6e2da;
+  --mt:#0f766e; --mt-soft:#d7efeb; --asr:#b45309; --asr-soft:#f8e6d2; --base:#9aa1a9; --base-soft:#eceae5;
+  --bad:#b42318; --good:#0f766e;
+  --serif:"Source Serif 4",Georgia,serif; --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#121416; --card:#1a1d20; --ink:#eceae5; --ink2:#b9bec4; --ink3:#868d95; --rule:#2c3035;
+    --mt:#3fb8a9; --mt-soft:#123a36; --asr:#e39a4f; --asr-soft:#3b2814; --base:#6f767e; --base-soft:#262a2e; --bad:#f0786b; --good:#3fb8a9;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+a{color:var(--mt);text-decoration:none} a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.2}
+h2{font-size:30px;margin:0 0 6px} h3{font-size:20px;margin:0 0 6px}
+.kicker{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mt);margin-bottom:10px}
+.lede{color:var(--ink2);font-size:17px;max-width:720px;margin:0 0 26px}
+section{padding:72px 0;border-top:1px solid var(--rule)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px}
+.mono{font-family:var(--mono);font-size:13px}
+.muted{color:var(--ink3)}
+
+/* hero */
+header.hero{padding:84px 0 56px}
+.venue{display:inline-block;font:500 13px var(--sans);color:var(--ink2);border:1px solid var(--rule);border-radius:999px;padding:5px 12px;margin-bottom:22px;background:var(--card)}
+.hero h1{font-size:clamp(38px,6vw,64px);margin:0 0 14px}
+.hero h1 em{font-style:normal;color:var(--mt)}
+.hero .sub{font:500 clamp(18px,2.4vw,22px)/1.4 var(--serif);color:var(--ink2);margin:0 0 28px;max-width:760px}
+.authors{font-size:16px;margin:0 0 4px}
+.authors span{white-space:nowrap;margin-right:14px}
+.affil{font-size:14px;color:var(--ink3);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 14px var(--sans);padding:10px 16px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.btn:hover{text-decoration:none;border-color:var(--ink3)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn[aria-disabled=true]{opacity:.55;cursor:default}
+.btn svg{width:16px;height:16px}
+
+/* finding banner */
+.finding{margin-top:48px;padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.finding .big{font:600 44px/1 var(--serif);color:var(--mt)}
+.finding p{margin:0;font-size:17px;color:var(--ink2)} .finding b{color:var(--ink)}
+
+/* demo */
+.demo{padding:26px}
+.toggle{display:inline-flex;background:var(--base-soft);border-radius:10px;padding:4px;gap:4px;margin-bottom:22px}
+.toggle button{font:500 14px var(--sans);border:0;background:transparent;color:var(--ink2);padding:8px 14px;border-radius:7px;cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.flow{display:grid;grid-template-columns:120px 1fr;gap:14px 18px;align-items:baseline}
+.flow .lab{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.flow .txt{font:18px/1.55 var(--serif)}
+mark{background:none;color:inherit;border-bottom:2px solid var(--base);padding:0 1px;transition:all .25s}
+mark.bad{border-color:var(--bad);color:var(--bad)} mark.good{border-color:var(--good);color:var(--good);background:var(--mt-soft);border-radius:3px}
+.note{font-size:13px;color:var(--ink3);margin:18px 0 0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{padding:22px}
+.stat .n{font:600 38px/1 var(--serif);margin-bottom:8px}
+.stat .d{font-size:14px;color:var(--ink2)}
+
+/* charts */
+.chartcard{padding:24px 24px 18px}
+.ctrl{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:14px}
+svg text{font-family:var(--sans);fill:var(--ink2)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.caption{font-size:13px;color:var(--ink3);margin:10px 0 0}
+.two{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.origin{padding:24px}
+.origin .row{margin:14px 0}
+.origin .row .top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.barbg{height:12px;border-radius:6px;background:var(--asr-soft);overflow:hidden}
+.barfg{height:100%;background:var(--mt);border-radius:6px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+
+/* method stepper */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.step{padding:18px;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:border-color .2s,transform .2s}
+.step:hover{transform:translateY(-1px)}
+.step[aria-selected=true]{border-color:var(--mt);box-shadow:0 0 0 3px var(--mt-soft)}
+.step .no{font:600 12px var(--sans);color:var(--mt);letter-spacing:.08em}
+.step .t{font:600 18px var(--serif);margin:4px 0 2px}
+.step .s{font-size:13px;color:var(--ink3)}
+.panel{padding:26px;min-height:300px}
+.panel[hidden]{display:none}
+.eq{font:15px var(--mono);background:var(--base-soft);border-radius:8px;padding:12px 14px;margin:14px 0;overflow-x:auto;white-space:nowrap}
+.cands{display:grid;gap:8px;margin-top:10px}
+.cand{display:grid;grid-template-columns:110px 1fr 1fr 48px;gap:12px;align-items:center;font-size:14px}
+.cand .w{font-family:var(--serif);font-size:16px}
+.mini{height:8px;border-radius:4px;background:var(--base-soft);position:relative;overflow:hidden}
+.mini b{position:absolute;inset:0 auto 0 0;border-radius:4px}
+.hdr{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.gate{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.gate div{padding:14px 16px;border-radius:10px;font-size:14px}
+
+/* slider */
+.slider{display:flex;align-items:center;gap:16px;margin:8px 0 22px;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:220px;accent-color:var(--mt)}
+.wval{font:600 28px var(--serif);min-width:70px}
+.meters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.meter{padding:18px}
+.meter .v{font:600 30px/1 var(--serif);margin:6px 0 10px}
+.meter .track{height:8px;border-radius:4px;background:var(--base-soft);overflow:hidden}
+.meter .fill{height:100%;transition:width .35s ease,background .35s}
+.rec{display:inline-block;font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mt);background:var(--mt-soft);padding:4px 8px;border-radius:6px;margin-left:8px;vertical-align:middle;transition:opacity .2s}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--rule)}
+th{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+td.num{font-variant-numeric:tabular-nums}
+.pos{color:var(--good);font-weight:600}
+.transfer{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.transfer .card{padding:20px}
+.transfer .h{font:600 16px var(--serif);margin-bottom:6px}
+.transfer p{margin:0;font-size:14px;color:var(--ink2)}
+
+pre.bib{font:13px/1.55 var(--mono);padding:20px;margin:0;overflow-x:auto;white-space:pre}
+.bibwrap{position:relative}
+.copy{position:absolute;top:12px;right:12px}
+footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink3)}
+
+.two>*,.stats>*,.steps>*,.meters>*,.transfer>*,.gate>*{min-width:0}
+.panel,.chartcard,.demo{overflow:hidden}
+@media (max-width:760px){
+  .wrap{padding:0 16px} section{padding:52px 0} .eq{white-space:normal;font-size:13px}
+  .cand{grid-template-columns:78px 1fr 1fr 38px;gap:8px}
+  .stats,.steps,.meters,.transfer,.two,.gate{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr;gap:2px} .flow .txt{margin-bottom:12px}
+  .finding{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="venue">Submitted to ICASSP 2027</div>
+    <h1>Mind the <em>Terms</em></h1>
+    <p class="sub">Training-free glossary adaptation for interpreted speech: find the hard terms from the recognizer's own uncertainty, then bias the <em>translation</em> decoder toward them.</p>
+    <p class="authors">
+      <span>Anmol Guragain<sup>1</sup></span><span>Santosh Dahal<sup>1</sup></span><span>Sarthak Giri<sup>2</sup></span><span>Ricardo de Córdoba<sup>1</sup></span><span>Luis Fernando D'Haro<sup>1</sup></span>
+    </p>
+    <p class="affil"><sup>1</sup>THAU, ETSI de Telecomunicación, IPTC, Universidad Politécnica de Madrid &nbsp;·&nbsp; <sup>2</sup>Graduate School of Informatics, Kyoto University</p>
+    <div class="btns">
+      <a class="btn" aria-disabled="true" title="Available after the review period">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Paper (soon)</a>
+      <a class="btn primary" href="https://github.com/Anmol2059/mind-the-terms">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Code</a>
+      <a class="btn" href="#bibtex">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>BibTeX</a>
+    </div>
+
+    <div class="card finding">
+      <div class="big">1 in 5</div>
+      <p>A strong Whisper + NLLB cascade still misses about one in five domain-term occurrences that professional interpreters render. <b>In most cases Whisper heard the term correctly. The miss happens in translation.</b></p>
+    </div>
+  </div>
+</header>
+
+<section id="example">
+  <div class="wrap">
+    <div class="kicker">A real example</div>
+    <h2>One term, through the cascade</h2>
+    <p class="lede">A European Parliament speech on safety at sea. Switch between the plain cascade and our bias to see what changes.</p>
+    <div class="card demo">
+      <div class="toggle" role="group" aria-label="System">
+        <button aria-pressed="true" data-mode="base">Plain cascade</button>
+        <button aria-pressed="false" data-mode="ours">With our bias</button>
+      </div>
+      <div class="flow">
+        <div class="lab">Speaker said</div><div class="txt">… la decisión de alejar el <mark>Prestige</mark> fue un error …</div>
+        <div class="lab">Whisper heard</div><div class="txt">… la decisión de alejar el <mark class="bad">prestick</mark> fue un error …</div>
+        <div class="lab">Translation</div><div class="txt" id="mtline">It is clear that the decision to remove the <mark class="bad">prestick</mark> was a mistake …</div>
+        <div class="lab">Interpreter</div><div class="txt">… look into greater depth in the Prestige, into the <mark class="good">Prestige</mark> disaster …</div>
+      </div>
+      <p class="note">Real system output, EPIC v2.0 session 20-04-04-m-016, Whisper base + NLLB-200-3.3B, bias weight <span class="mono">w=2</span>. This case is one of the minority where the bias also repairs a recognition error. In most added hits (71–93%, depending on the Whisper size), Whisper already had the right Spanish word.</p>
+    </div>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="wrap">
+    <div class="kicker">At a glance</div>
+    <h2>What the pipeline delivers</h2>
+    <p class="lede">126 Spanish-to-English sessions of EPIC v2.0, scored against professional simultaneous interpretation.</p>
+    <div class="stats">
+      <div class="card stat"><div class="n" style="color:var(--mt)">+5.8 to 7.0</div><div class="d">targeted terminology accuracy points, <i>p</i>&lt;0.001, at every Whisper size</div></div>
+      <div class="card stat"><div class="n">≤ 0.004</div><div class="d">change on an independent, untargeted term list, none of it significant</div></div>
+      <div class="card stat"><div class="n">0</div><div class="d">parameters trained. Whisper, NLLB, the LLM proposer and COMET-Kiwi all stay frozen</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="where">
+  <div class="wrap">
+    <div class="kicker">The main finding</div>
+    <h2>Where should you bias?</h2>
+    <p class="lede">We bias the same six terms per session in Whisper's decoder, NLLB's decoder, or both. Only the translation side moves terminology accuracy.</p>
+    <div class="two">
+      <div class="card chartcard">
+        <div class="ctrl">
+          <div class="toggle" role="group" aria-label="Whisper size" id="sizeA">
+            <button aria-pressed="true" data-k="large">large-v3</button><button aria-pressed="false" data-k="small">small</button><button aria-pressed="false" data-k="base">base</button>
+          </div>
+        </div>
+        <svg id="whereChart" viewBox="0 0 520 300" width="100%" role="img" aria-label="Targeted TermAcc by biased decoder"></svg>
+        <div class="legend"><span><i style="background:var(--base)"></i>no bias</span><span><i style="background:var(--asr)"></i>recognizer only</span><span><i style="background:var(--mt)"></i>translator biased</span></div>
+        <p class="caption">Targeted TermAcc, 126 sessions per Whisper size, uniform <span class="mono">w=4</span> to isolate the effect. Paired bootstrap vs no bias: n.s. <i>p</i>&gt;0.05, *** <i>p</i>&lt;0.001.</p>
+      </div>
+      <div class="card origin">
+        <h3>Who made the miss?</h3>
+        <p class="muted" style="font-size:14px;margin:0 0 6px">Share of the hits our bias adds that occur where Whisper's transcript was already correct.</p>
+        <div id="originRows"></div>
+        <p class="caption">The remainder are recognition errors that the bias happens to repair, like <i>prestick → Prestige</i> above.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="kicker">Method</div>
+    <h2>Three stages, every model frozen</h2>
+    <p class="lede">Each session is adapted on its own. No glossary, no gold translation and no training data are needed.</p>
+    <div class="steps" role="tablist">
+      <button class="card step" role="tab" aria-selected="true" data-p="p1"><div class="no">STAGE 1</div><div class="t">Discover</div><div class="s">Self-Uncertainty Glossary Discovery</div></button>
+      <button class="card step" role="tab" aria-selected="false" data-p="p2"><div class="no">STAGE 2</div><div class="t">Rank</div><div class="s">by measured translation impact</div></button>
+      <button class="card step" role="tab" aria-selected="false" data-p="p3"><div class="no">STAGE 3</div><div class="t">Inject</div><div class="s">bias the decoder that matters</div></button>
+    </div>
+
+    <div class="card panel" id="p1" role="tabpanel">
+      <h3>SUGD: Whisper tells us which words it is unsure of</h3>
+      <p class="muted">Whisper decodes each utterance once greedily and five times with temperature sampling (<span class="mono">T=0.7</span>). Two signals per word are min-max normalized and averaged. Candidates are fused with a small LLM proposer by reciprocal rank fusion.</p>
+      <div class="eq">u<sub>i</sub> = ½·Ĥ<sub>i</sub> + ½·D̂<sub>i</sub> &nbsp;&nbsp; H = mean token entropy, &nbsp; D = share of samples that disagree</div>
+      <div class="cand hdr"><span>word</span><span>entropy</span><span>disagreement</span><span>u</span></div>
+      <div class="cands" id="cands"></div>
+      <p class="caption">Real SUGD scores for the opening of an EPIC session on Turkey's accession (session 01-04-04-m-006). The top word, <i>osland</i>, is Whisper's mishearing of the rapporteur's name <i>Oostlander</i>.</p>
+    </div>
+
+    <div class="card panel" id="p2" role="tabpanel" hidden>
+      <h3>Rank by what a term does to the translation</h3>
+      <p class="muted">Recognizer uncertainty is not the same as translation risk: a word Whisper hesitates on may translate fine, and a confident word may still be mistranslated. So we inject each candidate alone and measure the change in reference-free quality.</p>
+      <div class="eq">S<sub>i</sub> = Kiwi(x, y<sub>i</sub><sup>+</sup>) − Kiwi(x, y<sup>−</sup>)</div>
+      <p class="muted">Ordering terms by a recognition-side signal (terms missing from the transcript first) does worse than no ranking at all (COMET-Kiwi 0.506 vs 0.515). Ranking by measured impact <i>S<sub>i</sub></i> is the only ordering with no significant quality cost.</p>
+    </div>
+
+    <div class="card panel" id="p3" role="tabpanel" hidden>
+      <h3>One equation, two possible decoders</h3>
+      <p class="muted">Logit-level biasing adds a bonus to every token of a term at each decoding step. It needs only a decoder, its vocabulary and a target string, so it applies to Whisper and to NLLB alike.</p>
+      <div class="eq">ℓ′<sub>t</sub>(v) = ℓ<sub>t</sub>(v) + w<sub>i</sub> · 𝟙[v ∈ g<sub>i</sub>]</div>
+      <div class="gate">
+        <div style="background:var(--asr-soft)"><b>On Whisper</b>: a gate routes each term by its impact. If <i>S<sub>i</sub></i> ≤ τ it uses the light decoding prompt; otherwise logit bias with <span class="mono">w<sub>i</sub> = min(βS<sub>i</sub>, 2.5)</span>. Uniform strong bias sends 12 of 126 sessions into repetition loops, and the gate cuts that to 4.</div>
+        <div style="background:var(--mt-soft)"><b>On NLLB</b> (recommended): the six fused terms, uniform <span class="mono">w=2</span>, applied only to the final output logits. This is where the terminology gain comes from.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="weight">
+  <div class="wrap">
+    <div class="kicker">Operating point</div>
+    <h2>How strong should the bias be?</h2>
+    <p class="lede">Drag the weight. Gain and cost rise together: a moderate weight keeps most of the gain, while a strong one collapses decoding into repetition.</p>
+    <div class="card chartcard">
+      <div class="ctrl">
+        <div class="toggle" role="group" aria-label="Whisper size" id="sizeW">
+          <button aria-pressed="true" data-k="large">large-v3</button><button aria-pressed="false" data-k="small">small</button>
+        </div>
+      </div>
+      <div class="slider">
+        <span class="muted">w =</span><span class="wval" id="wval">2</span>
+        <input type="range" id="wr" min="0" max="4" step="1" value="1" aria-label="Bias weight">
+        <span class="rec" id="rec">recommended</span>
+      </div>
+      <div class="meters">
+        <div class="card meter"><div class="hdr">Targeted TermAcc gain</div><div class="v" id="mGain"></div><div class="track"><div class="fill" id="fGain"></div></div></div>
+        <div class="card meter"><div class="hdr">COMET-Kiwi change</div><div class="v" id="mKiwi"></div><div class="track"><div class="fill" id="fKiwi"></div></div></div>
+        <div class="card meter"><div class="hdr">Sessions in repetition loops</div><div class="v" id="mColl"></div><div class="track"><div class="fill" id="fColl"></div></div></div>
+      </div>
+      <p class="caption">Weight sweep on NLLB's decoder, six gold-grounded terms per session, 126 sessions. The deployable setting below takes the terms from the system's own transcript.</p>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="kicker">Results</div>
+    <h2>The recommended setting</h2>
+    <p class="lede">NLLB biased at <span class="mono">w=2</span>, with the six candidates taken from the system's own ASR transcript, as a deployed system must.</p>
+    <div class="card" style="padding:8px 14px;overflow-x:auto">
+      <table>
+        <thead><tr><th>Whisper</th><th>Targeted ΔTermAcc</th><th>Independent ΔTermAcc</th><th>ΔCOMET-Kiwi</th></tr></thead>
+        <tbody>
+          <tr><td>large-v3</td><td class="num"><span class="pos">+0.070</span> <span class="muted">p&lt;.001</span></td><td class="num">−0.004 <span class="muted">p=.80</span></td><td class="num">−0.003 <span class="muted">p=.01</span></td></tr>
+          <tr><td>small</td><td class="num"><span class="pos">+0.058</span> <span class="muted">p&lt;.001</span></td><td class="num">0.000 <span class="muted">p=1.0</span></td><td class="num">−0.001 <span class="muted">p=.47</span></td></tr>
+          <tr><td>base</td><td class="num"><span class="pos">+0.067</span> <span class="muted">p&lt;.001</span></td><td class="num">0.000 <span class="muted">p=1.0</span></td><td class="num">0.000 <span class="muted">p=.95</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="transfer">
+      <div class="card"><div class="h">Not fooled by exact match</div><p>LaBSE similarity drops by at most 0.002. Two LLM judges (Claude Sonnet 5, Gemini 2.5 Flash) re-score every miss and credit paraphrase. The gain stays positive at every size, +0.025 to +0.055.</p></div>
+      <div class="card"><div class="h">A second translator</div><p>With SeamlessM4T v2's text model in place of NLLB, the same six terms at <span class="mono">w=2</span> raise targeted TermAcc by 6.2, 4.4 and 4.7 points (all <i>p</i>&lt;0.001).</p></div>
+      <div class="card"><div class="h">A second corpus</div><p>On 6,612 CoVoST 2 utterances (read speech, translation references), targeted TermAcc rises from 0.893 to 0.951 (<i>p</i>&lt;0.001).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <div class="kicker">Training vs. training-free</div>
+    <h2>Fine-tuning does not close the gap</h2>
+    <p class="lede">LoRA fine-tuning of NLLB on 100k in-domain Europarl pairs, against our bias on the untouched model.</p>
+    <div class="card chartcard">
+      <svg id="ftChart" viewBox="0 0 900 300" width="100%" role="img" aria-label="Targeted TermAcc with and without fine-tuning and bias"></svg>
+      <div class="legend"><span><i style="background:var(--base)"></i>cascade</span><span><i style="background:var(--asr)"></i>+ LoRA fine-tuning</span><span><i style="background:var(--mt)"></i>+ our bias</span><span><i style="background:var(--mt);opacity:.45"></i>fine-tuned + our bias</span></div>
+      <p class="caption">Targeted TermAcc, 126 sessions per Whisper size, <span class="mono">w=2</span>. The untouched model with our bias is the best condition at every size.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bibtex">
+  <div class="wrap">
+    <div class="kicker">Cite</div>
+    <h2>BibTeX</h2>
+    <div class="card bibwrap">
+      <button class="btn copy" id="copy">Copy</button>
+<pre class="bib" id="bib">@inproceedings{guragain2027mindtheterms,
+  title     = {Mind the Terms: Training-Free Glossary Adaptation
+               for Interpreted Speech},
+  author    = {Guragain, Anmol and Dahal, Santosh and Giri, Sarthak and
+               de C{\'o}rdoba, Ricardo and D'Haro, Luis Fernando},
+  booktitle = {Submitted to ICASSP 2027},
+  year      = {2027}
+}</pre>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Supported by INNOVATRAD-CM (PHS-2024/PH-HUM-52) and BRAINS (PID2024-155948OB-C52). Thanks to the GVIS group at the University of León for GPU access.
+    EPIC v2.0 is used under CC BY-NC 4.0.
+  </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS="http://www.w3.org/2000/svg";
+const el=(t,a={},txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;};
+function seg(group,cb){$$(group+" button").forEach(b=>b.addEventListener("click",()=>{$$(group+" button").forEach(x=>x.setAttribute("aria-pressed",x===b));cb(b.dataset.k||b.dataset.mode);}));}
+
+/* example toggle */
+seg(".demo .toggle",m=>{
+  $("#mtline").innerHTML = m==="ours"
+    ? 'It is clear that the decision to move away from the <mark class="good">Prestige</mark> was a mistake …'
+    : 'It is clear that the decision to remove the <mark class="bad">prestick</mark> was a mistake …';
+});
+
+/* Fig. 3: targeted TermAcc by biased decoder (exp34, w=4) */
+const WHERE={large:{none:.8511,asr:.8579,mt:.9036,both:.9154,s:["n.s.","***","***"]},
+             small:{none:.8443,asr:.8494,mt:.9036,both:.9002,s:["n.s.","***","***"]},
+             base:{none:.8460,asr:.8426,mt:.9205,both:.9154,s:["n.s.","***","***"]}};
+function drawWhere(k){
+  const svg=$("#whereChart"); svg.innerHTML=""; const d=WHERE[k];
+  const W=520,H=300,L=46,B=250,T=20,lo=.80,hi=.95, y=v=>B-(v-lo)/(hi-lo)*(B-T);
+  for(let v=.80;v<=.951;v+=.05){svg.append(el("line",{x1:L,x2:W-10,y1:y(v),y2:y(v),stroke:css("--rule")}));svg.append(el("text",{x:L-8,y:y(v)+4,"text-anchor":"end","font-size":12},v.toFixed(2)));}
+  const bars=[["No bias",d.none,css("--base"),""],["Bias ASR",d.asr,css("--asr"),d.s[0]],["Bias MT",d.mt,css("--mt"),d.s[1]],["Bias both",d.both,css("--mt"),d.s[2]]];
+  const bw=74,gap=(W-L-10-4*bw)/4;
+  bars.forEach(([lab,v,c,s],i)=>{
+    const x=L+gap/2+i*(bw+gap), r=el("rect",{x,width:bw,y:B,height:0,rx:6,fill:c,opacity:i===3?.55:1});
+    svg.append(r); requestAnimationFrame(()=>{r.style.transition="all .7s cubic-bezier(.2,.8,.2,1)";r.setAttribute("y",y(v));r.setAttribute("height",B-y(v));});
+    svg.append(el("text",{x:x+bw/2,y:y(v)-8,"text-anchor":"middle","font-size":13,"font-weight":600,style:`fill:${css("--ink")}`},v.toFixed(3)));
+    if(s)svg.append(el("text",{x:x+bw/2,y:y(v)-24,"text-anchor":"middle","font-size":11},s));
+    svg.append(el("text",{x:x+bw/2,y:B+20,"text-anchor":"middle","font-size":13},lab));
+  });
+  const g=((d.mt-d.none)*100).toFixed(1);
+  svg.append(el("text",{x:W-10,y:T+4,"text-anchor":"end","font-size":13,style:`fill:${css("--mt")};font-weight:600`},`MT side: +${g} points`));
+}
+seg("#sizeA",drawWhere); drawWhere("large");
+
+/* error origin (exp39) */
+const ORIGIN=[["large-v3",84],["small",93],["base",71]];
+$("#originRows").innerHTML=ORIGIN.map(([m,p])=>`<div class="row"><div class="top"><span>${m}</span><b>${p}%</b></div><div class="barbg"><div class="barfg" data-w="${p}" style="width:0"></div></div></div>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$(".barfg").forEach(b=>b.style.width=b.dataset.w+"%");io.disconnect();}}),{threshold:.3});
+io.observe($("#originRows"));
+
+/* method tabs */
+$$(".step").forEach(b=>b.addEventListener("click",()=>{$$(".step").forEach(x=>x.setAttribute("aria-selected",x===b));$$(".panel").forEach(p=>p.hidden=p.id!==b.dataset.p);}));
+
+/* real SUGD candidates, session 01-04-04-m-006 (entropy normalized to the session max) */
+const CANDS=[["osland",.69,1.0,1.0],["cámara",.40,.6,.59],["gracias",.34,.6,.54],["día",0,.8,.40],["señora",.55,0,.40],["orden",.52,0,.38],["informe",.49,0,.35],["gebhardt",.05,.2,.14]];
+const emax=Math.max(...CANDS.map(c=>c[1]));
+$("#cands").innerHTML=CANDS.map(([w,e,d,u])=>`<div class="cand"><span class="w">${w}</span><span class="mini"><b style="width:${e/emax*100}%;background:var(--asr)"></b></span><span class="mini"><b style="width:${d*100}%;background:var(--mt)"></b></span><span class="mono">${u.toFixed(2)}</span></div>`).join("");
+
+/* weight sweep (exp36, gold-grounded six terms, 126 sessions) */
+const WS=[1,2,4,6,8];
+const SWEEP={large:{gain:[.0281,.0681,.0862,.0521,-.008],kiwi:[.0002,-.0029,-.0127,-.1177,-.1955],coll:[1,1,6,67,100]},
+             small:{gain:[.0461,.0621,.0882,.0521,-.016],kiwi:[-.0011,-.0014,-.0163,-.0986,-.1719],coll:[1,1,4,62,102]}};
+let sz="large";
+function upd(){
+  const i=+$("#wr").value, d=SWEEP[sz], w=WS[i];
+  $("#wval").textContent=w; $("#rec").style.opacity = w===2?1:0;
+  const g=d.gain[i]*100, k=d.kiwi[i], c=d.coll[i];
+  $("#mGain").textContent=(g>=0?"+":"")+g.toFixed(1)+" pts"; $("#mGain").style.color=g>0?css("--mt"):css("--bad");
+  $("#fGain").style.width=Math.max(0,g)/9*100+"%"; $("#fGain").style.background=css("--mt");
+  $("#mKiwi").textContent=(k>=0?"+":"−")+Math.abs(k).toFixed(3); $("#mKiwi").style.color=k<-.005?css("--bad"):css("--ink");
+  $("#fKiwi").style.width=Math.min(100,Math.abs(k)/.2*100)+"%"; $("#fKiwi").style.background=k<-.005?css("--bad"):css("--base");
+  $("#mColl").textContent=c+" / 126"; $("#mColl").style.color=c>10?css("--bad"):css("--ink");
+  $("#fColl").style.width=c/126*100+"%"; $("#fColl").style.background=c>10?css("--bad"):css("--base");
+}
+$("#wr").addEventListener("input",upd); seg("#sizeW",k=>{sz=k;upd();}); upd();
+
+/* fine-tuning comparison (exp35, w=2, ASR-grounded) */
+const FT={"large-v3":[.8234,.8029,.8932,.8686],"small":[.8276,.8314,.8851,.8659],"base":[.8258,.8278,.8924,.8767]};
+function drawFT(){
+  const svg=$("#ftChart"); svg.innerHTML="";
+  const W=900,B=250,T=20,L=46,lo=.78,hi=.91,y=v=>B-(v-lo)/(hi-lo)*(B-T);
+  for(let v=.78;v<=.911;v+=.04){svg.append(el("line",{x1:L,x2:W-10,y1:y(v),y2:y(v),stroke:css("--rule")}));svg.append(el("text",{x:L-8,y:y(v)+4,"text-anchor":"end","font-size":12},v.toFixed(2)));}
+  const cols=[css("--base"),css("--asr"),css("--mt"),css("--mt")], gw=(W-L-10)/3, bw=52;
+  Object.entries(FT).forEach(([m,vals],gi)=>{
+    const x0=L+gi*gw+(gw-4*bw-3*10)/2;
+    vals.forEach((v,i)=>{
+      const x=x0+i*(bw+10), r=el("rect",{x,width:bw,y:B,height:0,rx:5,fill:cols[i],opacity:i===3?.45:1});
+      svg.append(r); requestAnimationFrame(()=>{r.style.transition=`all .7s ${i*60}ms cubic-bezier(.2,.8,.2,1)`;r.setAttribute("y",y(v));r.setAttribute("height",B-y(v));});
+      svg.append(el("text",{x:x+bw/2,y:y(v)-7,"text-anchor":"middle","font-size":12,"font-weight":600,style:`fill:${css("--ink")}`},v.toFixed(3)));
+    });
+    svg.append(el("text",{x:L+gi*gw+gw/2,y:B+24,"text-anchor":"middle","font-size":14,"font-weight":600},"Whisper "+m));
+  });
+}
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){drawFT();io2.disconnect();}}),{threshold:.25});
+io2.observe($("#ftChart"));
+
+/* copy bibtex */
+$("#copy").addEventListener("click",()=>{navigator.clipboard.writeText($("#bib").textContent).then(()=>{$("#copy").textContent="Copied";setTimeout(()=>$("#copy").textContent="Copy",1500);});});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{drawWhere($("#sizeA [aria-pressed=true]").dataset.k);drawFT();upd();});
+</script>
+</body>
+</html>

@@ -1,4 +1,0 @@
-[12:15:33] exp02_discovery_fusion: shard 0/1, 2/2 pairs, device=cuda
-[12:15:52] [1/2] epic_st_01-04-04-m-006-org-es (19.6s) sugd=20 tfidf=20 llm=2 fused=30 top_fused=['cámara', 'señor', 'adhesión', 'día', 'demanda']
-[12:16:02] [2/2] epic_st_01-04-04-m-028-org-es (9.6s) sugd=20 tfidf=20 llm=3 fused=30 top_fused=['hace', 'presidente', 'referencia', 'que', 'copenhagen criteria']
-[12:16:02] Shard 0/1 complete: 2 pairs in 29.3s (14.6s/pair avg)

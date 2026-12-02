@@ -1,0 +1,18 @@
+{
+ "whisper-small": {
+  "exact_n": 522,
+  "exact_before": 432,
+  "exact_after": 462,
+  "sem_before": 452,
+  "sem_after": 467,
+  "n_judged": 33
+ },
+ "whisper-base": {
+  "exact_n": 511,
+  "exact_before": 422,
+  "exact_after": 456,
+  "sem_before": 441,
+  "sem_after": 461,
+  "n_judged": 33
+ }
+}

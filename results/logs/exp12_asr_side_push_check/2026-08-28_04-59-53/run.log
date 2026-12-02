@@ -1,3 +1,0 @@
-[04:59:57] exp12 ASR-side push check: glossary=fused_sugd_llm_grounded shard 0/1, 2/2 sessions
-[05:00:21]   [2/2] epic_st_01-04-04-m-028-org-es (12.0s/session)
-[05:00:21] Written: /mnt/thau08a/aguragain/TFM/experiments/exp12_asr_side_push_check/results/asr_side_push_check_fused_sugd_llm_grounded_2026-08-28_04-59-53.json

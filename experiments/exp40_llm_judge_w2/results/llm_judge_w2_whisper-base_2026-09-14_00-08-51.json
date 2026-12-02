@@ -1,0 +1,146 @@
+{
+ "generated": "2026-09-14T00:08:51",
+ "model": "whisper-base",
+ "windowed": true,
+ "n_cases": 242,
+ "n_occurrences": 511,
+ "exact_before": 422,
+ "exact_after": 456,
+ "semantic_before": 447,
+ "semantic_after": 463,
+ "n_judged": 33,
+ "judged": {
+  "epic_st_09-02-04-p-063-org-es|to do|before": {
+   "verdict": true,
+   "quote": "Opting-out"
+  },
+  "epic_st_10-02-04-p-156-org-es|up to|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_10-02-04-p-194-org-es|of the community|before": {
+   "verdict": true,
+   "quote": "community development"
+  },
+  "epic_st_10-02-04-p-194-org-es|of the community|after": {
+   "verdict": true,
+   "quote": "community development"
+  },
+  "epic_st_10-02-04-p-202-org-es|through|before": {
+   "verdict": true,
+   "quote": "in the annual budgets"
+  },
+  "epic_st_11-02-04-m-032-org-es|in addition|before": {
+   "verdict": true,
+   "quote": "also"
+  },
+  "epic_st_20-04-04-m-040-org-es|safety and security|before": {
+   "verdict": true,
+   "quote": "safety and in the sense of sequeorité"
+  },
+  "epic_st_20-04-04-m-040-org-es|chairman|before": {
+   "verdict": true,
+   "quote": "President of the Commission"
+  },
+  "epic_st_20-04-04-m-046-org-es|competition|before": {
+   "verdict": true,
+   "quote": "level playing field between carriers"
+  },
+  "epic_st_20-04-04-m-046-org-es|competition|after": {
+   "verdict": true,
+   "quote": "a level playing field between carriers"
+  },
+  "epic_st_20-04-04-m-065-org-es|work|before": {
+   "verdict": true,
+   "quote": "working time"
+  },
+  "epic_st_20-04-04-m-081-org-es|words|before": {
+   "verdict": true,
+   "quote": "a final word"
+  },
+  "epic_st_20-07-04-p-003-org-es|there is |before": {
+   "verdict": true,
+   "quote": "There's"
+  },
+  "epic_st_20-07-04-p-003-org-es|there is |after": {
+   "verdict": true,
+   "quote": "There's"
+  },
+  "epic_st_21-07-04-m-035-org-es|the debate|before": {
+   "verdict": true,
+   "quote": "the closed debate"
+  },
+  "epic_st_21-07-04-m-035-org-es|the debate|after": {
+   "verdict": true,
+   "quote": "the closed debate"
+  },
+  "epic_st_21-07-04-m-039-org-es|the debate|before": {
+   "verdict": true,
+   "quote": "Debate"
+  },
+  "epic_st_21-07-04-p-001-org-es|to do|before": {
+   "verdict": true,
+   "quote": "doing it"
+  },
+  "epic_st_21-07-04-p-001-org-es|to do|after": {
+   "verdict": true,
+   "quote": "doing it"
+  },
+  "epic_st_21-07-04-p-003-org-es|minutes|before": {
+   "verdict": true,
+   "quote": "on the record"
+  },
+  "epic_st_25-02-04-p-024-org-es|chairman|before": {
+   "verdict": true,
+   "quote": "handing over of the witness"
+  },
+  "epic_st_25-02-04-p-030-org-es|sir |before": {
+   "verdict": true,
+   "quote": "Mr. President"
+  },
+  "epic_st_25-02-04-p-030-org-es|sir |after": {
+   "verdict": true,
+   "quote": "Mr. President"
+  },
+  "epic_st_25-02-04-p-037-org-es|year|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_25-02-04-p-037-org-es|year|after": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_25-02-04-p-047-org-es|you can|before": {
+   "verdict": true,
+   "quote": "it is possible to have"
+  },
+  "epic_st_25-02-04-p-096-org-es|to reduce|before": {
+   "verdict": true,
+   "quote": "reduced"
+  },
+  "epic_st_30-03-04-m-011-org-es|transitional|before": {
+   "verdict": true,
+   "quote": "transition"
+  },
+  "epic_st_30-03-04-m-062-org-es|alone|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_30-03-04-m-062-org-es|alone|after": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_30-03-04-p-187-org-es|the arab-israeli conflict|before": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_30-03-04-p-187-org-es|the arab-israeli conflict|after": {
+   "verdict": false,
+   "quote": "NONE"
+  },
+  "epic_st_31-03-04-m-028-org-es|there was|before": {
+   "verdict": true,
+   "quote": "It has been necessary"
+  }
+ }
+}

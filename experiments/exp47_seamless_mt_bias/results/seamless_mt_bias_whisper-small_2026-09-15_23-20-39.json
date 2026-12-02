@@ -1,0 +1,48 @@
+{
+ "generated": "2026-09-15T23:20:39",
+ "model": "whisper-small",
+ "mt": "facebook/seamless-m4t-v2-large",
+ "selection": "six highest-fused SUGD+LLM candidates present in the Whisper transcript (as exp37)",
+ "results": {
+  "n_sessions": 126,
+  "conditions": {
+   "seamless": {
+    "termacc_glossary": 0.8333333333333334,
+    "termacc_oracle": 0.7490636704119851,
+    "bleu": 16.06505137161476,
+    "chrf": 57.81364575018152,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5012028285908321,
+    "comet_da": 0.6975756214251594
+   },
+   "seamless+bias(w=2)": {
+    "termacc_glossary": 0.8773946360153256,
+    "termacc_oracle": 0.7528089887640449,
+    "bleu": 16.097337122688963,
+    "chrf": 57.795545885481935,
+    "collapsed_sessions": 1,
+    "comet_kiwi": 0.5034987488909374,
+    "comet_da": 0.6978859674362909,
+    "glossary_delta": 0.044061302681992265,
+    "glossary_p": 0.0,
+    "oracle_delta": 0.0037453183520598232,
+    "oracle_p": 0.7426,
+    "oracle_ci": [
+     0.0,
+     0.013215859030836996
+    ],
+    "kiwi_delta": 0.002295920300105281,
+    "kiwi_p": 0.0936,
+    "da_delta": 0.000310346011131557,
+    "da_p": 0.5092,
+    "oracle_clean": {
+     "n": 125,
+     "base": 0.7490636704119851,
+     "cond": 0.7528089887640449,
+     "delta": 0.0037453183520598232,
+     "p": 0.7426
+    }
+   }
+  }
+ }
+}

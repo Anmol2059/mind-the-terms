@@ -1,0 +1,86 @@
+{
+ "generated": "2026-09-13T18:51:46",
+ "models": {
+  "whisper-large-v3": {
+   "overall": {
+    "n_occurrences": 505,
+    "hits_before": 409,
+    "hits_after": 441,
+    "termacc_before": 0.80990099009901,
+    "termacc_after": 0.8732673267326733,
+    "hit_gain": 32
+   },
+   "asr_already_correct": {
+    "n_occurrences": 408,
+    "hits_before": 347,
+    "hits_after": 374,
+    "termacc_before": 0.8504901960784313,
+    "termacc_after": 0.9166666666666666,
+    "hit_gain": 27
+   },
+   "asr_already_wrong": {
+    "n_occurrences": 97,
+    "hits_before": 62,
+    "hits_after": 67,
+    "termacc_before": 0.6391752577319587,
+    "termacc_after": 0.6907216494845361,
+    "hit_gain": 5
+   },
+   "share_of_hit_gain_from_asr_already_correct": 0.84375
+  },
+  "whisper-small": {
+   "overall": {
+    "n_occurrences": 505,
+    "hits_before": 412,
+    "hits_after": 439,
+    "termacc_before": 0.8158415841584158,
+    "termacc_after": 0.8693069306930693,
+    "hit_gain": 27
+   },
+   "asr_already_correct": {
+    "n_occurrences": 424,
+    "hits_before": 364,
+    "hits_after": 389,
+    "termacc_before": 0.8584905660377359,
+    "termacc_after": 0.9174528301886793,
+    "hit_gain": 25
+   },
+   "asr_already_wrong": {
+    "n_occurrences": 81,
+    "hits_before": 48,
+    "hits_after": 50,
+    "termacc_before": 0.5925925925925926,
+    "termacc_after": 0.6172839506172839,
+    "hit_gain": 2
+   },
+   "share_of_hit_gain_from_asr_already_correct": 0.9259259259259259
+  },
+  "whisper-base": {
+   "overall": {
+    "n_occurrences": 505,
+    "hits_before": 412,
+    "hits_after": 443,
+    "termacc_before": 0.8158415841584158,
+    "termacc_after": 0.8772277227722772,
+    "hit_gain": 31
+   },
+   "asr_already_correct": {
+    "n_occurrences": 406,
+    "hits_before": 351,
+    "hits_after": 373,
+    "termacc_before": 0.8645320197044335,
+    "termacc_after": 0.9187192118226601,
+    "hit_gain": 22
+   },
+   "asr_already_wrong": {
+    "n_occurrences": 99,
+    "hits_before": 61,
+    "hits_after": 70,
+    "termacc_before": 0.6161616161616161,
+    "termacc_after": 0.7070707070707071,
+    "hit_gain": 9
+   },
+   "share_of_hit_gain_from_asr_already_correct": 0.7096774193548387
+  }
+ }
+}

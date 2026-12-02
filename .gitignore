@@ -1,26 +1,88 @@
-main_prompt.md
-WRITING.md
-HANDOFF_PROMPT.md
-venv/
+# This repository holds only the code and results behind the paper
+# "Mind the Terms: Training-Free Glossary Adaptation for Interpreted Speech".
+# Everything is ignored by default and the paper's files are re-included below.
+
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/configs/
+!/methods/
+!/scripts/
+!/experiments/
+!/docs/
+
+# --- methods: only the modules the paper's experiments import -------------
+/methods/external_baselines/
+/methods/routing/
+/methods/discovery/acoustic/
+/methods/discovery/gemini_proposal/
+/methods/discovery/roundtrip/
+/methods/injection/attention_weighted_bias.py
+
+# --- scripts: data preparation only -----------------------------------------
+/scripts/*
+!/scripts/__init__.py
+!/scripts/common/
+!/scripts/preprocessing/
+
+# --- experiments: those that produce a number in the paper or the review ---
+/experiments/*
+!/experiments/exp01_baseline/
+!/experiments/exp02_discovery_fusion/
+!/experiments/exp03_ranking/
+!/experiments/exp04_injection_ablation/
+!/experiments/exp18_word_error_detection/
+!/experiments/exp28_fair_comparison/
+!/experiments/exp29_nllb_side_injection/
+!/experiments/exp30_counterfactual_dual_gate/
+!/experiments/exp32_mt_sweep/
+!/experiments/exp33_disjoint_calibration/
+!/experiments/exp34_headline_quality_oracle/
+!/experiments/exp35_nllb_lora_europarl/
+!/experiments/exp36_operating_points/
+!/experiments/exp37_asr_grounded_w2/
+!/experiments/exp39_error_origin/
+!/experiments/exp40_llm_judge_w2/
+!/experiments/exp41_labse_semantic/
+!/experiments/exp42_covost2_generalization/
+!/experiments/exp42b_covost2_sugd_llm/
+!/experiments/exp47_seamless_mt_bias/
+!/experiments/exp64_runtime/
+!/experiments/exp65_noise_robustness/
+!/experiments/exp66_italian_english/
+!/experiments/exp67_sugd_sensitivity/
+!/experiments/exp68_causal_prefix/
+
+# --- docs: the project page only (GitHub Pages serves /docs) ----------------
+/docs/*
+!/docs/index.html
+!/docs/assets/
+
+# --- never commit: checkpoints, logs, audio, model weights, large dumps -----
 __pycache__/
 *.pyc
 .env
 .DS_Store
-
-data/raw/
-data/processed/
-datasets/
-thesis_overleaf/
-
-# Model weights and HF dataset/model caches — multi-GB, never committed.
-models/
-
+.claude/
+.checkpoint*
+*.log
+*.parquet
+*.pt
+*.bin
+*.safetensors
 *.wav
 *.mp3
+*.mp4
 *.flac
-*.m4a
-*.ogg
+per_utterance_*.jsonl
+results/*/
 
-# Slide decks aren't part of the code repo.
-*.pptx
-.claude/
+# --- review experiments still running or smoke runs: add final results only -
+/experiments/exp33_largev3_asr_side/
+/experiments/exp65_noise_robustness/results/noise_2026-12-02_19-17-26.json
+/experiments/exp65_noise_robustness/results/noise_2026-12-02_20-06-46.json
+/experiments/exp66_italian_english/results/
+/experiments/exp67_sugd_sensitivity/results/
+/experiments/exp68_causal_prefix/results/
+/experiments/exp68_causal_prefix/chain_after_italian.sh
