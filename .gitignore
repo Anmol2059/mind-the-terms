@@ -86,3 +86,6 @@ results/*/
 /experiments/exp67_sugd_sensitivity/results/
 /experiments/exp68_causal_prefix/results/
 /experiments/exp68_causal_prefix/chain_after_italian.sh
+
+# the two short clips the project page plays (EPIC v2.0, CC BY-NC 4.0)
+!/docs/assets/*.mp3
