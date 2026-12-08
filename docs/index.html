@@ -41,7 +41,7 @@ header.hero{padding:84px 0 56px}
 .hero h1{font-size:clamp(38px,6vw,64px);margin:0 0 14px}
 .hero h1 em{font-style:normal;color:var(--mt)}
 .hero .sub{font:500 clamp(18px,2.4vw,22px)/1.4 var(--serif);color:var(--ink2);margin:0 0 28px;max-width:760px}
-.authors{font-size:16px;margin:0 0 4px}
+.authors{font-size:16px;margin:0 0 4px;display:flex;flex-wrap:wrap;row-gap:2px}
 .authors span{white-space:nowrap;margin-right:14px}
 .affil{font-size:14px;color:var(--ink3);margin:0 0 26px}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -52,9 +52,34 @@ header.hero{padding:84px 0 56px}
 .btn svg{width:16px;height:16px}
 
 /* finding banner */
-.finding{margin-top:48px;padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
-.finding .big{font:600 44px/1 var(--serif);color:var(--mt)}
+.finding{padding:26px 28px;display:grid;grid-template-columns:minmax(150px,auto) 1fr;gap:26px;align-items:center}
+.finding .big{font:600 44px/1 var(--serif);color:var(--mt);white-space:nowrap}
 .finding p{margin:0;font-size:17px;color:var(--ink2)} .finding b{color:var(--ink)}
+/* highlights carousel */
+.carousel{margin-top:48px;position:relative;padding:0}
+.ctrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:14px}
+.ctrack::-webkit-scrollbar{display:none}
+.cslide{flex:0 0 100%;scroll-snap-align:start;min-width:0;border:0;border-radius:0;background:transparent}
+.cslide .big,.cslide p{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
+.cslide.on .big,.cslide.on p{opacity:1;transform:none}
+.cslide.on p{transition-delay:.08s}
+.cslide .tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mt);background:var(--mt-soft);border-radius:999px;padding:4px 8px;margin-bottom:8px}
+.cbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px 16px}
+.cdots{display:flex;gap:6px;flex-wrap:wrap}
+.cdots button{width:26px;height:6px;border-radius:3px;border:0;padding:0;background:var(--rule);cursor:pointer;position:relative;overflow:hidden}
+.cdots button i{position:absolute;inset:0;width:0;background:var(--mt)}
+.cdots button.on i{width:100%}
+.cdots button.run i{animation:cfill var(--cdur,6s) linear forwards;width:0}
+@keyframes cfill{to{width:100%}}
+.carrows{display:flex;gap:6px}
+.carrows button{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px;line-height:1}
+.carrows button:hover{border-color:var(--ink3)}
+.finding .big.flags{display:inline-flex;flex-direction:column;gap:10px;font:600 22px/1 var(--sans);color:var(--ink2)}
+.finding .big.flags span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.flag{width:30px;height:20px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
+.stat .n .flag{width:34px;height:23px;vertical-align:-2px}
+.stat .n.fl{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:20px;color:var(--ink2)}
+.stat .n.fl span{display:inline-flex;align-items:center;gap:6px}
 
 /* demo */
 .demo{padding:26px}
@@ -136,7 +161,8 @@ pre.bib{font:13px/1.55 var(--mono);padding:20px;margin:0;overflow-x:auto;white-s
 footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink3)}
 
 /* walkthrough */
-.walk{padding:22px 24px 20px}
+.walk{padding:22px 24px 20px;overflow:hidden}
+.wstage>*{min-width:0}
 .rail{list-style:none;margin:0 0 22px;padding:0;display:flex;gap:6px;overflow-x:auto}
 .rail li{flex:1;min-width:84px;font:500 12px var(--sans);color:var(--ink3);padding:8px 6px 0;border-top:3px solid var(--rule);cursor:pointer;white-space:nowrap;transition:color .2s,border-color .2s}
 .rail li.done{border-color:var(--mt-soft);color:var(--ink2)}
@@ -173,14 +199,23 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
   .wrap{padding:0 16px} section{padding:52px 0} .eq{white-space:normal;font-size:13px}
   .cand{grid-template-columns:78px 1fr 1fr 38px;gap:8px}
   .stats,.steps,.meters,.transfer,.two,.gate,.wstage,.dec{grid-template-columns:1fr}
-  .wstage{min-height:0;gap:16px}
+  .wstage{min-height:0;gap:16px;grid-template-columns:minmax(0,1fr)}
+  .walk{padding:18px 16px}
   .flow{grid-template-columns:1fr;gap:2px} .flow .txt{margin-bottom:12px}
-  .finding{grid-template-columns:1fr}
+  .finding{grid-template-columns:1fr;gap:12px;padding:22px 20px}
+  .finding .big{font-size:38px}
+  .finding .big.flags{flex-direction:row;flex-wrap:wrap;gap:10px 18px}
+  .cbar{padding:0 16px 14px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.cslide .big,.cslide p{opacity:1;transform:none}.cdots button.run i{animation:none;width:100%}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="f-es" viewBox="0 0 60 40"><rect width="60" height="40" fill="#c60b1e"/><rect y="10" width="60" height="20" fill="#ffc400"/></symbol>
+  <symbol id="f-it" viewBox="0 0 60 40"><rect width="20" height="40" fill="#009246"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#ce2b37"/></symbol>
+  <symbol id="f-gb" viewBox="0 0 60 30" preserveAspectRatio="none"><clipPath id="gbc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#gbc)" stroke="#c8102e" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></symbol>
+</svg>
 
 <header class="hero">
   <div class="wrap">
@@ -202,9 +237,17 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>BibTeX</a>
     </div>
 
-    <div class="card finding">
-      <div class="big">1 in 5</div>
-      <p>A strong Whisper + NLLB cascade still misses about one in five domain-term occurrences that professional interpreters render. <b>In most cases Whisper heard the term correctly. The miss happens in translation.</b></p>
+    <div class="card carousel" id="hl" role="region" aria-roledescription="carousel" aria-label="Key results">
+      <div class="ctrack" id="hlTrack">
+        <div class="finding cslide on" role="group" aria-roledescription="slide" aria-label="1 of 7"><div class="big">1 in 5</div><p>A strong Whisper + NLLB cascade still misses about one in five domain-term occurrences that professional interpreters render. <b>In most cases Whisper heard the term correctly. The miss happens in translation.</b></p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="2 of 7"><div class="big flags"><span><svg class="flag" role="img" aria-label="Spanish"><use href="#f-es"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span><span><svg class="flag" role="img" aria-label="Italian"><use href="#f-it"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span></div><p><span class="tag">Beyond the paper</span><br><b>Holds on a second language pair.</b> Spanish→English gains 5.8 to 7.0 TermAcc points at every Whisper size. On EPIC's Italian→English speeches, the unchanged pipeline gains 3.9 points (<i>p</i>&lt;0.001).</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="3 of 7"><div class="big">2.3×</div><p><span class="tag">Beyond the paper</span><br><b>Faster than real time.</b> The full pipeline, including SUGD's five sampled decodes, runs at a real-time factor of 0.44 on a single GPU.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="4 of 7"><div class="big">0 dB</div><p><span class="tag">Beyond the paper</span><br><b>Robust to noise.</b> With white noise added at 10 and 0 dB SNR to all 126 sessions, targeted TermAcc still rises by 3.4 and 6.1 points (<i>p</i>&lt;0.001), with untargeted terms and COMET-Kiwi unchanged.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="5 of 7"><div class="big">½ speech</div><p><span class="tag">Beyond the paper</span><br><b>No need to wait for the whole speech.</b> Terms discovered from only the first half of each speech still lift the second half by 2.6 points (<i>p</i>&lt;0.001).</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="6 of 7"><div class="big">2 corpora</div><p><b>Holds on another corpus and translator.</b> The same setting, unchanged, raises targeted TermAcc on CoVoST 2 read speech (0.893 → 0.951) and with SeamlessM4T v2 as translator (+4.4 to +6.2 points), all <i>p</i>&lt;0.001.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="7 of 7"><div class="big">12 / 12</div><p><span class="tag">Beyond the paper</span><br><b>No fragile tuning.</b> Every SUGD setting tried, N = 1 to 10 samples and temperature 0.4 to 1.0, improves targeted TermAcc. Even a single sample works.</p></div>
+      </div>
+      <div class="cbar"><div class="cdots" id="hlDots"></div><div class="carrows"><button id="hlPrev" aria-label="Previous">←</button><button id="hlNext" aria-label="Next">→</button></div></div>
     </div>
   </div>
 </header>
@@ -237,11 +280,14 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
   <div class="wrap">
     <div class="kicker">At a glance</div>
     <h2>What the pipeline delivers</h2>
-    <p class="lede">126 Spanish-to-English sessions of EPIC v2.0, scored against professional simultaneous interpretation.</p>
+    <p class="lede">126 Spanish-to-English sessions of EPIC v2.0, scored against professional simultaneous interpretation, plus a second language pair, corpus and translator.</p>
     <div class="stats">
       <div class="card stat"><div class="n" style="color:var(--mt)">+5.8 to 7.0</div><div class="d">targeted terminology accuracy points, <i>p</i>&lt;0.001, at every Whisper size</div></div>
       <div class="card stat"><div class="n">≤ 0.004</div><div class="d">change on an independent, untargeted term list, none of it significant</div></div>
       <div class="card stat"><div class="n">0</div><div class="d">parameters trained. Whisper, NLLB, the LLM proposer and COMET-Kiwi all stay frozen</div></div>
+      <div class="card stat"><div class="n fl"><span><svg class="flag" role="img" aria-label="Spanish"><use href="#f-es"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span><span><svg class="flag" role="img" aria-label="Italian"><use href="#f-it"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span></div><div class="d">two language pairs: +5.8 to 7.0 points for Spanish, +3.9 for Italian, the pipeline unchanged</div></div>
+      <div class="card stat"><div class="n" style="color:var(--mt)">2.3×</div><div class="d">faster than real time on one GPU (real-time factor 0.44), sampling included</div></div>
+      <div class="card stat"><div class="n">0 dB</div><div class="d">SNR of added noise at which the gain still holds (+6.1 points, <i>p</i>&lt;0.001)</div></div>
     </div>
   </div>
 </section>
@@ -537,6 +583,34 @@ io2.observe($("#ftChart"));
 /* copy bibtex */
 $("#copy").addEventListener("click",()=>{navigator.clipboard.writeText($("#bib").textContent).then(()=>{$("#copy").textContent="Copied";setTimeout(()=>$("#copy").textContent="Copy",1500);});});
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{show(cur);drawWhere($("#sizeA [aria-pressed=true]").dataset.k);drawFT();upd();});
+
+/* highlights carousel: swipe, arrows, dots, autoplay (paused on hover, focus, touch, hidden tab, reduced motion) */
+(()=>{
+  const root=document.getElementById("hl"), track=document.getElementById("hlTrack");
+  if(!root) return;
+  const slides=[...track.children], dots=document.getElementById("hlDots"), DUR=6000;
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  root.style.setProperty("--cdur",DUR+"ms");
+  let cur=0, timer=null, paused=still;
+  const bs=slides.map((_,i)=>{const b=document.createElement("button");b.setAttribute("aria-label","Show highlight "+(i+1));b.innerHTML="<i></i>";b.onclick=()=>{go(i);hold();};dots.append(b);return b;});
+  function mark(i){
+    cur=i; slides.forEach((s,j)=>s.classList.toggle("on",j===i));
+    bs.forEach((b,j)=>{b.classList.toggle("on",j<i);b.classList.remove("run");b.setAttribute("aria-current",j===i?"true":"false");});
+    void bs[i].offsetWidth; bs[i].classList.add(paused?"on":"run");
+  }
+  function go(i){ i=(i+slides.length)%slides.length; track.scrollTo({left:i*track.clientWidth}); mark(i); arm(); }
+  function arm(){ clearTimeout(timer); if(!paused) timer=setTimeout(()=>go(cur+1),DUR); }
+  function hold(){ paused=true; clearTimeout(timer); bs.forEach((b,j)=>{b.classList.remove("run");b.classList.toggle("on",j<=cur);}); }
+  function resume(){ if(still) return; paused=false; mark(cur); arm(); }
+  let st; track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur){mark(i);arm();}},90);},{passive:true});
+  document.getElementById("hlPrev").onclick=()=>{go(cur-1);hold();};
+  document.getElementById("hlNext").onclick=()=>{go(cur+1);hold();};
+  root.addEventListener("mouseenter",hold); root.addEventListener("mouseleave",resume);
+  root.addEventListener("focusin",hold); root.addEventListener("touchstart",hold,{passive:true});
+  document.addEventListener("visibilitychange",()=>document.hidden?hold():resume());
+  addEventListener("resize",()=>track.scrollTo({left:cur*track.clientWidth,behavior:"instant"}));
+  mark(0); arm();
+})();
 </script>
 </body>
 </html>
