@@ -63,7 +63,6 @@ header.hero{padding:84px 0 56px}
 .cslide .big,.cslide p{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
 .cslide.on .big,.cslide.on p{opacity:1;transform:none}
 .cslide.on p{transition-delay:.08s}
-.cslide .tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mt);background:var(--mt-soft);border-radius:999px;padding:4px 8px;margin-bottom:8px}
 .cbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px 16px}
 .cdots{display:flex;gap:6px;flex-wrap:wrap}
 .cdots button{width:26px;height:6px;border-radius:3px;border:0;padding:0;background:var(--rule);cursor:pointer;position:relative;overflow:hidden}
@@ -207,7 +206,7 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
   .finding .big.flags{flex-direction:row;flex-wrap:wrap;gap:10px 18px}
   .cbar{padding:0 16px 14px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.cslide .big,.cslide p{opacity:1;transform:none}.cdots button.run i{animation:none;width:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.cslide .big,.cslide p{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -240,12 +239,12 @@ footer{padding:40px 0 70px;border-top:1px solid var(--rule);font-size:13px;color
     <div class="card carousel" id="hl" role="region" aria-roledescription="carousel" aria-label="Key results">
       <div class="ctrack" id="hlTrack">
         <div class="finding cslide on" role="group" aria-roledescription="slide" aria-label="1 of 7"><div class="big">1 in 5</div><p>A strong Whisper + NLLB cascade still misses about one in five domain-term occurrences that professional interpreters render. <b>In most cases Whisper heard the term correctly. The miss happens in translation.</b></p></div>
-        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="2 of 7"><div class="big flags"><span><svg class="flag" role="img" aria-label="Spanish"><use href="#f-es"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span><span><svg class="flag" role="img" aria-label="Italian"><use href="#f-it"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span></div><p><span class="tag">Beyond the paper</span><br><b>Holds on a second language pair.</b> Spanish→English gains 5.8 to 7.0 TermAcc points at every Whisper size. On EPIC's Italian→English speeches, the unchanged pipeline gains 3.9 points (<i>p</i>&lt;0.001).</p></div>
-        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="3 of 7"><div class="big">2.3×</div><p><span class="tag">Beyond the paper</span><br><b>Faster than real time.</b> The full pipeline, including SUGD's five sampled decodes, runs at a real-time factor of 0.44 on a single GPU.</p></div>
-        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="4 of 7"><div class="big">0 dB</div><p><span class="tag">Beyond the paper</span><br><b>Robust to noise.</b> With white noise added at 10 and 0 dB SNR to all 126 sessions, targeted TermAcc still rises by 3.4 and 6.1 points (<i>p</i>&lt;0.001), with untargeted terms and COMET-Kiwi unchanged.</p></div>
-        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="5 of 7"><div class="big">½ speech</div><p><span class="tag">Beyond the paper</span><br><b>No need to wait for the whole speech.</b> Terms discovered from only the first half of each speech still lift the second half by 2.6 points (<i>p</i>&lt;0.001).</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="2 of 7"><div class="big flags"><span><svg class="flag" role="img" aria-label="Spanish"><use href="#f-es"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span><span><svg class="flag" role="img" aria-label="Italian"><use href="#f-it"/></svg>→<svg class="flag" role="img" aria-label="English"><use href="#f-gb"/></svg></span></div><p><b>Holds on a second language pair.</b> Spanish→English gains 5.8 to 7.0 TermAcc points at every Whisper size. On EPIC's Italian→English speeches, the unchanged pipeline gains 3.9 points (<i>p</i>&lt;0.001).</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="3 of 7"><div class="big">2.3×</div><p><b>Faster than real time.</b> The full pipeline, including SUGD's five sampled decodes, runs at a real-time factor of 0.44 on a single GPU.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="4 of 7"><div class="big">0 dB</div><p><b>Robust to noise.</b> With white noise added at 10 and 0 dB SNR to all 126 sessions, targeted TermAcc still rises by 3.4 and 6.1 points (<i>p</i>&lt;0.001), with untargeted terms and COMET-Kiwi unchanged.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="5 of 7"><div class="big">½ speech</div><p><b>No need to wait for the whole speech.</b> Terms discovered from only the first half of each speech still lift the second half by 2.6 points (<i>p</i>&lt;0.001).</p></div>
         <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="6 of 7"><div class="big">2 corpora</div><p><b>Holds on another corpus and translator.</b> The same setting, unchanged, raises targeted TermAcc on CoVoST 2 read speech (0.893 → 0.951) and with SeamlessM4T v2 as translator (+4.4 to +6.2 points), all <i>p</i>&lt;0.001.</p></div>
-        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="7 of 7"><div class="big">12 / 12</div><p><span class="tag">Beyond the paper</span><br><b>No fragile tuning.</b> Every SUGD setting tried, N = 1 to 10 samples and temperature 0.4 to 1.0, improves targeted TermAcc. Even a single sample works.</p></div>
+        <div class="finding cslide" role="group" aria-roledescription="slide" aria-label="7 of 7"><div class="big">12 / 12</div><p><b>No fragile tuning.</b> Every SUGD setting tried, N = 1 to 10 samples and temperature 0.4 to 1.0, improves targeted TermAcc. Even a single sample works.</p></div>
       </div>
       <div class="cbar"><div class="cdots" id="hlDots"></div><div class="carrows"><button id="hlPrev" aria-label="Previous">←</button><button id="hlNext" aria-label="Next">→</button></div></div>
     </div>
@@ -584,32 +583,33 @@ io2.observe($("#ftChart"));
 $("#copy").addEventListener("click",()=>{navigator.clipboard.writeText($("#bib").textContent).then(()=>{$("#copy").textContent="Copied";setTimeout(()=>$("#copy").textContent="Copy",1500);});});
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{show(cur);drawWhere($("#sizeA [aria-pressed=true]").dataset.k);drawFT();upd();});
 
-/* highlights carousel: swipe, arrows, dots, autoplay (paused on hover, focus, touch, hidden tab, reduced motion) */
+/* highlights carousel: auto-advances; a hover pauses it, a tap, swipe or arrow pauses it for 8 s */
 (()=>{
   const root=document.getElementById("hl"), track=document.getElementById("hlTrack");
   if(!root) return;
-  const slides=[...track.children], dots=document.getElementById("hlDots"), DUR=6000;
-  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const slides=[...track.children], dots=document.getElementById("hlDots"), DUR=5000, IDLE=8000;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) track.style.scrollBehavior="auto";
   root.style.setProperty("--cdur",DUR+"ms");
-  let cur=0, timer=null, paused=still;
-  const bs=slides.map((_,i)=>{const b=document.createElement("button");b.setAttribute("aria-label","Show highlight "+(i+1));b.innerHTML="<i></i>";b.onclick=()=>{go(i);hold();};dots.append(b);return b;});
-  function mark(i){
+  let cur=0, timer=null, wake=null, hovering=false;
+  const bs=slides.map((_,i)=>{const b=document.createElement("button");b.setAttribute("aria-label","Show highlight "+(i+1));b.innerHTML="<i></i>";b.onclick=()=>{go(i);nudge();};dots.append(b);return b;});
+  function mark(i,run){
     cur=i; slides.forEach((s,j)=>s.classList.toggle("on",j===i));
-    bs.forEach((b,j)=>{b.classList.toggle("on",j<i);b.classList.remove("run");b.setAttribute("aria-current",j===i?"true":"false");});
-    void bs[i].offsetWidth; bs[i].classList.add(paused?"on":"run");
+    bs.forEach((b,j)=>{b.classList.remove("run");b.classList.toggle("on",j<i||(j===i&&!run));b.setAttribute("aria-current",j===i?"true":"false");});
+    if(run){void bs[i].offsetWidth;bs[i].classList.add("run");}
   }
-  function go(i){ i=(i+slides.length)%slides.length; track.scrollTo({left:i*track.clientWidth}); mark(i); arm(); }
-  function arm(){ clearTimeout(timer); if(!paused) timer=setTimeout(()=>go(cur+1),DUR); }
-  function hold(){ paused=true; clearTimeout(timer); bs.forEach((b,j)=>{b.classList.remove("run");b.classList.toggle("on",j<=cur);}); }
-  function resume(){ if(still) return; paused=false; mark(cur); arm(); }
-  let st; track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur){mark(i);arm();}},90);},{passive:true});
-  document.getElementById("hlPrev").onclick=()=>{go(cur-1);hold();};
-  document.getElementById("hlNext").onclick=()=>{go(cur+1);hold();};
-  root.addEventListener("mouseenter",hold); root.addEventListener("mouseleave",resume);
-  root.addEventListener("focusin",hold); root.addEventListener("touchstart",hold,{passive:true});
-  document.addEventListener("visibilitychange",()=>document.hidden?hold():resume());
+  function go(i){ i=(i+slides.length)%slides.length; track.scrollTo({left:i*track.clientWidth}); play(i); }
+  function play(i){ clearTimeout(timer); const run=!hovering&&!wake&&!document.hidden; mark(i,run); if(run) timer=setTimeout(()=>go(cur+1),DUR); }
+  function stop(){ clearTimeout(timer); mark(cur,false); }
+  function nudge(){ clearTimeout(wake); stop(); wake=setTimeout(()=>{wake=null;play(cur);},IDLE); }
+  let st; track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur) play(i);},90);},{passive:true});
+  document.getElementById("hlPrev").onclick=()=>{go(cur-1);nudge();};
+  document.getElementById("hlNext").onclick=()=>{go(cur+1);nudge();};
+  root.addEventListener("mouseenter",()=>{hovering=true;stop();});
+  root.addEventListener("mouseleave",()=>{hovering=false;if(!wake) play(cur);});
+  track.addEventListener("touchstart",nudge,{passive:true});
+  document.addEventListener("visibilitychange",()=>document.hidden?stop():(!wake&&!hovering&&play(cur)));
   addEventListener("resize",()=>track.scrollTo({left:cur*track.clientWidth,behavior:"instant"}));
-  mark(0); arm();
+  play(0);
 })();
 </script>
 </body>

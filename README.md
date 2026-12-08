@@ -1,10 +1,44 @@
-# Mind the Terms
+<p align="center">
+  <a href="https://anmol2059.github.io/mind-the-terms/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner_dark.svg">
+      <img alt="Mind the Terms: training-free glossary adaptation for interpreted speech" src="docs/assets/banner_light.svg" width="100%">
+    </picture>
+  </a>
+</p>
 
-**Training-free glossary adaptation for interpreted speech.**
-Code for *Mind the Terms: Training-Free Glossary Adaptation for Interpreted Speech*
-(Guragain, Dahal, Giri, de Córdoba, D'Haro; submitted to ICASSP 2027).
+<h1 align="center">Mind the Terms</h1>
+<p align="center"><b>Training-Free Glossary Adaptation for Interpreted Speech</b></p>
 
-[Project page](https://anmol2059.github.io/mind-the-terms/) · Paper (after review) · [BibTeX](#citation)
+<p align="center">
+  <img alt="Anmol Guragain, UPM" src="https://img.shields.io/badge/Anmol_Guragain-UPM-0f766e?style=flat-square">
+  <img alt="Santosh Dahal, UPM" src="https://img.shields.io/badge/Santosh_Dahal-UPM-0f766e?style=flat-square">
+  <img alt="Sarthak Giri, Kyoto University" src="https://img.shields.io/badge/Sarthak_Giri-Kyoto_Univ.-1f4e8c?style=flat-square">
+  <img alt="Ricardo de Córdoba, UPM" src="https://img.shields.io/badge/Ricardo_de_C%C3%B3rdoba-UPM-0f766e?style=flat-square">
+  <img alt="Luis Fernando D'Haro, UPM" src="https://img.shields.io/badge/Luis_Fernando_D%27Haro-UPM-0f766e?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="Universidad Politécnica de Madrid" src="docs/assets/logo_upm.png" height="54">
+  &nbsp;&nbsp;&nbsp;
+  <img alt="Graduate School of Informatics, Kyoto University" src="docs/assets/logo_kyoto.png" height="54">
+</p>
+
+<p align="center">
+  <a href="https://anmol2059.github.io/mind-the-terms/"><img alt="Project page" src="https://img.shields.io/badge/Project_Page-live-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <img alt="Paper: after review" src="https://img.shields.io/badge/Paper-after_review-6b7280?style=for-the-badge&logo=adobeacrobatreader&logoColor=white">
+  <img alt="arXiv: after review" src="https://img.shields.io/badge/arXiv-after_review-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white">
+  <img alt="Submitted to ICASSP 2027" src="https://img.shields.io/badge/ICASSP-2027_(submitted)-1f4e8c?style=for-the-badge&logo=ieee&logoColor=white">
+</p>
+
+<p align="center">
+  <img alt="Training-free" src="https://img.shields.io/badge/training--free-no_fine--tuning-0f766e?style=flat-square">
+  <img alt="Faster than real time" src="https://img.shields.io/badge/speed-2.3%C3%97_faster_than_real_time-0f766e?style=flat-square">
+  <img alt="Spanish and Italian to English" src="https://img.shields.io/badge/languages-ES%E2%86%92EN_%C2%B7_IT%E2%86%92EN-0f766e?style=flat-square">
+  <img alt="Data: EPIC v2.0 and CoVoST 2" src="https://img.shields.io/badge/data-EPIC_v2.0_%C2%B7_CoVoST_2-4a5058?style=flat-square">
+  <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab?style=flat-square&logo=python&logoColor=white">
+  <a href="#citation"><img alt="BibTeX" src="https://img.shields.io/badge/cite-BibTeX-4a5058?style=flat-square"></a>
+</p>
 
 ---
 
