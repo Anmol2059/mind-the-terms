@@ -1,15 +1,14 @@
 <h1 align="center">Mind the Terms</h1>
 <p align="center"><b>Training-Free Glossary Adaptation for Interpreted Speech</b></p>
+
 <p align="center">
-  <a href="https://anmol2059.github.io/mind-the-terms/#walkthrough"><img alt="See how it works" src="https://img.shields.io/badge/%E2%96%B6%20See%20how%20it%20works-step%20by%20step%2C%20with%20a%20real%20speech-0f766e?style=for-the-badge"></a>
+  <a href="https://anmol2059.github.io/mind-the-terms/#walkthrough"><b>▶️ See how it works</b></a>, step by step with a real speech
 </p>
 
 <p align="center">
-  <img alt="Anmol Guragain, UPM" src="https://img.shields.io/badge/Anmol_Guragain-UPM-0f766e?style=flat-square">
-  <img alt="Santosh Dahal, UPM" src="https://img.shields.io/badge/Santosh_Dahal-UPM-0f766e?style=flat-square">
-  <img alt="Sarthak Giri, Kyoto University" src="https://img.shields.io/badge/Sarthak_Giri-Kyoto_Univ.-1f4e8c?style=flat-square">
-  <img alt="Ricardo de Córdoba, UPM" src="https://img.shields.io/badge/Ricardo_de_C%C3%B3rdoba-UPM-0f766e?style=flat-square">
-  <img alt="Luis Fernando D'Haro, UPM" src="https://img.shields.io/badge/Luis_Fernando_D%27Haro-UPM-0f766e?style=flat-square">
+  Anmol Guragain<sup>1</sup> · Santosh Dahal<sup>1</sup> · Sarthak Giri<sup>2</sup> · Ricardo de Córdoba<sup>1</sup> · Luis Fernando D'Haro<sup>1</sup>
+  <br>
+  <sup>1</sup>Universidad Politécnica de Madrid &nbsp;&nbsp; <sup>2</sup>Graduate School of Informatics, Kyoto University
 </p>
 
 <p align="center">
@@ -19,19 +18,16 @@
 </p>
 
 <p align="center">
-  <a href="https://anmol2059.github.io/mind-the-terms/"><img alt="Project page" src="https://img.shields.io/badge/Project_Page-live-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <img alt="Paper: after review" src="https://img.shields.io/badge/Paper-after_review-6b7280?style=for-the-badge&logo=adobeacrobatreader&logoColor=white">
-  <img alt="arXiv: after review" src="https://img.shields.io/badge/arXiv-after_review-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white">
-  <img alt="Submitted to ICASSP 2027" src="https://img.shields.io/badge/ICASSP-2027_(submitted)-1f4e8c?style=for-the-badge&logo=ieee&logoColor=white">
+  🌐 <a href="https://anmol2059.github.io/mind-the-terms/">Project page</a> &nbsp;·&nbsp;
+  📄 Paper (after review) &nbsp;·&nbsp;
+  📚 arXiv (after review) &nbsp;·&nbsp;
+  📝 <a href="#citation">BibTeX</a>
 </p>
 
 <p align="center">
-  <img alt="Training-free" src="https://img.shields.io/badge/training--free-no_fine--tuning-0f766e?style=flat-square">
-  <img alt="Faster than real time" src="https://img.shields.io/badge/speed-2.3%C3%97_faster_than_real_time-0f766e?style=flat-square">
-  <img alt="Spanish and Italian to English" src="https://img.shields.io/badge/languages-ES%E2%86%92EN_%C2%B7_IT%E2%86%92EN-0f766e?style=flat-square">
-  <img alt="Data: EPIC v2.0 and CoVoST 2" src="https://img.shields.io/badge/data-EPIC_v2.0_%C2%B7_CoVoST_2-4a5058?style=flat-square">
-  <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab?style=flat-square&logo=python&logoColor=white">
-  <a href="#citation"><img alt="BibTeX" src="https://img.shields.io/badge/cite-BibTeX-4a5058?style=flat-square"></a>
+  🎓 Submitted to ICASSP 2027 &nbsp;·&nbsp; 🧊 Training-free &nbsp;·&nbsp; ⚡ 2.3× faster than real time
+  <br>
+  🇪🇸 → 🇬🇧 &nbsp;🇮🇹 → 🇬🇧 &nbsp;·&nbsp; 🗂️ EPIC v2.0 and CoVoST 2
 </p>
 
 ---
