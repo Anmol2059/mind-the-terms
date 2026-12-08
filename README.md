@@ -1,14 +1,8 @@
-<p align="center">
-  <a href="https://anmol2059.github.io/mind-the-terms/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner_dark.svg">
-      <img alt="Mind the Terms: training-free glossary adaptation for interpreted speech" src="docs/assets/banner_light.svg" width="100%">
-    </picture>
-  </a>
-</p>
-
 <h1 align="center">Mind the Terms</h1>
 <p align="center"><b>Training-Free Glossary Adaptation for Interpreted Speech</b></p>
+<p align="center">
+  <a href="https://anmol2059.github.io/mind-the-terms/#walkthrough"><img alt="See how it works" src="https://img.shields.io/badge/%E2%96%B6%20See%20how%20it%20works-step%20by%20step%2C%20with%20a%20real%20speech-0f766e?style=for-the-badge"></a>
+</p>
 
 <p align="center">
   <img alt="Anmol Guragain, UPM" src="https://img.shields.io/badge/Anmol_Guragain-UPM-0f766e?style=flat-square">
